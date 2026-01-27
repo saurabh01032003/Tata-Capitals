@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'JavaLastModifiedDateFilter')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=LastModifiedDate
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=DDa1sSLlUMkeCWlY9QNA14fomXc
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template
+innovatorItemVersionId=1

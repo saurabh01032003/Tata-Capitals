@@ -1,0 +1,20 @@
+#Extended attributes for Innovator file-based repository (directory: 'FN_SetAssetCategory')
+#Fri Jan 02 17:01:13 IST 2026
+managementProperty.Test\ Case=
+innovatorItemCreationId=admin
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+innovatorDisplayName=FN_SetAssetCategory
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=9X1TB7UuyCWjxiTXyZX2fzz7kO4
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

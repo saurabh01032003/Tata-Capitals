@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Entity Storage Path Provider')
+#Mon Dec 01 10:40:48 IST 2025
+innovatorDisplayName=Entity Storage Path Provider
+type=Generic
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=M0f1zzL2JsS89MvN64CGZGyc9Xe
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

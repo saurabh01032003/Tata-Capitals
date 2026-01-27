@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='WykjOq8kR7BSY43ddgvBan5WMen' name='updatedPaymentHistory'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>updatedPaymentHistory</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>integer</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='WykjOq8kR7BSY43ddgvBan5WMen.template5' id='MCVQrD'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='EIpBh1CyvkPLO1nvoMj7XsFEO1S.template5' id='6F1RRV'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>EIpBh1CyvkPLO1nvoMj7XsFEO1S.template5</value>
+  </instance>
+ </instance>
+ <instance ref='variableComputationVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+   <instance ref='Test Role'>
+    <instance ref='value'>
+     <value>None</value>
+    </instance>
+   </instance>
+   <instance ref='Test Case'>
+    <instance ref='value'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Value Holder1'>
+   <value><![CDATA[//---------------------------------------------------- Function FN_BureauAccountVariables_updatedPaymentHistory starts------------------------------------------------------------------------------//
+if(true )then{
+BureauAccountVariables.updatedPaymentHistory=an array of integer;
+BureauAccountVariables.updatedPaymentHistoryWithSV=an array of integer;
+	paymentHist is a string initially "";
+	length is an integer initially 0;
+	if(AccountList.paymentHistory1 is not null and AccountList.paymentHistory2 is not null)then
+	{
+		paymentHist = AccountList.paymentHistory1.concat(AccountList.paymentHistory2);
+	
+	}
+	else
+	{
+		if(AccountList.paymentHistory1 is not null)then
+		{
+			paymentHist = AccountList.paymentHistory1;
+		}
+		if(AccountList.paymentHistory2 is not null)then
+		{
+			paymentHist = AccountList.paymentHistory2;
+		}
+	}
+	strArray is some fixed array of string;
+	strArray=paymentHist.split("(?<=\\G.{3})");
+	monthCount  is an integer initially 0;
+	
+	while(monthCount<=math().min(35,strArray.count-1))do
+	{
+		dpdStr is an string initially strArray[monthCount];
+		dpdStrInt is an integer initially 0;
+		dpdStrSV is an integer initially 0;
+		if(dpdStr="STD")then
+		{
+			dpdStrInt=0;
+			dpdStrSV=-99;
+		}
+		if(dpdStr=("XXX" or "0XX" or "00X"))then
+		{
+			dpdStrInt=0;
+			dpdStrSV=-9;
+		}
+		if(dpdStr="SUB")then
+		{
+			dpdStrInt=91;
+			dpdStrSV=-9999;
+		}
+		if(dpdStr="DBT")then
+		{
+			dpdStrInt=91;
+			dpdStrSV=-99999;
+		}
+		if(dpdStr="LSS")then
+		{
+			dpdStrInt=181;
+			dpdStrSV=-999999;
+		}
+		if(dpdStr="SMA")then
+		{
+			dpdStrInt=31;
+			dpdStrSV=-999;
+		}
+		if(dpdStr <>("XXX" and "SUB" and "DBT" and "LSS" and "SMA" and "STD"))then
+		{
+          if(dpdStr is not equal to "" and dpdStr is not equal to null)then
+            {
+            	dpdStrInt=portable().toInteger(dpdStr);
+				dpdStrSV=portable().toInteger(dpdStr);
+            }
+			
+		}
+		//appending dpdStrInt in updatedpaymenthistory
+		BureauAccountVariables.updatedPaymentHistory.append(dpdStrInt);
+		BureauAccountVariables.updatedPaymentHistoryWithSV.append(dpdStrSV);
+		monthCount=monthCount+1;
+	}
+
+
+}
+//---------------------------------------------------- Function Ends-------------------------------------------------------------------------------------------------------------------------------//]]></value>
+  </instance>
+  <instance ref='VH1'>
+  </instance>
+ </instance>
+ <instance-list ref='Value Holder1'>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen.template12' id='X0TVgB'>
+   <value>ALL</value>
+  </item>
+ </instance-list>
+</instantiation>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<template xmlns='http://www.blazesoft.com/template' name='Template List provider'>
+ <ide-name>Template List provider</ide-name>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1IBbJ02ODol1ycsh7pzUBwhf6T6' name='Provider' id='Provider'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <value>
+  <provider>com.blazesoft.template.engine.provider.NdTemplateListProvider</provider>
+  <arg name='element'>2sKCjizwIBRnGGTf1JTy3Kz42UZ</arg>
+  <arg name='element'>JcgOqSdhU3hilrwKwgmKTW0vJPO</arg>
+  <arg name='element'>HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable</arg>
+  <arg name='element'>HpCA3aezfvW7qaUftqvMmEgUmPL.Equal to</arg>
+  <arg name='element'>HpCA3aezfvW7qaUftqvMmEgUmPL.Is one of</arg>
+  <arg name='element'>OoCuR9glnhldIs9PfmtU1EREFkA</arg>
+  <arg name='element'>SHc3Ya5lJXfcy7wy91PZMQi3J5J</arg>
+  <arg name='element'>DGD32iAGtCM2CAptGD29fUr766s</arg>
+  <arg name='element'>QZQgNhTgUuL7iaHFvhkqXAkJnt6</arg>
+  <arg name='element'>IOXeohvdNpCVF3FdJfm7hLW6YDX</arg>
+  <arg name='element'>KGU0eWKgvzIhtqXLaBskG1DWi0L</arg>
+  <arg name='element'>Ifr55UB7aI0ntacBlFpLBE2Qk6N</arg>
+  <arg name='element'>XZXRRcrUE2fbZHhjNriOVdhwGw9</arg>
+  <arg name='element'>U6EYV93KKmoL7ElO7S0gZS0LiDW</arg>
+ </value>
+</template>

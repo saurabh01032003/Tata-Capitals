@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'FN_ReturnUTCTimestamp')
+#Tue Apr 01 13:16:19 IST 2025
+managementProperty.Test\ Case=
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+innovatorDisplayName=FN_ReturnUTCTimestamp
+innovatorLastModified=1/11/24, 12\:05 PM
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=UFBFkhzDzNYI9vtIVqX8N8XAowA
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

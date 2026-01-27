@@ -1,0 +1,475 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<template xmlns='http://www.blazesoft.com/template' name='Custom Decision Table Template LTV'>
+ <ide-name>Custom Decision Table Template LTV</ide-name>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1aXVBoGeVoNneBc7JEvYqSwVYVH' name='Decision Table' id='N39UpTmg1K2qBjFHsDa4etsWl8x'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1ryqjy2wlawpW8dy391IVawONdo' name='Template' id='Template'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1DRDrpW6ok6ZGNee0wO8XQa1Qwc' name='SRL Variable' id='ETpILMESjeqSPH9jn4G6ME3OCjW'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <parameters>
+  <parameter-noninstantiable name='Condition2 properties provider' type='ZflwwyXLKEhzcbPIeMdeUOafcgR.Built-inClassPropertiesProvider' mechanism='allowed-values' ideName='Condition2 properties provider' metaphor-support='true'>
+  </parameter-noninstantiable>
+  <parameter name='__ENTITY_PROPERTIES__VH__' type='1aXVBoGeVoNneBc7JEvYqSwVYVH' ideName='Management Properties' displayName='ManagementProperties' name-localized='true'>
+  </parameter>
+  <parameter-noninstantiable name='Condition1 properties provider' type='ZflwwyXLKEhzcbPIeMdeUOafcgR.Built-inClassPropertiesProvider' mechanism='allowed-values' ideName='Condition1 properties provider' metaphor-support='true'>
+  </parameter-noninstantiable>
+  <parameter name='rulesetName' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.MetaphorNameProvider' ideName='rulesetName'>
+  </parameter>
+  <parameter-list name='cases' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Decision Table Case Template' ideName='cases' min='0'>
+  </parameter-list>
+  <parameter name='editingInfo' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Editing Info Template' ideName='editingInfo'>
+  </parameter>
+  <parameter name='casesInfo' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Cases Info Template' ideName='casesInfo'>
+  </parameter>
+ </parameters>
+ <family>Decision Table Template</family>
+ <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'><ruleset managementPropertiesRef='N39UpTmg1K2qBjFHsDa4etsWl8x'>
+   <name><template:placeholder ref='rulesetName' relative='true'/></name>
+   <type>string</type>
+   <parameters>
+    <parameter>
+     <name>bt_AssetDetails</name>
+     <type>BT_AssetDetailsVariable</type>
+    </parameter>
+    <parameter>
+     <name>theAssetDecision</name>
+     <type>AssetDecision</type>
+    </parameter>
+   </parameters>
+   <ruleset-body>
+    <variable managementPropertiesRef='ETpILMESjeqSPH9jn4G6ME3OCjW'>
+     <name>aUWCriteria</name>
+     <type>UWCriteria</type>
+     <initializer>a UWCriteria</initializer>
+    </variable>
+    <template:placeholder ref='cases' relative='true'/>
+   </ruleset-body>
+  </ruleset></template:content>
+ <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/dectable' section='dectable'><name>Custom Decision Table Template LTV</name><return-type>string</return-type><execution-mode></execution-mode><cell-group name='Action1' label='reasonCode' optional='false' role='action' alignment='vertical'>
+   <entity source='static'>aUWCriteria.reasonCode</entity>
+   <binding source='static'><binding-reference ref='ExOG30hvUii8vIub5O4t8bZ9cm0.template2'></binding-reference><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable'></binding-reference></binding>
+  </cell-group><cell-group name='Action2' label='outcome' optional='false' role='action' alignment='vertical'>
+   <entity source='static'>aUWCriteria.outcome</entity>
+   <binding source='static'><binding-reference ref='ExOG30hvUii8vIub5O4t8bZ9cm0.template4'></binding-reference><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable'></binding-reference></binding>
+  </cell-group><cell-group name='Action5' label='reasonPriority' optional='false' role='action' alignment='vertical'>
+   <entity source='static'>aUWCriteria.reasonPriority</entity>
+   <binding source='static'><binding-reference ref='ExOG30hvUii8vIub5O4t8bZ9cm0.template6'></binding-reference><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable'></binding-reference></binding>
+  </cell-group><cell-group name='Action4' label='overrideAuthority' optional='false' role='action' alignment='vertical'>
+   <entity source='static'>aUWCriteria.overrideAuthority</entity>
+   <binding source='static'><binding-reference ref='ExOG30hvUii8vIub5O4t8bZ9cm0.template5'></binding-reference><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable'></binding-reference></binding>
+  </cell-group><cell-group name='Action3' label='reasonText' optional='false' role='action' alignment='vertical'>
+   <entity source='static'>aUWCriteria.reasonText</entity>
+   <binding source='static'><binding-reference ref='ExOG30hvUii8vIub5O4t8bZ9cm0.template3'></binding-reference><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable'></binding-reference></binding>
+  </cell-group><cell-group name='Action6' label='LTV' optional='false' role='action' alignment='vertical'>
+   <entity source='static'>bt_AssetDetails.LTV</entity>
+   <binding source='static'><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment'></binding-reference><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable'></binding-reference></binding>
+  </cell-group><cell-group name='Action8' label='LTV_ENHANCER_FLAG' optional='false' role='action' alignment='vertical'>
+   <entity source='static'>bt_AssetDetails.LTV_ENHANCER_FLAG</entity>
+   <binding source='static'><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment'></binding-reference><binding-reference ref='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable'></binding-reference></binding>
+  </cell-group><cell-group name='Action7' label='' optional='false' role='action' alignment='vertical'>
+   <entity source='static'></entity>
+   <binding source='static'><binding-reference ref='ExOG30hvUii8vIub5O4t8bZ9cm0.template7'></binding-reference></binding>
+  </cell-group><cell-group name='Condition2' label='Bt_Application' depth='5' optional='true' role='condition' alignment='vertical'>
+   <entity source='static'>theApplicationVariables</entity>
+   <class-property-provider ref='Condition2 properties provider'></class-property-provider>
+   <binding source='dynamic'></binding>
+  </cell-group><cell-group name='Condition1' label='AssetDetails' depth='2' optional='true' role='condition' alignment='vertical'>
+   <entity source='static'>bt_AssetDetails</entity>
+   <class-property-provider ref='Condition1 properties provider'></class-property-provider>
+   <binding source='dynamic'></binding>
+  </cell-group><layout>single-axis-cols</layout><rule-id visible='false' editable='false'><prefix>rule</prefix></rule-id></template:content>
+ <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/display' section='display'>Decision Table Name:<placeholder ref='rulesetName' relative='false'>
+   <attribute>
+    <attribute-name>none</attribute-name>
+    <attribute-value>none</attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>rangeRole</attribute-name>
+    <attribute-value>none</attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>style</attribute-name>
+    <attribute-value>standardTextEdit</attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>readWriteProperty</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>selectionMethod</attribute-name>
+    <attribute-value>useChoiceBox</attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>size</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>samePage</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>password</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>ref-type</attribute-name>
+    <attribute-value>0</attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>paginate</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>rowsPerPage</attribute-name>
+    <attribute-value>5</attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>toolbarLocation</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>linkSupport</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>toolbarMode</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>uiLayout</attribute-name>
+    <attribute-value></attribute-value>
+   </attribute>
+  </placeholder><decision-table height='300' width='400' pageLength='100'>
+   <attribute>
+    <attribute-name>autoWidth</attribute-name>
+    <attribute-value>true</attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>autoHeight</attribute-name>
+    <attribute-value>false</attribute-value>
+   </attribute>
+   <attribute>
+    <attribute-name>pagination</attribute-name>
+    <attribute-value>true</attribute-value>
+   </attribute>
+  </decision-table></template:content>
+ <template name='template1'>
+  <ide-name>String Binding Provider</ide-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1IBbJ02ODol1ycsh7pzUBwhf6T6' name='Provider' id='Provider'>
+  </instantiation>
+  <value>
+   <provider>com.blazesoft.template.engine.provider.NdAssociationProvider</provider>
+   <arg name='type'>string</arg>
+   <arg name='value'></arg>
+   <multi-arg name='association'>
+    <arg name='key'>string</arg>
+    <arg name='template'>4rDE6hFUJbJI18drVRQz2KBwbi3</arg>
+   </multi-arg>
+  </value>
+ </template>
+ <template name='template2'>
+  <ide-name>ReasonCode template</ide-name>
+  <display-name>ReasonCode template</display-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1ryqjy2wlawpW8dy391IVawONdo' name='Template' id='Template'>
+  </instantiation>
+  <parameters>
+   <parameter name='Value Holder1' type='string' ideName='reasonCode Holder'>
+   </parameter>
+  </parameters>
+  <family>Code Template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'>print("++++++++++++++++++++++++++++calling table+++++++++++++++++++++++++++++++");<template:br/>aUWCriteria.ruleId = "<template:placeholder ref='Value Holder1' relative='true'/>";</template:content>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/display' section='display'></template:content>
+ </template>
+ <template name='template3'>
+  <ide-name>reasonText Template</ide-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1ryqjy2wlawpW8dy391IVawONdo' name='Template' id='Template'>
+  </instantiation>
+  <parameters>
+   <parameter name='Value Holder1' type='string' ideName='reasonText Holder'>
+   </parameter>
+  </parameters>
+  <family>Code Template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'>aUWCriteria.reasonText = "<template:placeholder ref='Value Holder1' relative='true'/>";<template:br/>FN_SetAssetDecisionDeviations(theAssetDecision , aUWCriteria , "DeviationDetails","");<template:br/></template:content>
+ </template>
+ <template name='template4'>
+  <ide-name>outcome Template</ide-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1ryqjy2wlawpW8dy391IVawONdo' name='Template' id='Template'>
+  </instantiation>
+  <parameters>
+   <parameter name='Value Holder1' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.template8' ideName='outcome Holder'>
+   </parameter>
+  </parameters>
+  <family>Code Template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'>aUWCriteria.outcome = <template:placeholder ref='Value Holder1' relative='true'/>;</template:content>
+ </template>
+ <template name='template5'>
+  <ide-name>overrideAuthority Template</ide-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1ryqjy2wlawpW8dy391IVawONdo' name='Template' id='Template'>
+  </instantiation>
+  <parameters>
+   <parameter name='Value Holder1' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.template9' ideName='overrideAuthority Holder'>
+   </parameter>
+  </parameters>
+  <family>Code Template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'>aUWCriteria.overrideAuthority = <template:placeholder ref='Value Holder1' relative='true'/>;</template:content>
+ </template>
+ <template name='template6'>
+  <ide-name>reasonPriority Template</ide-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1ryqjy2wlawpW8dy391IVawONdo' name='Template' id='Template'>
+  </instantiation>
+  <parameters>
+   <parameter name='reasonPriority Holder' type='string' ideName='reasonPriority Holder'>
+   </parameter>
+  </parameters>
+  <family>Code Template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'>aUWCriteria.reasonPriority = "<template:placeholder ref='reasonPriority Holder' relative='true'/>";</template:content>
+ </template>
+ <template name='template8'>
+  <ide-name>outcomes provider</ide-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1IBbJ02ODol1ycsh7pzUBwhf6T6' name='Provider' id='Provider'>
+  </instantiation>
+  <value>
+   <provider>com.blazesoft.template.repository.provider.NdPromSrlEnumerationItemsProvider</provider>
+   <arg name='enumeration'>EnumUWCriteriaDecision</arg>
+  </value>
+ </template>
+ <template name='template9'>
+  <ide-name>overrideAuthority provider</ide-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1IBbJ02ODol1ycsh7pzUBwhf6T6' name='Provider' id='Provider'>
+  </instantiation>
+  <value>
+   <provider>com.blazesoft.template.repository.provider.NdPromSrlEnumerationItemsProvider</provider>
+   <arg name='enumeration'>EnumUWAuthority</arg>
+  </value>
+ </template>
+ <template name='template7'>
+  <ide-name>Return Template</ide-name>
+  <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1ryqjy2wlawpW8dy391IVawONdo' name='Template' id='Template'>
+  </instantiation>
+  <family>Code Template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'>return"";</template:content>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/display' section='display'>return</template:content>
+ </template>
+ <template name='Cell Template'>
+  <ide-name>Cell Template</ide-name>
+  <parameters>
+   <parameter name='CELL GROUP NAME' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Cell Group Names' ideName='CELL GROUP NAME' displayName='Internal Use Only - Not For Display: cell group name'>
+   </parameter>
+   <parameter name='type' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.__ND_CellGroupInfoProvider' ideName='type'>
+   </parameter>
+   <parameter name='property' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.__ND_CellGroupInfoProvider' ideName='property'>
+   </parameter>
+   <parameter-selection name='binding' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Template List Provider' ideName='binding' min='1' max='1'>
+    <dynamic-arg name='property' ref='property' relative='true'/>
+    <dynamic-arg name='type' ref='type' relative='true'/>
+   </parameter-selection>
+  </parameters>
+  <family>Code Template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'><template:placeholder ref='binding' relative='true'/></template:content>
+ </template>
+ <template name='Cases Info Template'>
+  <ide-name>Cases Info Template</ide-name>
+  <parameters>
+   <parameter-list name='condition cells' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Cell Group Info Template' ideName='condition cells' min='0'>
+   </parameter-list>
+   <parameter-list name='action cells' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Cell Group Info Template' ideName='action cells' min='0'>
+   </parameter-list>
+  </parameters>
+  <family>Information template</family>
+ </template>
+ <template name='Cell Group Info Template'>
+  <comment>Holds Information about the Cell Groups in the metaphor.</comment>
+  <ide-name>Cell Group Info Template</ide-name>
+  <parameters>
+   <parameter name='name' type='string' ideName='name'>
+   </parameter>
+   <parameter name='displayName' type='string' ideName='displayName'>
+   </parameter>
+   <parameter name='property' type='string' ideName='property'>
+   </parameter>
+   <parameter name='type' type='string' ideName='type'>
+   </parameter>
+  </parameters>
+  <family>Information template</family>
+ </template>
+ <template name='__ND_CellGroupInfoProvider'>
+  <ide-name>__ND_CellGroupInfoProvider</ide-name>
+  <value>
+   <provider>com.blazesoft.template.repository.provider.NdPromMetaphorInstanceCellGroupInfoProvider</provider>
+  </value>
+ </template>
+ <template name='__ND_CaseIdProvider'>
+  <ide-name>__ND_CaseIdProvider</ide-name>
+  <value>
+   <provider>com.blazesoft.template.repository.provider.NdPromMetaphorUniqueCaseIdProvider</provider>
+  </value>
+ </template>
+ <template name='Editing Info Template'>
+  <comment>Holds Information about the number of cases in the decision table</comment>
+  <ide-name>Editing Info Template</ide-name>
+  <parameters>
+   <parameter name='rowCondValueCount' type='integer' ideName='rowCondValueCount'>
+   </parameter>
+   <parameter name='colCondValueCount' type='integer' ideName='colCondValueCount'>
+   </parameter>
+   <parameter name='isNewInstance' type='boolean' ideName='isNewInstance'>
+   </parameter>
+  </parameters>
+  <family>Information template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'></template:content>
+ </template>
+ <template name='Cell Group Names'>
+  <comment>This is the complete list of names for all condition and action groups.
+There is no real need for this list provider, as long as the client maintains
+this list.</comment>
+  <ide-name>Cell Group Names</ide-name>
+  <value>
+   <provider>com.blazesoft.template.engine.provider.NdListProvider</provider>
+   <arg name='type'>string</arg>
+   <arg name='unique'>true</arg>
+   <arg name='element'>Action1</arg>
+   <arg name='element'>Action2</arg>
+   <arg name='element'>Action5</arg>
+   <arg name='element'>Action4</arg>
+   <arg name='element'>Action3</arg>
+   <arg name='element'>Action6</arg>
+   <arg name='element'>Action8</arg>
+   <arg name='element'>Action7</arg>
+   <arg name='element'>Condition2</arg>
+   <arg name='element'>Condition1</arg>
+  </value>
+ </template>
+ <template name='Template List Provider'>
+  <ide-name>Template List Provider</ide-name>
+  <value>
+   <provider>com.blazesoft.template.metaphor.NdMetaphorBindingTemplateListProvider</provider>
+  </value>
+ </template>
+ <template name='Enumeration Items Provider'>
+  <ide-name>Enumeration Items Provider</ide-name>
+  <value>
+   <provider>com.blazesoft.template.engine.provider.NdEnumerationItemsProvider</provider>
+   <arg name='template'></arg>
+   <arg name='enumeration'></arg>
+  </value>
+ </template>
+ <template name='Decision Table Case Template'>
+  <comment>$Date$ $Revision$
+===================
+This Template is intended to be a built-in.
+That is, it should be utterly generic with nothing tying it to a specific
+object model or template set.
+
+At the moment the only non-generic aspect is the list of associations
+defined as static overrides to the "all bindings for group" value holder
+in the Cell Template. It is envisioned that this list of associations will
+be passed into the generic Decision Table Case Template as a
+template argument, when that mechanism is implemented by IRT.
+
+
+How this Template Works:
+=====================
+In this generic template there is one place holder for all of the condition
+groups and another for all of the action groups, with a loop over each.
+
+The problem of ensuring that the correct list of bindings is used for each
+group is solved by using an association provider linking the
+name of the condition group to the template list provider that contains
+the correct bindings for that group.
+
+This setup depends on the client submitting (or choosing) the correct
+CELL GROUP NAME in Cell Template for each instance of 
+the value holder conditions.
+The second value holder in  Cell Template, "all bindings for group"
+uses this name as the key for the association provider that associates
+group names with lists of templates for those group names.
+This value holder is an "all values" value holder,  and thus takes
+as its values all of the names of the templates in the list that matches the
+key.  That is, its values are the names of the templates in the specified
+group.
+
+This value holder, "all bindings for group" is then used as a dynamic
+override for the "binding" value holder which refers to an empty
+(builtin) Template List Provider.
+Thus the allowed values of "binding" are the templates whose names
+were associated with the key.</comment>
+  <ide-name>Decision Table Case Template</ide-name>
+  <parameters>
+   <parameter name='__ENTITY_PROPERTIES__VH__' type='1e4Fwj577fuGSTbTbZVTMCQNc91' ideName='Management Properties'>
+   </parameter>
+   <parameter-list name='condition cells' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Cell Template' ideName='condition cells' min='0'>
+   </parameter-list>
+   <parameter-list name='action cells' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.Cell Template' ideName='action cells' min='0'>
+   </parameter-list>
+   <parameter name='__ND_MetaphorRuleNameVH' type='WPSyhvrmI2UzqkhstFLV9LnSbLc.__ND_CaseIdProvider'>
+    <arg name='prefix'>rule</arg>
+   </parameter>
+   <parameter name='__ND_DecTableCellRowVH' type='string' ideName='__ND_DecTableCellRowVH'>
+   </parameter>
+   <parameter name='__ND_DecTableCellColumnVH' type='string' ideName='__ND_DecTableCellColumnVH'>
+   </parameter>
+   <parameter name='__ND_DecTableCellCreatedVH' type='string' ideName='__ND_DecTableCellCreatedVH'>
+   </parameter>
+  </parameters>
+  <family>Rule Template</family>
+  <template:content xmlns:template='http://www.blazesoft.com/template' xmlns='http://www.blazesoft.com/srl' section='srl'><rule>
+    <comment>@decisionTableCellRow <template:placeholder ref='__ND_DecTableCellRowVH' relative='true'/><template:br/>@decisionTableCellColumn <template:placeholder ref='__ND_DecTableCellColumnVH' relative='true'/><template:br/>@decisionTableCellCreated <template:placeholder ref='__ND_DecTableCellCreatedVH' relative='true'/><template:br/></comment>
+    <name><template:placeholder ref='__ND_MetaphorRuleNameVH' relative='true'/></name>
+    <execution-mode>exhaustively</execution-mode>
+    <body>if <template:foreach ref='condition cells' relative='true'>
+      <template:prefix>(</template:prefix>
+      <template:infix> and<template:br/>    </template:infix>
+      <template:postfix>)</template:postfix>
+      <template:item><template:placeholder ref='condition cells' relative='true'/></template:item>
+     </template:foreach><template:br/>then { <template:br/><template:tab/><template:foreach ref='action cells' relative='true'>
+      <template:prefix></template:prefix>
+      <template:infix> <template:br/><template:tab/></template:infix>
+      <template:postfix></template:postfix>
+      <template:item><template:placeholder ref='action cells' relative='true'/></template:item>
+     </template:foreach><template:br/>}</body>
+   </rule></template:content>
+ </template>
+ <template name='MetaphorNameProvider'>
+  <ide-name>MetaphorNameProvider</ide-name>
+  <value>
+   <provider>com.blazesoft.template.engine.provider.NdStringProvider</provider>
+   <default-value>Custom_Decision_Table_Template_LTV_Instance</default-value>
+  </value>
+ </template>
+ <template name='MetaphorDagProvider'>
+  <ide-name>MetaphorDagProvider</ide-name>
+  <value>
+   <provider>com.blazesoft.template.engine.provider.NdStringProvider</provider>
+  </value>
+ </template>
+</template>

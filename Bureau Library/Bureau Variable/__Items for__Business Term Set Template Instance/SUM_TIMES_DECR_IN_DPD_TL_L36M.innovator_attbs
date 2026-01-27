@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'SUM_TIMES_DECR_IN_DPD_TL_L36M')
+#Thu Dec 11 15:15:14 IST 2025
+innovatorItemCreationId=admin
+innovatorTemplateRef=WykjOq8kR7BSY43ddgvBan5WMen
+innovatorDisplayName=SUM_TIMES_DECR_IN_DPD_TL_L36M
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=F4UyKSjpgBIJfKUycTulh5fW41h
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

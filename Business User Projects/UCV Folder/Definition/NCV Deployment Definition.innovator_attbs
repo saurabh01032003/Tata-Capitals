@@ -1,0 +1,15 @@
+#Extended attributes for Eclipse file-based repository (directory: 'NCV Deployment Definition')
+#Thu Dec 25 19:37:26 IST 2025
+innovatorDisplayName=UCV Deployment Definition
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=EPy89BytYSKvdpQMHNZhV5H9mAg
+subType=Deployment Definition
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Fixed

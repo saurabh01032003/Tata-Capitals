@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'APPLICANTS_MAX_STABILITY_CITY')
+#Tue Dec 23 15:19:35 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=APPLICANTS_MAX_STABILITY_CITY
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=aU0BcE2rID6i7ixLoLAGl1JMtIy
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

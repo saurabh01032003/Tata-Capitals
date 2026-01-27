@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_Application_Level_Append'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_Application_Level_Append1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_Application_Level_Append</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value>FN_AppendApplicationCalcVariables("ABB_BANK_BALANCE_BLOOD_RELATIVE", "real", theApplicationVariables.ABB_BANK_BALANCE_BLOOD_RELATIVE as a string);
+FN_AppendApplicationCalcVariables("ABB_BANK_BALANCE", "real", theApplicationVariables.ABB_BANK_BALANCE as a string);
+FN_AppendApplicationCalcVariables("ACC_CREDIT_BALANCE", "real", theApplicationVariables.ACC_CREDIT_BALANCE as a string);
+FN_AppendApplicationCalcVariables("APPLICANTS_MAX_STABILITY_CITY", "real", theApplicationVariables.APPLICANTS_MAX_STABILITY_CITY as a string);
+FN_AppendApplicationCalcVariables("COUNT_FREE_DEEMED_VEHICLE", "integer", theApplicationVariables.COUNT_FREE_DEEMED_VEHICLE as a string);
+FN_AppendApplicationCalcVariables("CV_OWNING_COUNT_BLOOD_RELATIVE", "integer", theApplicationVariables.CV_OWNING_COUNT_BLOOD_RELATIVE as a string);
+FN_AppendApplicationCalcVariables("CV_OWNING_COUNT", "integer", theApplicationVariables.CV_OWNING_COUNT as a string);
+FN_AppendApplicationCalcVariables("DEVIATION_RCM_FLAG", "boolean", theApplicationVariables.DEVIATION_RCM_FLAG as a string);
+FN_AppendApplicationCalcVariables("ETR_GTR_GUARANTOR", "boolean", theApplicationVariables.ETR_GTR_GUARANTOR as a string);
+FN_AppendApplicationCalcVariables("FFR_VELOCITY_RANGE", "string", theApplicationVariables.FFR_VELOCITY_RANGE as a string);
+FN_AppendApplicationCalcVariables("FIRST_CONDITION", "boolean", theApplicationVariables.FIRST_CONDITION as a string);
+FN_AppendApplicationCalcVariables("GROSS_INCOME_BLOOD_RELATIVE", "real", theApplicationVariables.GROSS_INCOME_BLOOD_RELATIVE as a string);
+FN_AppendApplicationCalcVariables("IS_COM_DL_PROP_CHK", "boolean", theApplicationVariables.IS_COM_DL_PROP_CHK as a string);
+FN_AppendApplicationCalcVariables("IS_FREE_FLEET_RATIO", "boolean", theApplicationVariables.IS_FREE_FLEET_RATIO as a string);
+FN_AppendApplicationCalcVariables("IS_FREE_VEH_PROP_CUST", "boolean", theApplicationVariables.IS_FREE_VEH_PROP_CUST as a string);
+FN_AppendApplicationCalcVariables("IS_GUARANTOR_PROPERTY_SAME_STATE", "boolean", theApplicationVariables.IS_GUARANTOR_PROPERTY_SAME_STATE as a string);
+FN_AppendApplicationCalcVariables("IS_GUARANTOR_SAME_STATE_ETR_GTR", "boolean", theApplicationVariables.IS_GUARANTOR_SAME_STATE_ETR_GTR as a string);
+FN_AppendApplicationCalcVariables("IS_NONTML", "Boolean", theApplicationVariables.IS_NONTML as a string);
+FN_AppendApplicationCalcVariables("IS_PROP_CHK", "boolean", theApplicationVariables.IS_PROP_CHK as a string);
+FN_AppendApplicationCalcVariables("IS_REQ_12M_40PCT", "boolean", theApplicationVariables.IS_REQ_12M_40PCT as a string);
+FN_AppendApplicationCalcVariables("IS_REQ_GUAR_12M_40PCT", "boolean", theApplicationVariables.IS_REQ_GUAR_12M_40PCT as a string);
+FN_AppendApplicationCalcVariables("IS_REQ_GUAR_18M_40PCT", "boolean", theApplicationVariables.IS_REQ_GUAR_18M_40PCT as a string);
+FN_AppendApplicationCalcVariables("IS_SELECT_CITY", "boolean", theApplicationVariables.IS_SELECT_CITY as a string);
+FN_AppendApplicationCalcVariables("isRefinanceBT", "boolean", theApplicationVariables.isRefinanceBT as a string);
+FN_AppendApplicationCalcVariables("isRepurchaseBT", "boolean", theApplicationVariables.isRepurchaseBT as a string);
+FN_AppendApplicationCalcVariables("isTopUpTenunreLessThen24Mnts", "boolean", theApplicationVariables.isTopUpTenunreLessThen24Mnts as a string);
+FN_AppendApplicationCalcVariables("isTopUpTenunreMoreThen24Mnts", "boolean", theApplicationVariables.isTopUpTenunreMoreThen24Mnts as a string);
+FN_AppendApplicationCalcVariables("LATEST_TOTAL_TURNOVER_BLOOD_RELATIVE", "real", theApplicationVariables.LATEST_TOTAL_TURNOVER_BLOOD_RELATIVE as a string);
+FN_AppendApplicationCalcVariables("LATEST_TOTAL_TURNOVER", "boolean", theApplicationVariables.LATEST_TOTAL_TURNOVER as a string);
+FN_AppendApplicationCalcVariables("LOAN_AMNT_BR_WITH_12EMI", "real", theApplicationVariables.LOAN_AMNT_BR_WITH_12EMI as a string);
+FN_AppendApplicationCalcVariables("LOAN_AMNT_BR_WITH_18EMI", "real", theApplicationVariables.LOAN_AMNT_BR_WITH_18EMI as a string);
+FN_AppendApplicationCalcVariables("LOAN_AMOUNT_GUARANTOR", "real", theApplicationVariables.LOAN_AMOUNT_GUARANTOR as a string);
+FN_AppendApplicationCalcVariables("LOAN_AMOUNT_SUM_RTR", "real", theApplicationVariables.LOAN_AMOUNT_SUM_RTR as a string);
+FN_AppendApplicationCalcVariables("LOAN_AMOUNT_TIPPER", "real", theApplicationVariables.LOAN_AMOUNT_TIPPER as a string);
+FN_AppendApplicationCalcVariables("LOAN_AMOUNT_TRUCK", "real", theApplicationVariables.LOAN_AMOUNT_TRUCK as a string);
+FN_AppendApplicationCalcVariables("LTV_BOOSTER_RETAIL_CAPTIVE", "boolean", theApplicationVariables.LTV_BOOSTER_RETAIL_CAPTIVE as a string);
+FN_AppendApplicationCalcVariables("LTV_BOOSTERS_COUNT", "integer", theApplicationVariables.LTV_BOOSTERS_COUNT as a string);
+FN_AppendApplicationCalcVariables("LTV_DEVIATION", "Boolean", theApplicationVariables.LTV_DEVIATION as a string);
+FN_AppendApplicationCalcVariables("MAX_BANK_STMT_MNTHS_CORE", "integer", theApplicationVariables.MAX_BANK_STMT_MNTHS_CORE as a string);
+FN_AppendApplicationCalcVariables("MAX_BANK_STMT_MNTHS", "integer", theApplicationVariables.MAX_BANK_STMT_MNTHS as a string);
+FN_AppendApplicationCalcVariables("MAX_BUSINESS_EXPERIENCE_BLOOD_RELATIVE", "real", theApplicationVariables.MAX_BUSINESS_EXPERIENCE_BLOOD_RELATIVE as a string);
+FN_AppendApplicationCalcVariables("MAX_BUSINESS_EXPERIENCE", "real", theApplicationVariables.MAX_BUSINESS_EXPERIENCE as a string);
+FN_AppendApplicationCalcVariables("NATURE_OF_CO_APP_GUARA", "boolean", theApplicationVariables.NATURE_OF_CO_APP_GUARA as a string);
+FN_AppendApplicationCalcVariables("NO_OF_FINANCIALS_MET", "integer", theApplicationVariables.NO_OF_FINANCIALS_MET as a string);
+FN_AppendApplicationCalcVariables("POST_FUNDING_FF_RATIO", "real", theApplicationVariables.POST_FUNDING_FF_RATIO as a string);
+FN_AppendApplicationCalcVariables("PREV_TOTAL_TURNOVER", "real", theApplicationVariables.PREV_TOTAL_TURNOVER as a string);
+FN_AppendApplicationCalcVariables("PREVIOUS_GAURANTEE_COUNT", "Integer", theApplicationVariables.PREVIOUS_GAURANTEE_COUNT as a string);
+FN_AppendApplicationCalcVariables("PROPERTY_BASED_GUARANTER", "boolean", theApplicationVariables.PROPERTY_BASED_GUARANTER as a string);
+FN_AppendApplicationCalcVariables("PROPOSED_VEHICLE_COUNT", "integer", theApplicationVariables.PROPOSED_VEHICLE_COUNT as a string);
+FN_AppendApplicationCalcVariables("RESIDENCE_STABILITY", "boolean", theApplicationVariables.RESIDENCE_STABILITY as a string);
+FN_AppendApplicationCalcVariables("RTR_LOAN_AMOUNT_BLOOD_RELATIVE", "real", theApplicationVariables.RTR_LOAN_AMOUNT_BLOOD_RELATIVE as a string);
+FN_AppendApplicationCalcVariables("RTR_LOAN_AMOUNT", "real", theApplicationVariables.RTR_LOAN_AMOUNT as a string);
+FN_AppendApplicationCalcVariables("RTR_RATIO", "real", theApplicationVariables.RTR_RATIO as a string);
+FN_AppendApplicationCalcVariables("SECOND_CONDITION", "boolean", theApplicationVariables.SECOND_CONDITION as a string);
+FN_AppendApplicationCalcVariables("SUM_EMI_BLOOD_RELATIVE", "real", theApplicationVariables.SUM_EMI_BLOOD_RELATIVE as a string);
+FN_AppendApplicationCalcVariables("TCL_BUSINESS_VINTAGE", "real", theApplicationVariables.TCL_BUSINESS_VINTAGE as a string);
+FN_AppendApplicationCalcVariables("TOTAL_EXPOSURE_FOR_TCL", "real", theApplicationVariables.TOTAL_EXPOSURE_FOR_TCL as a string);
+FN_AppendApplicationCalcVariables("TOTAL_EXPOSURE_RTR", "real", theApplicationVariables.TOTAL_EXPOSURE_RTR as a string);
+FN_AppendApplicationCalcVariables("VALID_DL", "boolean", theApplicationVariables.VALID_DL as a string);
+FN_AppendApplicationCalcVariables("VEHICLE_LOAN_IN_L12M", "integer", theApplicationVariables.VEHICLE_LOAN_IN_L12M as a string);
+FN_AppendApplicationCalcVariables("VELOCITY", "real", theApplicationVariables.VELOCITY as a string);</value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+  </instance-list>
+ </instance>
+</instantiation>

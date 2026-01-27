@@ -1,0 +1,18 @@
+#Extended attributes for Eclipse file-based repository (directory: 'Decision Table Bindings Provider')
+#Sat Dec 20 13:25:17 IST 2025
+contentType=Provider
+guid=Lq1qObCDdt5sboRqHFOURAyFKoU
+innovatorDisplayName=Decision Table Bindings Provider
+innovatorItemCreationId=venkatravipati
+innovatorLastModifiedUser=venkatravipati
+innovatorName=Decision Table Bindings Provider
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=None
+target=Repository
+type=Association

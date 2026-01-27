@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'IS_RELATION_WITH_APPLICANT')
+#Tue Dec 30 14:00:04 IST 2025
+innovatorTemplateRef=DSG71szD5AH5G0pcZCfjmcoPvq0
+innovatorDisplayName=IS_RELATION_WITH_APPLICANT
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=CwLcPZQHesBIpoimedEzQnVO0bf
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

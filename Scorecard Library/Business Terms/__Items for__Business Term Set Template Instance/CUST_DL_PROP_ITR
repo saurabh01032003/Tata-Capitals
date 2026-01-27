@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='CUST_DL_PROP_ITR'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>CUST_DL_PROP_ITR</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>string</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='ZmGfyG'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[combinedVariable is an string initially "";
+    if(  theCVScorecardVariables.CUSTOMER_SEGMENT is( known and available) and theCVScorecardVariables.CUSTOMER_SEGMENT <> null and theCVScorecardVariables.CUSTOMER_SEGMENT <> "" ) then 
+    {
+      combinedVariable = theCVScorecardVariables.CUSTOMER_SEGMENT as a string ;
+    }
+    else {
+      combinedVariable = "NA" ;
+    }
+
+    if(theApplicationVariables.primaryApplicant.termSetInput.propertyDetails is(known and available) and theApplicationVariables.primaryApplicant.termSetInput.propertyDetails <> null and  theApplicationVariables.primaryApplicant.termSetInput.propertyDetails.count > 0)then
+    { if((at least 1  PropertyDetails  in theApplicationVariables.primaryApplicant.termSetInput.propertyDetails satisfies(it.ownershipStatus is(known and available) and it.ownershipStatus = (ignoring case) "Owned")))then{
+
+      combinedVariable = portable().concat(combinedVariable, portable().concat("_YES", "_"));
+
+    }
+     else{
+
+       combinedVariable = portable().concat(combinedVariable, portable().concat("_NO", "_"));
+
+     }
+    }
+
+    else{
+
+      combinedVariable = portable().concat(combinedVariable, portable().concat("_NO", "_"));
+    }
+
+    if(theApplicationVariables.primaryApplicant.termSetInput.idDetails is (known and available) and theApplicationVariables.primaryApplicant.termSetInput.idDetails <> null and  theApplicationVariables.primaryApplicant.termSetInput.idDetails.count > 0)then{
+      if((at least 1 IDDetails in theApplicationVariables.primaryApplicant.termSetInput.idDetails satisfies(it.idType is (known and available) and it.idType <>null and it.idType <> "" and it.idType = (ignoring case)("DL" or "Commercial DL"))))then{
+
+        combinedVariable = portable().concat(combinedVariable, portable().concat("YES", "_"));
+
+      }
+
+      else {
+
+        combinedVariable = portable().concat(combinedVariable, portable().concat("NO", "_"));
+      }
+    }
+    else {
+
+      combinedVariable = portable().concat(combinedVariable, portable().concat("NO", "_"));
+    }
+    if(theApplicationVariables.primaryApplicant.termSetInput.financialDetails is(known and available) and theApplicationVariables.primaryApplicant.termSetInput.financialDetails <> null )then{
+      if(  theApplicationVariables.primaryApplicant.termSetInput.financialDetails.currentYearFinancials is (known and available) and  theApplicationVariables.primaryApplicant.termSetInput.financialDetails.currentYearFinancials  <> null and  theApplicationVariables.primaryApplicant.termSetInput.financialDetails.currentYearFinancials.curDateOfFilingITR is (known and available) and  theApplicationVariables.primaryApplicant.termSetInput.financialDetails.currentYearFinancials.curDateOfFilingITR <> null and theApplicationVariables.primaryApplicant.termSetInput.financialDetails.currentYearFinancials.curDateOfFilingITR as  a string<> "")then{
+
+        combinedVariable = portable().concat(combinedVariable,  "YES");
+
+      }
+      else {
+
+        combinedVariable = portable().concat(combinedVariable, "NO");
+      }
+    }
+    else {
+      combinedVariable = portable().concat(combinedVariable, "NO");
+    }
+    theCVScorecardVariables.CUST_DL_PROP_ITR = combinedVariable;
+ ]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template3' id='XGSHUv'>
+    <instance ref='valueListVH'>
+     <value>Not Applicable</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Value List</value>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template3</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='TURXAg'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

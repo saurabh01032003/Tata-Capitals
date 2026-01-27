@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'Rule Audit Double Axis Template String Type')
+#Tue Apr 01 13:15:23 IST 2025
+innovatorDisplayName=Rule Audit Double Axis Template String Type
+innovatorLastModified=5/10/23, 12\:56 PM
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=NEPj1w3aNPpVGn2ySkCJC56Lxlc
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

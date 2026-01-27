@@ -1,0 +1,18 @@
+#Extended attributes for Eclipse file-based repository (directory: 'Custom Decision Table Template 1')
+#Thu Dec 18 20:43:21 IST 2025
+innovatorItemCreationId=venkatravipati
+innovatorName=Custom Decision Table Template
+innovatorDisplayName=Custom Decision Table Template
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=ExOG30hvUii8vIub5O4t8bZ9cm0
+innovatorLastModifiedUser=venkatravipati
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

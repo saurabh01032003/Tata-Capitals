@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'Predictive Model Type')
+#Mon Dec 01 10:40:51 IST 2025
+isSystemTemplate=true
+innovatorDisplayName=Predictive Model Type
+type=Management Properties Definition
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=5gA1ChxzJ3XjONMN1nKP0yEWHbW
+subType=Management Property
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

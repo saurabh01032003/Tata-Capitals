@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'resiOwnership')
+#Fri Dec 12 16:24:47 IST 2025
+innovatorItemCreationId=admin
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=resiOwnership
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=NRTKh4ACewyuPoabJfzHxLb5RBL
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

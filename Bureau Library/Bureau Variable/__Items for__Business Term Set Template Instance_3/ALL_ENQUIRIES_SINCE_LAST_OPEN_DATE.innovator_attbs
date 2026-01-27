@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'ALL_ENQUIRIES_SINCE_LAST_OPEN_DATE')
+#Wed Dec 10 11:12:31 IST 2025
+innovatorItemCreationId=admin
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=ALL_ENQUIRIES_SINCE_LAST_OPEN_DATE
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=RVN0MLaTWCZNwQwrBCJLfFTqTcl
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

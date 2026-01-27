@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'TCL_BUSINESS_VINTAGE')
+#Mon Jan 19 11:06:15 IST 2026
+contentType=Instance
+guid=8dSSXtztWuvpMhquizUfkP5IL7J
+innovatorDisplayName=TCL_BUSINESS_VINTAGE
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+isSeparateStoredSubInstance=true
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Business Term
+target=SRL
+type=SRL Project Items

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'SCORECARD_TYPE')
+#Fri Dec 19 16:46:08 IST 2025
+contentType=Instance
+guid=ZbMT8GPut8L9F00ou19580v3NsV
+innovatorDisplayName=SCORECARD_TYPE
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+isSeparateStoredSubInstance=true
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Business Term
+target=SRL
+type=SRL Project Items

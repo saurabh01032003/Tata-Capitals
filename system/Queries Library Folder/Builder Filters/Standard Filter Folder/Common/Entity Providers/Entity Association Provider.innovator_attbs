@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Entity Association Provider')
+#Mon Dec 01 10:40:45 IST 2025
+isSystemTemplate=true
+innovatorDisplayName=Entity Association Provider
+type=Association
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=BY1betl3nEWKZ8qNIHTMF17gfRg
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

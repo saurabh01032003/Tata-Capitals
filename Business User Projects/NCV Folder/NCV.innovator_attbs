@@ -1,0 +1,16 @@
+#Extended attributes for Eclipse file-based repository (directory: 'NCV')
+#Thu Jan 22 18:19:50 IST 2026
+innovatorTemplateRef=ProjectEntityTemplate
+innovatorDisplayName=NCV
+type=Project
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=5Ljgm7iqrs6gZbNwcCzbXxrQusC
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Fixed

@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_SpecificDelegations'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_SpecificDelegations1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_SpecificDelegations</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[DoaDeviation is a string initially "";
+DoaDeviation = DTAB_DOA_MASTER();
+
+theApplicationVariables.isCreditDecision = false;
+if(DoaDeviation <> "" )then{
+  	aDeviation is some UWCriteria;
+    aDeviation =  a UWCriteria;
+    aDeviation.ruleId = "DOA001";
+    aDeviation.outcome = EnumUWCriteriaDecision.REFER;
+    aDeviation.overrideAuthority = DoaDeviation as a EnumUWAuthority;
+    aDeviation.reasonPriority = "1";
+    aDeviation.reasonCode = "DOA001";
+    FN_SetSchemeDecisionDeviations(schemeDecision, aDeviation, "DeviationDetails", "");
+    FN_SetSchemeDecisionRuleAudit(schemeDecision, "RS_DOA_Norms", "DOA001");
+}
+
+if(theApplicationVariables.isCreditDecision is (unknown or unavailable))then{
+  		theApplicationVariables.isCreditDecision = false;
+}
+isDedupeDeviation is a boolean initially  false;
+isProhibitedProfileDeviation is a boolean initially  false;
+isGeoNormsDeviation is a boolean initially  false;
+isFfrVelocityRangeDeviation is a boolean initially  false;
+isMoratoriumDeviation is a boolean initially  false;
+isRepaymentModeDeviation is a boolean initially  false;
+isMaxExposureNandmsDeviation is a boolean initially  false;
+isLoanTenorDeviation is a boolean initially  false;
+isAssetAgeDeviation is a boolean initially  false;
+isBodySightingNandmsDeviation is a boolean initially  false;
+isBureauDeviations is a boolean initially false;
+
+overRideAuthorityCheck is a boolean initially false;
+
+if(schemeDecision <> null and  schemeDecision is (known and available) and schemeDecision.ruleAudits <> null and schemeDecision.ruleAudits is (known and available) and schemeDecision.ruleAudits.count > 0 )then{
+  		for each RuleAuditData in schemeDecision.ruleAudits such that (it is (known and available) and it.metaphorName <> null and it.metaphorName is (known and available))do{
+          		if(it.metaphorName = "RS_DEDUPE_NORMS")then{
+                  		isDedupeDeviation = true;
+                }
+          		else if(it.metaphorName = ("RS_Prohibited_Profile" or "RS_Caution_Profile") )then{
+                  		isProhibitedProfileDeviation = true;
+						
+                }
+          		else if(it.metaphorName = "RS_GEO_Norms")then{
+                  		isGeoNormsDeviation = true;
+                }
+				
+          		else if(it.metaphorName = "RS_FFR_Velocity_Range")then{
+                  		isFfrVelocityRangeDeviation = true;
+                }
+          	 
+          		else if(it.metaphorName = "RS_Moratorium")then{
+                  		isMoratoriumDeviation = true;
+                }
+          		else if(it.metaphorName = "RS_Repayment_Mode")then{
+                  		isRepaymentModeDeviation = true;
+                }
+         
+          		else if(it.metaphorName = ("RS_Exposure_Norms" ) )then{
+                  		isMaxExposureNandmsDeviation = true;
+                }
+          		else if(it.metaphorName = ("RS_Concerned_Match_Other" or"RS_Concerned_Match_Wilful" or "RS_Enquiry_Check_L3M" or "RS_Incorrect_Bureau_Reporting" or "RS_Incorrect_Tradeline_Reporting" or "RS_Overdue_Amount" or "RS_Overdue_Reason") )then{
+                  		isBureauDeviations = true;
+                }   
+          		else if(it.metaphorName = "RS_Tenure_Incl_Moratorium")then{
+                  		isLoanTenorDeviation = true;
+                }
+       
+          		else if(it.metaphorName = "RS_Vehicle_Age")then{
+                  		isAssetAgeDeviation = true;
+                }
+          		else if(it.metaphorName = ("RS_Body_Funding" or "RS_Body_Funding_Norms" or "RS_Body_Funding_Tenure"))then{
+                  		isBodySightingNandmsDeviation = true;
+                }
+          		 
+        }
+} 
+
+if(isDedupeDeviation = true and 
+isProhibitedProfileDeviation = true and 
+isGeoNormsDeviation = true and 
+isFfrVelocityRangeDeviation = true and 
+isMoratoriumDeviation = true and 
+isRepaymentModeDeviation = true and 
+isBureauDeviations = true and 
+isMaxExposureNandmsDeviation = true and 
+isLoanTenorDeviation = true and 
+isAssetAgeDeviation = true and 
+isBodySightingNandmsDeviation = true  
+ )then{
+
+  		 
+    for each Applicant in theMessage.input.application.applicants do
+        {
+          if(it.applicantDecision is not null)then
+          {
+            if(at least 1 UWCriteria  in it.applicantDecision.UWCriterias satisfies (it.overrideAuthority as a string <> null and  it.overrideAuthority is (known and available) and  it.overrideAuthority as a string <> ""  and it.overrideAuthority <> EnumUWAuthority.L_1
+                and it.overrideAuthority <> EnumUWAuthority.L_2 and it.overrideAuthority <> EnumUWAuthority.L_3 and it.overrideAuthority <> EnumUWAuthority.L_4))then{
+                  
+              		overRideAuthorityCheck = true;
+            }
+          }
+        }  
+  if(overRideAuthorityCheck = false)then{
+for each SchemeDecision in theApplicationVariables.product.productDecision.schemeDecision do {
+   if( at least 1 UWCriteria in it.eligibilityRules  satisfies ( it.overrideAuthority as a string <> null and it.overrideAuthority is (known and available)  and  it.overrideAuthority as a string <> ""  and it.overrideAuthority <> EnumUWAuthority.L_1
+                and it.overrideAuthority <> EnumUWAuthority.L_2 and it.overrideAuthority <> EnumUWAuthority.L_3 and it.overrideAuthority <> EnumUWAuthority.L_4))then{
+                  	overRideAuthorityCheck = true;
+   }
+   else if( at least 1 UWCriteria in it.deviationsDetails  satisfies (it.overrideAuthority as a string <> null and it.overrideAuthority is (known and available)  and  it.overrideAuthority as a string <> ""   and it.overrideAuthority <> EnumUWAuthority.L_1
+                and it.overrideAuthority <> EnumUWAuthority.L_2 and it.overrideAuthority <> EnumUWAuthority.L_3 and it.overrideAuthority <> EnumUWAuthority.L_4))then{
+                  overRideAuthorityCheck = true;
+   }
+  if(overRideAuthorityCheck = false)then{
+   for each AssetDecision in it.assetDecision do {
+   if( at least 1 UWCriteria in it.eligibilityRules  satisfies (it.overrideAuthority as a string <> null and it.overrideAuthority is (known and available)  and  it.overrideAuthority as a string <> ""   and it.overrideAuthority <> EnumUWAuthority.L_1
+                and it.overrideAuthority <> EnumUWAuthority.L_2 and it.overrideAuthority <> EnumUWAuthority.L_3 and it.overrideAuthority <> EnumUWAuthority.L_4))then{
+                  overRideAuthorityCheck = true;
+   }
+   else if( at least 1 UWCriteria in it.deviationsDetails  satisfies (it.overrideAuthority as a string <> null and it.overrideAuthority is (known and available)  and  it.overrideAuthority as a string <> ""   and it.overrideAuthority <> EnumUWAuthority.L_1
+                and it.overrideAuthority <> EnumUWAuthority.L_2 and it.overrideAuthority <> EnumUWAuthority.L_3 and it.overrideAuthority <> EnumUWAuthority.L_4))then{
+                  overRideAuthorityCheck = true;
+   }
+}
+  
+}
+}
+  }
+  
+ 
+}
+ if((overRideAuthorityCheck = true and (theApplicationVariables.FINAL_CUSTOMER_SEGMENT = ("FTU1" or "FTU2" or "FTU3" or "SRT1" or "SRT2" or "SRT3" or "RTLC1" or "RTLC2") and theApplicationVariables.assetDetails.count = 1 )) or (theApplicationVariables.FINAL_CUSTOMER_SEGMENT = ("RTL1" or "RTL2" or "STR" or "SSTR" ) and theApplicationVariables.assetDetails.count <= 2 ))then{
+		theApplicationVariables.isCreditDecision = true;
+  }
+
+
+FN_AppendSchemeCalcVariables(schemeDecision,  "isCreditDecision", theApplicationVariables.isCreditDecision as a string, "Boolean");
+]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='VP2Pol'>
+    <instance ref='ParameterNameVH'>
+     <value>schemeDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>SchemeDecision</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

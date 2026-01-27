@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'AVG_DELAY_ALL')
+#Tue Dec 09 11:06:10 IST 2025
+innovatorItemCreationId=admin
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=AVG_DELAY_ALL
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=KG76XQsSQFM5bep6xZPAgrWspxb
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

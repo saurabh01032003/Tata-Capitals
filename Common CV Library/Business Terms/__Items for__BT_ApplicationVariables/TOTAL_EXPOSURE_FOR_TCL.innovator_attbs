@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'TOTAL_EXPOSURE_FOR_TCL')
+#Tue Dec 23 16:37:25 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=TOTAL_EXPOSURE_FOR_TCL
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Drd5hqv85owQpSueJ4g5YkH7p3T
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

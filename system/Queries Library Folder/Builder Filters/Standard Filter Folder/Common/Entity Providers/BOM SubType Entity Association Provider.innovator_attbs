@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'BOM SubType Entity Association Provider')
+#Mon Dec 01 10:40:44 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=BOM SubType Entity Association Provider
+type=Association
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=AVGvSsxB8uS8RPwkT2tcR4MBq51
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+innovatorItemVersionId=1
+contentType=Provider

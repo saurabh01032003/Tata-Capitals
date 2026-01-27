@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'DFlow_BusinessTermsComputation')
+#Wed Dec 24 12:21:01 IST 2025
+innovatorTemplateRef=5nrT9calkTxODnluALdD788RpOy
+innovatorDisplayName=DFlow_BusinessTermsComputation
+type=Ruleflow
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Agb0eAnMNmb1bEf9zmrZl3I8hD1
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

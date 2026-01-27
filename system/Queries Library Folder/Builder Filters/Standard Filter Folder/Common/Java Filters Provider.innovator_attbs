@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'Java Filters Provider')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Java Filters Provider
+type=Template List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=XmIYvicgNpmILCySFS85PLquqmB
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider
+innovatorItemVersionId=1

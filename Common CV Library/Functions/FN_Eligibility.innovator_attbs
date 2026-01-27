@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'FN_Eligibility')
+#Fri Jan 16 12:36:15 IST 2026
+managementProperty.Test\ Case=
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+innovatorDisplayName=FN_Eligibility
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=FHGbFBizX40ZNpxrFECOvM13DcJ
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

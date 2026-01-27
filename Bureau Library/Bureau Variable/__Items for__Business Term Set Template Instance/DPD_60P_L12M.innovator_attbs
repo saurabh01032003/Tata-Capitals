@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'DPD_60P_L12M')
+#Wed Dec 24 16:45:48 IST 2025
+innovatorTemplateRef=WykjOq8kR7BSY43ddgvBan5WMen
+innovatorDisplayName=DPD_60P_L12M
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=UFfL2yrsJTHX3nn0Hzk5nkzFNbD
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

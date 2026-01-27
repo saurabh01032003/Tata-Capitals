@@ -1,0 +1,20 @@
+#Extended attributes for Innovator file-based repository (directory: 'EP_HLDS_GetHealthCheck')
+#Sun Dec 07 13:50:43 IST 2025
+managementProperty.Test\ Case=
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+innovatorDisplayName=EP_NCVDS_GetHealthCheck
+innovatorLastModified=1/11/24, 12\:05 PM
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=LFjuCRPEmtgn2DjQM9Q4I4fx6Zk
+innovatorLastModifiedUser=admin
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

@@ -1,0 +1,7 @@
+#Extended attributes for Innovator file-based repository (directory: 'Template Entities')
+#Mon Dec 01 10:40:51 IST 2025
+isSystemDirectory=true
+resourceBundle=com.blazesoft.template.repository.properties.strings
+guid=1MmcDTiHUef8yaS2um8zXLQ99NQ
+innovatorDisplayName=TemplateEntitiesFolder
+isNameLocalized=true

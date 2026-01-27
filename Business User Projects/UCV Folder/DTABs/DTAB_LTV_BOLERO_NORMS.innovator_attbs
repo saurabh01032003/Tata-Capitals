@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'DTAB_LTV_BOLERO_NORMS')
+#Mon Jan 05 13:08:56 IST 2026
+innovatorItemCreationId=admin
+innovatorTemplateRef=ExOG30hvUii8vIub5O4t8bZ9cm0
+innovatorDisplayName=DTAB_LTV_BOLERO_NORMS
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=79F2fSm5N2icnsH4MFRiMqsrgDJ
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

@@ -1,0 +1,15 @@
+#Extended attributes for Eclipse file-based repository (directory: 'RMA Definition1')
+#Wed Dec 10 17:40:45 IST 2025
+innovatorDisplayName=RMA Definition1
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Oljw2iuKFhuzH6ilYOB9DYufPp8
+subType=RMA Definition
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Fixed

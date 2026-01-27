@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Repository Entry Information Value provider')
+#Tue Apr 01 13:15:23 IST 2025
+innovatorName=Repository Entry Information Value provider
+innovatorDisplayName=Repository Entry Information Value provider
+innovatorLastModified=5/10/23, 12\:56 PM
+type=Entry Information Value
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=DK32lDZsnhOweJ9LBB4NYLa66k
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

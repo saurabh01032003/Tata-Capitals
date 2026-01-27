@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'CL_CUR_YR_DEBTOR_DAYS')
+#Mon Dec 08 13:27:53 IST 2025
+contentType=Instance
+guid=QT4QdlOrM66NHT7tWaSCWa8rGiQ
+innovatorDisplayName=CL_CUR_YR_DEBTOR_DAYS
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+isSeparateStoredSubInstance=true
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Business Term
+target=SRL
+type=SRL Project Items

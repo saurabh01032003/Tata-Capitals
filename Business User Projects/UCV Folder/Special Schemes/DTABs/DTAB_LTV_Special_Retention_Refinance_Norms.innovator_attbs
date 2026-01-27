@@ -1,0 +1,16 @@
+#Extended attributes for Eclipse file-based repository (directory: 'DTAB_LTV_Special_Retention_Refinance_Norms')
+#Tue Jan 06 11:49:49 IST 2026
+contentType=Instance
+guid=DGEb0YULFu8E0AtCpL33FDPg6kG
+innovatorDisplayName=DTAB_LTV_Special_Retention_Refinance_Norms
+innovatorTemplateRef=ExOG30hvUii8vIub5O4t8bZ9cm0
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Decision Table
+target=SRL
+type=SRL Ruleset

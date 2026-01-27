@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Rule Id Value provider')
+#Tue Apr 01 13:15:23 IST 2025
+innovatorName=Rule Id Value provider
+innovatorDisplayName=Rule Id Value provider
+innovatorLastModified=5/10/23, 12\:56 PM
+type=Decision Table Cell Value
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Yc8f8FUj1q8lphOOlMicSwPfDAz
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

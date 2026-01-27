@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'IS_REQ_GUAR_18M_40PCT')
+#Wed Jan 07 19:31:02 IST 2026
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=IS_REQ_GUAR_18M_40PCT
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=QDE5rSRE7zfOKd1w2luo6gxOCVp
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

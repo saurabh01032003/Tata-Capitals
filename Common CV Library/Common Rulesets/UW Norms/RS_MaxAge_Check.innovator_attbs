@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_MaxAge_Check')
+#Tue Dec 23 16:53:00 IST 2025
+managementProperty.Test\ Case=
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+innovatorDisplayName=RS_MaxAge_Check
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=HXQCrNuAfD8Je2SDTNQnrYFF1do
+innovatorLastModifiedUser=admin
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

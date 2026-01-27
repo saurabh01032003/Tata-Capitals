@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'StringLiteralTemplate')
+#Mon Dec 01 10:40:48 IST 2025
+innovatorDisplayName=StringLiteralTemplate
+type=SRL Code
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=1hDSC0eLQeacgZY8Ge3Nh3XIukI
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

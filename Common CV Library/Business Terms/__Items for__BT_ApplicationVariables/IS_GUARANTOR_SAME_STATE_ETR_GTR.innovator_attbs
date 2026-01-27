@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'IS_GUARANTOR_SAME_STATE_ETR_GTR')
+#Tue Dec 30 12:48:58 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=IS_GUARANTOR_SAME_STATE_ETR_GTR
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=AMgpj0TaIl8CDpFfj1WjcRPDnRF
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

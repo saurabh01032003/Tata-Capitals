@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Predictive Model Types')
+#Mon Dec 01 10:40:51 IST 2025
+innovatorDisplayName=Predictive Model Types
+type=Generic
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=8ajsS8r0O9Mv0g1UMjecNfxwYRW
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

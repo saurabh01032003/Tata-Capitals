@@ -1,0 +1,674 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='5nrT9calkTxODnluALdD788RpOy' name='DFlow_ScoreCard'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+ </instance>
+ <instance ref='GDFPropertiesVH'>
+  <instance ref='instanceName'>
+   <value></value>
+  </instance>
+  <instance ref='FlowCommentsVH'>
+   <value></value>
+  </instance>
+  <instance ref='FlowStartEventClassVH'>
+   <value>BT_ApplicantVariables</value>
+  </instance>
+  <instance ref='FlowStartEventObjectVH'>
+   <value>theApplicantVariables</value>
+  </instance>
+  <instance-list ref='FlowVariablesVH'>
+  </instance-list>
+  <instance ref='FlowNameVH'>
+   <value>DFlow_ScoreCard</value>
+  </instance>
+ </instance>
+ <instance-list ref='FlowElementsVH'>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='EMMd9E'>
+   <instance ref='TaskImplementationVH'>
+    <value>FN_CallScorecardDT()</value>
+   </instance>
+   <instance ref='TaskImplementationParameterCountVH'>
+    <value></value>
+   </instance>
+   <instance ref='TaskImplementationTypeVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='TaskArgumentsVH'>
+   </instance-list>
+   <instance ref='TaskReturnTypeVH'>
+    <value></value>
+   </instance>
+   <instance-selection ref='TaskReturnValueVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='LdzTPd'>
+     <instance ref='value'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-selection>
+   <instance ref='TaskCommentsVH'>
+    <value></value>
+   </instance>
+   <instance ref='TaskNameVH'>
+    <value>ScoreCard DTAB </value>
+   </instance>
+  </item>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template12' id='1DNMzG'>
+   <instance ref='SplitCommentsVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='BranchesVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='BODAnb'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='ZSY3gB'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_ReFinance(BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='VHHhc0'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='LM5Eh2'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='G9tA4k'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","isTerm":true,"implClass":"CVScorecardVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>UCV Refinance</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"REFINANCE","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='BJubPU'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='AJIq6g'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_UV_Repurchase(BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='MJ0XOb'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='a0FUn6'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='KW2Gt6'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","isTerm":true,"implClass":"CVScorecardVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>UCV Repurchase</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"REPURCHASE","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='JjtYzD'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='S783Td'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_ACE_HIT(BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='3PnbNX'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='9SMKSp'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='1r3zjI'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","isTerm":true,"implClass":"CVScorecardVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>Ace Hit</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","isTerm":true,"implClass":"BT_ApplicationVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"ACE_HIT","isTerm":true,"termName":"SCORECARD_TYPE","termsetName":"BT_ApplicationVariables","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='5u4xds'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='VMitHH'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_ACE_NTC(BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='aKaQ2c'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='Qyj9yB'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='775aQ7'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","isTerm":true,"implClass":"CVScorecardVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>Ace Ntc</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"ACE_NTC","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='EGjGX9'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='Fyrrs4'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_INTRA_HIT(BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='6Fc9sr'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='HpZ8Nk'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='FZDu4g'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","isTerm":true,"implClass":"CVScorecardVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>Intra Hit</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"INTRA_HIT","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='631Ka2'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='Tixz0b'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_INTRA_NTC(BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='AgEpvC'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='SBQMfU'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='TrdnhJ'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","implClass":"CVScorecardVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>Intra Ntc</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"INTRA_NTC","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='XTLpck'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='GaCMFv'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_Magic_ScoreCard() : integer</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='a6qfLf'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"integer","elements":[{"valueType":"integer","name":"NODE","fqName":"theCVScorecardVariables.NODE","externalType":"integer","isTerm":true,"implClass":"CVScorecardVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"integer","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>Magic Node</value>
+       </instance>
+      </item>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='A4NCun'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_Magic_Node_ScoreCard() : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='W5wA7e'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","implClass":"CVScorecardVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>Magic Risk</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"MAGIC","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='a4LOzz'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='CAl25y'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_LCV_ScoreCard(BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='4K5Q6V'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='BqhlAE'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='W5wA7e'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","implClass":"CVScorecardVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>LCV</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"LCV","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='RvGkPc'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='JOZQGv'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_ICVTruckandTipper_ScoreCard(BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='9WR6UI'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='PHSH93'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='W5wA7e'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","implClass":"CVScorecardVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>ICV</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"ICV","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='RARMvI'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='EHqL1D'>
+       <instance ref='TaskImplementationVH'>
+        <value>DTAB_MHCV_ScoreCard(CVScorecardVariables, BT_ApplicantVariables) : string</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='D3hR2c'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='BBAOQR'>
+           <instance ref='value'>
+            <value>theCVScorecardVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='XYxQi6'>
+         <instance ref='ArgumentIndexVH'>
+          <value></value>
+         </instance>
+         <instance ref='ArgumentTypeVH'>
+          <value></value>
+         </instance>
+         <instance ref='ParameterName'>
+          <value></value>
+         </instance>
+         <instance-selection ref='ArgumentValueVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='8lQmUj'>
+           <instance ref='value'>
+            <value>theApplicantVariables</value>
+           </instance>
+          </item>
+         </instance-selection>
+        </item>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template41' id='W5wA7e'>
+         <instance ref='value'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"string","elements":[{"valueType":"string","name":"RISK","fqName":"theCVScorecardVariables.RISK","externalType":"string","implClass":"CVScorecardVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","disposeWhenEmpty":true,"__meta_klass":"Expr"}],"__meta_klass":"SingleGroup"},"ctr":0,"isVisible":true,"__meta_klass":"SingleBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>MHCV</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"MHCV","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='RDkQzJ'>
+     <instance-list ref='BranchFlowElementsVH'>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"SCORECARD_TYPE","fqName":"theApplicationVariables.SCORECARD_TYPE","externalType":"string","implClass":"BT_ApplicationVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to ( ignoring case )","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"NA","isTerm":true,"termsetName":"BT_ApplicationVariables","termName":"SCORECARD_TYPE","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='SplitNameVH'>
+    <value>Scorecard call</value>
+   </instance>
+  </item>
+ </instance-list>
+ <instance ref='StylesheetVH'>
+ </instance>
+</instantiation>

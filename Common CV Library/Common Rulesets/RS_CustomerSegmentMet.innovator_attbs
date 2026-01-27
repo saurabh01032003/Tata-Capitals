@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_CustomerSegmentMet')
+#Tue Jan 06 16:24:01 IST 2026
+managementProperty.Test\ Case=
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+innovatorDisplayName=RS_CustomerSegmentMet
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=ANuK2wfQNvOAWri8LDqWTRbzcZ7
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

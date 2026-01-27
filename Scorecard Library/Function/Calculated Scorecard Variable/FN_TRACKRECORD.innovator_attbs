@@ -1,0 +1,20 @@
+#Extended attributes for Eclipse file-based repository (directory: 'FN_TRACKRECORD')
+#Fri Dec 12 23:17:20 IST 2025
+managementProperty.Test\ Case=
+innovatorItemCreationId=admin
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+innovatorDisplayName=FN_TRACKRECORD
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=PRTaGQmfz2sLGSVKvSSZrsp65C2
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

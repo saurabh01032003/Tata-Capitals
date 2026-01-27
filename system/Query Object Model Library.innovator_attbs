@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Query Object Model Library')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorItemCreationId=Template Developer
+innovatorTemplateRef=ProjectEntityTemplate
+isSystemTemplate=true
+innovatorDisplayName=Query Object Model Library
+type=Project
+_@ROM_MANAGEMENT_PROPERTY_/system/management\ properties\ definition\ templates/Entry\ Nature\ Properties.Properties.Backup\ Status=Ready for Backup
+target=Repository
+_@ROM_MANAGEMENT_PROPERTY_/system/management\ properties\ definition\ templates/Entry\ Nature\ Properties.Properties.Backup\ Date=Jan 1, 1900
+guid=1y6DDtXRfTBw1Nrfdn3bRQnUPtt
+subType=None
+contentType=Fixed
+innovatorItemVersionId=1

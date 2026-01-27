@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'PEAK_DELAY_ALL')
+#Wed Dec 10 11:01:55 IST 2025
+innovatorItemCreationId=admin
+innovatorTemplateRef=WykjOq8kR7BSY43ddgvBan5WMen
+innovatorDisplayName=PEAK_DELAY_ALL
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=6hpleWTzr23LKCxaWESGr0cAPUN
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

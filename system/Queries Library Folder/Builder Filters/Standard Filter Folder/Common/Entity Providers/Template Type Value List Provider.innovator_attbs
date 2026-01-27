@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'Template Type Value List Provider')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Template Entity Type Value List Provider
+type=Value List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Ly8SWOIGw06lMIF7py9skVIFS11
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider
+innovatorItemVersionId=1

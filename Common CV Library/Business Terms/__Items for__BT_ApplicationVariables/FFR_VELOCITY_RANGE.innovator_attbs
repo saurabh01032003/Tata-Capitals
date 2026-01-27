@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'FFR_VELOCITY_RANGE')
+#Wed Jan 07 19:12:28 IST 2026
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=FFR_VELOCITY_RANGE
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=21qZwcD1U1Hqq2wraPNFqFnBenK
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

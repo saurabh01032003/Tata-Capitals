@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_AppendScorecardVariables'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_UpdateSystemDecisionBasedOnScoreCard1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_AppendScorecardVariables</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value>
+
+FN_AppendApplicationCalcVariables("NUM_VEHICLES_NEW","Integer", theCVScorecardVariables.NUM_VEHICLES_NEW as a string );
+FN_AppendApplicationCalcVariables("SECURE_ENQUIRY_LOAN_COUNT_EVER_NODE","Integer", theCVScorecardVariables.SECURE_ENQUIRY_LOAN_COUNT_EVER_NODE as a string );
+FN_AppendApplicationCalcVariables("AMT_TENURE_AGE_TR_NODE","Integer", theCVScorecardVariables.AMT_TENURE_AGE_TR_NODE as a string );
+FN_AppendApplicationCalcVariables("TRACKRECORD","String", theCVScorecardVariables.TRACKRECORD as a string );
+FN_AppendApplicationCalcVariables("NODE","Integer", theCVScorecardVariables.NODE as a string );
+FN_AppendApplicationCalcVariables("CUSTOMER_SEGMENT","String", theCVScorecardVariables.CUSTOMER_SEGMENT as a string );
+FN_AppendApplicationCalcVariables("AGE_NEW_V1","Real", theCVScorecardVariables.AGE_NEW_V1 as a string );
+FN_AppendApplicationCalcVariables("AGE_NEW_V1_NODE","Integer", theCVScorecardVariables.AGE_NEW_V1_NODE as a string );
+FN_AppendApplicationCalcVariables("MAX_AGE_OF_TRADE_NODE","Integer", theCVScorecardVariables.MAX_AGE_OF_TRADE_NODE as a string );
+if(theCVScorecardVariables.RISK is (unavailable or unknown) )then{
+  theCVScorecardVariables.RISK = "MEDIUM";
+}
+FN_AppendApplicationCalcVariables("SCORECARD_RISK","String", theCVScorecardVariables.RISK as a string );
+FN_AppendApplicationCalcVariables("NUM_VEHICLE_NEW_NODE","Integer", theCVScorecardVariables.NUM_VEHICLE_NEW_NODE as a string );
+FN_AppendApplicationCalcVariables("RESI_OWNERSHIP","String", theCVScorecardVariables.RESI_OWNERSHIP as a string );
+FN_AppendApplicationCalcVariables("NTC","Boolean", theCVScorecardVariables.NTC as a string );
+FN_AppendApplicationCalcVariables("SOURCING_CUBE","String", theCVScorecardVariables.SOURCING_CUBE as a string );
+
+FN_AppendApplicationCalcVariables("REGION_CUBE","String", theCVScorecardVariables.REGION_CUBE as a string );
+FN_AppendApplicationCalcVariables("UV_REP_SEGMENT","String", theCVScorecardVariables.UV_REP_SEGMENT as a string );
+FN_AppendApplicationCalcVariables("CUST_DL_PROP_ITR","String", theCVScorecardVariables.CUST_DL_PROP_ITR as a string );
+FN_AppendApplicationCalcVariables("ASSET_AGE","Real", theCVScorecardVariables.ASSET_AGE as a string );
+FN_AppendApplicationCalcVariables("PRODUCT_CUBE_BIN","String", theCVScorecardVariables.PRODUCT_CUBE_BIN as a string );
+FN_AppendApplicationCalcVariables("CUST_DL_PROP_ITR_BIN","String", theCVScorecardVariables.CUST_DL_PROP_ITR_BIN as a string );
+FN_AppendApplicationCalcVariables("SCHEME_ID","String", theCVScorecardVariables.SCHEME_ID as a string );
+FN_AppendApplicationCalcVariables("SCORECARD_TYPE","String", theApplicationVariables.SCORECARD_TYPE as a string );
+
+
+theMessage.input.application.applicationDecision.systemDecisionDate=calendar().currentDate();
+//theMessage.input.application.applicationDecision.approvedTenor=theApplicationVariables.hlProductData.requestedTenor;
+//theMessage.input.application.applicationDecision.roi=theApplicationVariables.hlProductData.requestLoanIRR;</value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value>This function sets final decision in application decision</value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+  </instance-list>
+ </instance>
+</instantiation>

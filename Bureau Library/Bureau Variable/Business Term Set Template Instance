@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='9TNa7OcHPaZGR7CGvujy72MJUYd' name='BureauAccountVariables'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='termsetNameVH'>
+  <value>BureauAccountVariables</value>
+ </instance>
+ <instance-list ref='termVH'>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='BCfetn'>
+   <arg name='referenceId'>6IRC5wIYpPAR59pQ72dNomDdX5U</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='8ttYpP'>
+   <arg name='referenceId'>JU3WBgAmf4cCNfmyMNkHe5gtqhj</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='M1yfxg'>
+   <arg name='referenceId'>3sCBz9I0TWx0TQ0MKheZcbMimaN</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='Rx0n2p'>
+   <arg name='referenceId'>EYrY3OLdVSRe40YHY5hLCoCKH5f</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='WNmtpT'>
+   <arg name='referenceId'>UFfL2yrsJTHX3nn0Hzk5nkzFNbD</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='H2LgNB'>
+   <arg name='referenceId'>QUIrmGoofa27y2GuTDOVQj1SswS</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='BkEgbp'>
+   <arg name='referenceId'>3fyZnhtofgQ3UlhLtSjf5TYXpO6</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='7do8s8'>
+   <arg name='referenceId'>G8JAThK6ph30nMM73RHfZjVQqo2</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='AmwpAq'>
+   <arg name='referenceId'>JVD0hMZhdPAx0dK95HuDysbvXdR</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='8qfgx8'>
+   <arg name='referenceId'>CD5d9W46ylTqbommHMVHte9fkht</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='B7lmPk'>
+   <arg name='referenceId'>1vRQsVuC0nuYPBIlUcSD0ABwnWP</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='FAa8bT'>
+   <arg name='referenceId'>7jVm5zI7HIjKmc8A75586Jrhxj0</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='ODaPst'>
+   <arg name='referenceId'>6qPr9i7mD9EBby5jdXgZ3LZUA9i</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='2dIqVg'>
+   <arg name='referenceId'>1lvn04IbWjLnUsZMWEwv2QmisNi</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='Thaw3Z'>
+   <arg name='referenceId'>IDQV8htMo1oUeXmKerbKbz27G4f</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='JUNaz7'>
+   <arg name='referenceId'>RLl5nYLn6YenyeE9kuWuxTbqX1m</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='OjxNAO'>
+   <arg name='referenceId'>4VQ8hCHQlgu4S42DCCs3oirJmVc</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='BWGxRN'>
+   <arg name='referenceId'>2om2k9hblJzjvn4Jky9xCK7Lbkq</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='CmLpbh'>
+   <arg name='referenceId'>OaDNSGdDw7C8uh5SOE2nG0QQwc7</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='MUpP5c'>
+   <arg name='referenceId'>5KnK8OTloWUxLbcdhUtZK6il2mY</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='GcrtPF'>
+   <arg name='referenceId'>aTyO3yxXHQU2WDjrEZxlM4QsczM</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='HxMb8n'>
+   <arg name='referenceId'>MKkvG2Mb1gIEtGhKjHTtm8F1HoB</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='QDollN'>
+   <arg name='referenceId'>7B9ddu0FZANRhamLKHlv4H3HwYC</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='NDixi3'>
+   <arg name='referenceId'>L9eJSoDd82ahzE7RrqwocHhNQoL</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='8edVNa'>
+   <arg name='referenceId'>XNrfuMPUncTuUhQt86SYx7zDiDR</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='1L3kkM'>
+   <arg name='referenceId'>euvVrm6bZg2mwIw1LdMeg1InTy</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='9y8DcX'>
+   <arg name='referenceId'>ACUQFBumvKWj65vTCKSZwO4IJm4</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='AXlXyL'>
+   <arg name='referenceId'>8l7B3dNEBv1ze3zjPj00vi12Ypu</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='Ogc2kW'>
+   <arg name='referenceId'>ZzEQnZCzQRREXpxApiaJGvuPDWy</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='YEhDH5'>
+   <arg name='referenceId'>AcIN8QyIXazjmQPxG6VNHK9Xf6y</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='YHRPpH'>
+   <arg name='referenceId'>Pluo2ISmiUaD4YHuBAUtJ8rjZYg</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='4amLIA'>
+   <arg name='referenceId'>UVzyoa7zA9adxMcBAvNX4i19Ih4</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='Q4otoM'>
+   <arg name='referenceId'>QIonjvg4lOIuYyhMVn3tvQZLKVP</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='UxKtjY'>
+   <arg name='referenceId'>JhdoKQL6II08PFRazzTgwsPxhq</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='S70OU9'>
+   <arg name='referenceId'>F4UyKSjpgBIJfKUycTulh5fW41h</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='OQM7GJ'>
+   <arg name='referenceId'>LKYOC9zGOPcJziWOFPeB2o9eWqh</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='Hv0f3z'>
+   <arg name='referenceId'>GKtQDpcwgDXqMoChGakxWzEhGu5</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='74qkoh'>
+   <arg name='referenceId'>6hpleWTzr23LKCxaWESGr0cAPUN</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='KQ25IN'>
+   <arg name='referenceId'>NV9maTQ6CtyMn5w2M1RJTgSeACZ</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='CZjLwd'>
+   <arg name='referenceId'>6lEwE5mUoMju1ehO9pPh43hO1gR</arg>
+  </item>
+ </instance-list>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='valueListCollectionVH'>
+  <instance-list ref='valueListVH'>
+  </instance-list>
+ </instance>
+ <instance ref='inputClassVH'>
+  <value>AccountList</value>
+ </instance>
+ <instance ref='termsetClassVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+ </instance>
+ <instance ref='termsetVariableNameVH'>
+  <value>varBureauAccountVariables</value>
+ </instance>
+</instantiation>

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'COUNT_FREE_DEEMED_VEHICLE')
+#Mon Jan 12 17:00:41 IST 2026
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=COUNT_FREE_DEEMED_VEHICLE
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=DpitcIWsO0XnlfJZ5UtC0cRyN0O
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

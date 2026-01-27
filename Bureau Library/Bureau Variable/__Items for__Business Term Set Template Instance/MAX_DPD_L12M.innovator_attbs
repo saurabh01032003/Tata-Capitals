@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'MAX_DPD_L12M')
+#Wed Dec 10 11:12:44 IST 2025
+innovatorItemCreationId=admin
+innovatorTemplateRef=WykjOq8kR7BSY43ddgvBan5WMen
+innovatorDisplayName=MAX_DPD_L12M
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=GKtQDpcwgDXqMoChGakxWzEhGu5
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

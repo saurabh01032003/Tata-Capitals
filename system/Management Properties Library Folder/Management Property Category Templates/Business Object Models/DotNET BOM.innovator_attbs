@@ -1,0 +1,12 @@
+#Extended attributes for Innovator file-based repository (directory: 'DotNET BOM')
+#Mon Dec 01 10:40:51 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+guid=KKGEM9SHSENQNznUz5mJ2P61uVC
+innovatorDisplayName=DotNET BOM
+subType=Management Property Category
+type=Management Properties Definition
+contentType=Template
+innovatorItemVersionId=1
+dotNetAssembly=
+target=Repository

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'DEVIATION_RCM_FLAG')
+#Tue Jan 06 16:19:55 IST 2026
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=DEVIATION_RCM_FLAG
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=C9p6rk8k3mGPU62HDqGTYQTrNXk
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

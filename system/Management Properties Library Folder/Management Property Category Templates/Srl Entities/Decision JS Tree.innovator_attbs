@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Decision JS Tree')
+#Mon Dec 01 10:40:51 IST 2025
+innovatorDisplayName=Decision JS Tree
+type=Management Properties Definition
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=LSQMmECrl5O5axMqexp2gmI1ePk
+subType=Management Property Category
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='QzixEYa1EHH8Jr6Fk8nhguBcZtu' name='RS_BODY_FUNDING_LTV'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='styleSheet'>
+ </instance>
+ <instance ref='rulesetMetadata'>
+  <instance ref='instanceName'>
+   <value></value>
+  </instance>
+  <instance ref='UniqueInstanceNameVH'>
+   <value>RS_BODY_FUNDING_LTV1</value>
+  </instance>
+  <instance ref='name'>
+   <value>RS_BODY_FUNDING_LTV</value>
+  </instance>
+  <instance ref='comment'>
+   <value></value>
+  </instance>
+ </instance>
+ <instance ref='rulesetInitialization'>
+  <instance-list ref='newEntity'>
+   <item template='QzixEYa1EHH8Jr6Fk8nhguBcZtu.New local entity template' id='BxJUSc'>
+    <instance ref='styleSheet'>
+    </instance>
+    <instance ref='comment'>
+     <value></value>
+    </instance>
+    <instance ref='entity'>
+     <value>Variable</value>
+    </instance>
+    <instance ref='name'>
+     <value>emptyString</value>
+    </instance>
+    <instance ref='entitySrlType'>
+     <value>string</value>
+    </instance>
+    <instance ref='entityTemplateList'>
+     <value>QzixEYa1EHH8Jr6Fk8nhguBcZtu.New variable</value>
+    </instance>
+    <instance-selection ref='entityTemplate'>
+     <item template='QzixEYa1EHH8Jr6Fk8nhguBcZtu.New variable' id='Cp45l1'>
+      <instance ref='__ENTITY_PROPERTIES__VH__'>
+      </instance>
+      <instance ref='initialValue'>
+       <value>""</value>
+      </instance>
+     </item>
+    </instance-selection>
+   </item>
+  </instance-list>
+ </instance>
+ <instance ref='initializationRule'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='initializationAction'>
+   <value></value>
+  </instance>
+ </instance>
+ <instance-list ref='newRules'>
+  <item template='QzixEYa1EHH8Jr6Fk8nhguBcZtu.Generic Rule Template' id='KlhDBs'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance ref='name'>
+    <value>body_Completion_Percentage</value>
+   </instance>
+   <instance ref='startDate'>
+    <value></value>
+   </instance>
+   <instance ref='endDate'>
+    <value></value>
+   </instance>
+   <instance ref='comment'>
+    <value></value>
+   </instance>
+   <instance ref='styleSheet'>
+   </instance>
+   <instance ref='ruleCondition'>
+    <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"real","elements":[{"valueType":"real","name":"bodyCompletionPercentage","fqName":"bt_assetDetails.termSetInput.bodyCompletionPercentage","externalType":"real","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"real","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"known","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"real","elements":[{"valueType":"real","name":"bodyCompletionPercentage","fqName":"bt_assetDetails.termSetInput.bodyCompletionPercentage","externalType":"real","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"real","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"available","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"real","elements":[{"valueType":"real","name":"bodyCompletionPercentage","fqName":"bt_assetDetails.termSetInput.bodyCompletionPercentage","externalType":"real","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"real","__meta_klass":"Expr"},{"opValue":"is smaller than","__meta_klass":"Operator"},{"valueType":"integer","elements":[{"valueType":"integer","instValue":"50","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+   <instance ref='ruleAction'>
+    <value>{"rootGroup":{"exprs":[{"stmt":{"valueType":"void","name":"FN_AppendAssetCalcVariables","fqName":"FN_AppendAssetCalcVariables","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"DOA","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"body completion percentage is smaller than 50","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"string","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"}],"__meta_klass":"StmtGroup"},"ctr":1,"isVisible":true,"__meta_klass":"CodeBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+  </item>
+  <item template='QzixEYa1EHH8Jr6Fk8nhguBcZtu.Generic Rule Template' id='D5BBW6'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance ref='name'>
+    <value>isOEMApproved</value>
+   </instance>
+   <instance ref='startDate'>
+    <value></value>
+   </instance>
+   <instance ref='endDate'>
+    <value></value>
+   </instance>
+   <instance ref='comment'>
+    <value></value>
+   </instance>
+   <instance ref='styleSheet'>
+   </instance>
+   <instance ref='ruleCondition'>
+    <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"isOEMApproved","fqName":"bt_assetDetails.termSetInput.isOEMApproved","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"known","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"isOEMApproved","fqName":"bt_assetDetails.termSetInput.isOEMApproved","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"available","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"isOEMApproved","fqName":"bt_assetDetails.termSetInput.isOEMApproved","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"boolean","elements":[{"valueType":"boolean","instValue":"false","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+   <instance ref='ruleAction'>
+    <value>{"rootGroup":{"exprs":[{"stmt":{"varName":"aDeviation","varTypeDesc":[{"varType":"UWCriteria"}],"__meta_klass":"VarDeclareStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","__meta_klass":"NewInstance"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","name":"outcome","fqName":"aDeviation.outcome","externalType":"com.fico.blaze.bom.cv.EnumUWCriteriaDecision","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","instValue":"EnumUWCriteriaDecision.REFER","isEnum":true,"voType":"EnumUWCriteriaDecision","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"ruleId","fqName":"aDeviation.ruleId","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"LTV_497","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonCode","fqName":"aDeviation.reasonCode","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"BODY_FUNDING","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","name":"overrideAuthority","fqName":"aDeviation.overrideAuthority","externalType":"com.fico.blaze.bom.cv.EnumUWAuthority","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","instValue":"EnumUWAuthority.L_4","isEnum":true,"voType":"EnumUWAuthority","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonPriority","fqName":"aDeviation.reasonPriority","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"3","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetAssetDecisionDeviations","fqName":"FN_SetAssetDecisionDeviations","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"UWCriteria","externalType":"com.fico.blaze.bom.cv.UWCriteria","valueExpr":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"UWCriteria","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"DeviationDetails","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","name":"emptyString","fqName":"emptyString","externalType":"string","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetAssetDecisionRuleAudit","fqName":"FN_SetAssetDecisionRuleAudit","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"RS_BODY_FUNDING_LTV","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"Body_Funding","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"}],"__meta_klass":"StmtGroup"},"ctr":1,"isVisible":true,"__meta_klass":"CodeBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+  </item>
+  <item template='QzixEYa1EHH8Jr6Fk8nhguBcZtu.Generic Rule Template' id='9bc0hv'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance ref='name'>
+    <value>BodyCostMoreThanGrid</value>
+   </instance>
+   <instance ref='startDate'>
+    <value></value>
+   </instance>
+   <instance ref='endDate'>
+    <value></value>
+   </instance>
+   <instance ref='comment'>
+    <value></value>
+   </instance>
+   <instance ref='styleSheet'>
+   </instance>
+   <instance ref='ruleCondition'>
+    <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"bodyCostIsMoreThanGrid","fqName":"bt_assetDetails.termSetInput.bodyCostIsMoreThanGrid","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"known","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"bodyCostIsMoreThanGrid","fqName":"bt_assetDetails.termSetInput.bodyCostIsMoreThanGrid","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"available","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"bodyCostIsMoreThanGrid","fqName":"bt_assetDetails.termSetInput.bodyCostIsMoreThanGrid","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"boolean","elements":[{"valueType":"boolean","instValue":"true","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+   <instance ref='ruleAction'>
+    <value>{"rootGroup":{"exprs":[{"stmt":{"varName":"aDeviation","varTypeDesc":[{"varType":"UWCriteria"}],"__meta_klass":"VarDeclareStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","__meta_klass":"NewInstance"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","name":"outcome","fqName":"aDeviation.outcome","externalType":"com.fico.blaze.bom.cv.EnumUWCriteriaDecision","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","instValue":"EnumUWCriteriaDecision.REFER","isEnum":true,"voType":"EnumUWCriteriaDecision","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"ruleId","fqName":"aDeviation.ruleId","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"LTV_498","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonCode","fqName":"aDeviation.reasonCode","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"BODY_FUNDING","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","name":"overrideAuthority","fqName":"aDeviation.overrideAuthority","externalType":"com.fico.blaze.bom.cv.EnumUWAuthority","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","instValue":"EnumUWAuthority.L_4","isEnum":true,"voType":"EnumUWAuthority","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonPriority","fqName":"aDeviation.reasonPriority","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"3","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetAssetDecisionDeviations","fqName":"FN_SetAssetDecisionDeviations","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"UWCriteria","externalType":"com.fico.blaze.bom.cv.UWCriteria","valueExpr":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"UWCriteria","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"DeviationDetails","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","name":"emptyString","fqName":"emptyString","externalType":"string","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetAssetDecisionRuleAudit","fqName":"FN_SetAssetDecisionRuleAudit","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"RS_BODY_FUNDING_LTV","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"Body_Funding","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"}],"__meta_klass":"StmtGroup"},"ctr":1,"isVisible":true,"__meta_klass":"CodeBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+  </item>
+  <item template='QzixEYa1EHH8Jr6Fk8nhguBcZtu.Generic Rule Template' id='YtuP7X'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance ref='name'>
+    <value>GSTpaidPerformaisNotAvailable</value>
+   </instance>
+   <instance ref='startDate'>
+    <value></value>
+   </instance>
+   <instance ref='endDate'>
+    <value></value>
+   </instance>
+   <instance ref='comment'>
+    <value></value>
+   </instance>
+   <instance ref='styleSheet'>
+   </instance>
+   <instance ref='ruleCondition'>
+    <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"missingGSTProformaGrid","fqName":"bt_assetDetails.termSetInput.missingGSTProformaGrid","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"known","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"missingGSTProformaGrid","fqName":"bt_assetDetails.termSetInput.missingGSTProformaGrid","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"available","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"missingGSTProformaGrid","fqName":"bt_assetDetails.termSetInput.missingGSTProformaGrid","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"boolean","elements":[{"valueType":"boolean","instValue":"true","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+   <instance ref='ruleAction'>
+    <value>{"rootGroup":{"exprs":[{"stmt":{"varName":"aDeviation","varTypeDesc":[{"varType":"UWCriteria"}],"__meta_klass":"VarDeclareStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","__meta_klass":"NewInstance"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","name":"outcome","fqName":"aDeviation.outcome","externalType":"com.fico.blaze.bom.cv.EnumUWCriteriaDecision","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","instValue":"EnumUWCriteriaDecision.REFER","isEnum":true,"voType":"EnumUWCriteriaDecision","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"ruleId","fqName":"aDeviation.ruleId","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"LTV_499","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonCode","fqName":"aDeviation.reasonCode","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"BODY_FUNDING","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","name":"overrideAuthority","fqName":"aDeviation.overrideAuthority","externalType":"com.fico.blaze.bom.cv.EnumUWAuthority","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","instValue":"EnumUWAuthority.L_4","isEnum":true,"voType":"EnumUWAuthority","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonPriority","fqName":"aDeviation.reasonPriority","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"4","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetAssetDecisionDeviations","fqName":"FN_SetAssetDecisionDeviations","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"UWCriteria","externalType":"com.fico.blaze.bom.cv.UWCriteria","valueExpr":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"UWCriteria","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"DeviationDetails","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","name":"emptyString","fqName":"emptyString","externalType":"string","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetAssetDecisionRuleAudit","fqName":"FN_SetAssetDecisionRuleAudit","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"RS_BODY_FUNDING_LTV","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"Body_Funding","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"}],"__meta_klass":"StmtGroup"},"ctr":1,"isVisible":true,"__meta_klass":"CodeBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+  </item>
+  <item template='QzixEYa1EHH8Jr6Fk8nhguBcZtu.Generic Rule Template' id='H2oZLL'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance ref='name'>
+    <value>bodyFundingWithoutVerification</value>
+   </instance>
+   <instance ref='startDate'>
+    <value></value>
+   </instance>
+   <instance ref='endDate'>
+    <value></value>
+   </instance>
+   <instance ref='comment'>
+    <value></value>
+   </instance>
+   <instance ref='styleSheet'>
+   </instance>
+   <instance ref='ruleCondition'>
+    <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"isBodyFundingUnverified","fqName":"bt_assetDetails.termSetInput.isBodyFundingUnverified","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"known","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"isBodyFundingUnverified","fqName":"bt_assetDetails.termSetInput.isBodyFundingUnverified","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"special","elements":[{"valueType":"special","instValue":"available","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"},{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"isBodyFundingUnverified","fqName":"bt_assetDetails.termSetInput.isBodyFundingUnverified","externalType":"boolean","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"boolean","elements":[{"valueType":"boolean","instValue":"true","voType":"boolean","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+   <instance ref='ruleAction'>
+    <value>{"rootGroup":{"exprs":[{"stmt":{"varName":"aDeviation","varTypeDesc":[{"varType":"UWCriteria"}],"__meta_klass":"VarDeclareStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","__meta_klass":"NewInstance"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","name":"outcome","fqName":"aDeviation.outcome","externalType":"com.fico.blaze.bom.cv.EnumUWCriteriaDecision","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","instValue":"EnumUWCriteriaDecision.REFER","isEnum":true,"voType":"EnumUWCriteriaDecision","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"ruleId","fqName":"aDeviation.ruleId","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"LTV_500","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonCode","fqName":"aDeviation.reasonCode","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"BODY_FUNDING","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","name":"overrideAuthority","fqName":"aDeviation.overrideAuthority","externalType":"com.fico.blaze.bom.cv.EnumUWAuthority","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","instValue":"EnumUWAuthority.L_4","isEnum":true,"voType":"EnumUWAuthority","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonPriority","fqName":"aDeviation.reasonPriority","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"5","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetAssetDecisionDeviations","fqName":"FN_SetAssetDecisionDeviations","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"UWCriteria","externalType":"com.fico.blaze.bom.cv.UWCriteria","valueExpr":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"UWCriteria","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"DeviationDetails","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","name":"emptyString","fqName":"emptyString","externalType":"string","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetAssetDecisionRuleAudit","fqName":"FN_SetAssetDecisionRuleAudit","externalType":"void","family":"function","params":[{"name":"","valueType":"AssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","valueExpr":{"valueType":"AssetDecision","elements":[{"valueType":"AssetDecision","name":"theAssetDecision","fqName":"theAssetDecision","externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.AssetDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"RS_BODY_FUNDING_LTV","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"Body_Funding","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"}],"__meta_klass":"StmtGroup"},"ctr":1,"isVisible":true,"__meta_klass":"CodeBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+  </item>
+ </instance-list>
+ <instance ref='rulesetParameters'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='EJSXrs'>
+    <instance ref='ParameterNameVH'>
+     <value>bt_assetDetails</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>BT_AssetDetailsVariable</value>
+    </instance>
+   </item>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='XaUW8Z'>
+    <instance ref='ParameterNameVH'>
+     <value>theSchemeDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>SchemeDecision</value>
+    </instance>
+   </item>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='F6fH7k'>
+    <instance ref='ParameterNameVH'>
+     <value>theAssetDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>AssetDecision</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+ <instance ref='rulesetReturnType'>
+  <value>void</value>
+ </instance>
+</instantiation>

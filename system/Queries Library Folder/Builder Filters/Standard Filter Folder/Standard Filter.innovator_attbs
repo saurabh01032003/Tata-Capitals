@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'Standard Filter')
+#Mon Dec 01 10:40:46 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Standard Filter
+type=Filter
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Tf8oDnPomz6XKLxc5atSbep5aE8
+innovatorLastModifiedUser=admin
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template
+innovatorItemVersionId=1

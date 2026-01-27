@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Plural Type Operators Provider')
+#Mon Dec 01 10:40:46 IST 2025
+innovatorDisplayName=Plural Type Operators Provider
+type=Generic
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=6l17bp8NZtS7e3pOHVEw5YdYUSd
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

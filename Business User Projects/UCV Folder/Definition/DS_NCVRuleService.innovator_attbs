@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'DS_NCVRuleService')
+#Wed Jan 21 19:12:07 IST 2026
+innovatorDisplayName=DS_UCVRuleService
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=UpPoGlowHhPv8Kn1eva3wR1zatU
+subType=Rule Service Definition
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Fixed

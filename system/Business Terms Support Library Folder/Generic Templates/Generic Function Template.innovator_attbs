@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Generic Function Template')
+#Mon Dec 01 10:40:49 IST 2025
+managementProperty.Test\ Case=
+innovatorDisplayName=Generic Function Template
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template
+managementProperty.Test\ Role=None

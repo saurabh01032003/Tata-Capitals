@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_SpecialSchemeCallingNCV'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_SpecialSchemeCallingNCV1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_SpecialSchemeCallingNCV</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[abc is a string;
+FN_SetAssetCategory();
+////////////////////////////////scheme initilization //////////////
+      schemeDecisions is some array of SchemeDecision initially theApplicationVariables.product.productDecision.schemeDecision as a array of SchemeDecision ;
+theSchemeDecision.schemeId = theApplicationVariables.product.schemeId; // "MAGIC_0720_V2";
+  	  theSchemeDecision.schemeName = "sn";
+
+theSchemeDecision.calculatedVariables = a array of CalculatedVariables as a fixed array of CalculatedVariables;
+theSchemeDecision.messages = a array of String as a fixed array of String;
+theSchemeDecision.ruleAudits=a array of RuleAuditData as a fixed array of RuleAuditData;
+theSchemeDecision.deviationsDetails=an array of UWCriteria as a fixed array of UWCriteria;
+theSchemeDecision.eligibilityRules=an array of UWCriteria as a fixed array of UWCriteria;
+
+
+
+////////////////////////////////////////
+for each
+  BT_AssetDetailsVariable in theApplicationVariables.assetDetails such that(it.termSetInput<> null
+      // and it.termSetInput.schemeId is (known and available) and theApplicationVariables.product.schemeId is (known and available) and it.termSetInput.schemeId = theApplicationVariables.product.schemeId
+      ) do {
+    theAssetDecision is some AssetDecision initially an AssetDecision;
+    theAssetDecision.deviationsDetails = an array of UWCriteria as a fixed array of UWCriteria;
+ if (theApplicationVariables.product.schemeId is(known and available) and(theApplicationVariables.product.schemeId = ("SCHOOL_0517_NTML" or "SCHOOL_0517_V2")))
+      then {
+        RS_School_Funding(it.termSetInput, theSchemeDecision);
+      }
+	    if (theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "FTU" and theApplicationVariables.product.schemeId is(known and available) and theApplicationVariables.product.schemeId = (ignoring case) ("RENT_0824_STB_4_V2" or "RENT_0824_STB_2_V2" or "RENT_0824_STBLE2V2"))
+      then {
+        RS_RENTED_PROFILE_LTV(it.termSetInput, theAssetDecision, theSchemeDecision);
+      }
+	  
+	  else if (theApplicationVariables.product.schemeId is(known and available) and theApplicationVariables.product.schemeId = (ignoring case) "ATAMNIRBHAR_MHCVV2")
+      then {
+        RS_ATAMNIRBHAR(it.termSetInput, theSchemeDecision);
+        abc = DTAB_ATAMNIRBHAR_LTV(it, theAssetDecision);
+      }
+    else if (theApplicationVariables.product.schemeId is(known and available) and theApplicationVariables.product.schemeId = (ignoring case) "CAPTIVE_816_V2")
+      then {
+        RS_SPECIAL_CAPTIVE(it.termSetInput, theSchemeDecision);
+      }
+	   else if (theApplicationVariables.product.schemeId is(known and available) and theApplicationVariables.product.schemeId = (ignoring case) "MAGIC_0720_V2")
+      then { 
+  //   if(theApplicationVariables.schemeId =(ignoring case) "MAGIC_0720_V2")then
+//{
+      
+//}
+        RS_MAGIC(it.termSetInput, theSchemeDecision);
+        abc = DTAB_LTV_MAGIC(it, theAssetDecision);
+      }
+    else if (theApplicationVariables.product.schemeId is(known and available) and theApplicationVariables.product.schemeId = (ignoring case) "ACE_EV_0523_V2")
+      then {
+        RS_ACE_EV(it.termSetInput, theSchemeDecision);
+        abc = DTAB_LTV_ACE_EV(it, theAssetDecision);
+      }
+
+    else if (theApplicationVariables.product.schemeId is(known and available) and(theApplicationVariables.product.schemeId = ("RTLCAPTIVE_0525"))) 
+      then {
+        RS_RETAIL_CAPTIVE(it.termSetInput, theSchemeDecision);
+        abc = DTAB_RTLCAPTIVE_LTV(it, theAssetDecision);
+      }
+
+    else if (theApplicationVariables.product.schemeId is(known and available) and(theApplicationVariables.product.schemeId = ("INTRA_BOOSTER_0525")))
+      then {
+        RS_INTRA_BOOSTER(it.termSetInput, theSchemeDecision);
+        abc = DTAB_INTRA_BOOSTER_LTV(it, theAssetDecision);
+      }
+
+    else if (theApplicationVariables.product.schemeId is(known and available) and(theApplicationVariables.product.schemeId = ("ACE_BOOSTER_0525")))
+      then {
+        RS_ACE_BOOSTER(it.termSetInput, theSchemeDecision);
+        abc = DTAB_ACE_BOOSTER_LTV(it, theAssetDecision)
+      }
+
+    else if (theApplicationVariables.product.schemeId is(known and available) and(theApplicationVariables.product.schemeId = ("SPLNALAGAR_V2")))
+      then {
+        RS_SPLNALAGAR(it.termSetInput, theSchemeDecision);
+        abc = DTAB_SPLNALAGAR_LTV(it, theAssetDecision);
+      }
+
+    else if (theApplicationVariables.product.schemeId is(known and available) and(theApplicationVariables.product.schemeId = ("ACE_PRO_0625"))) 
+      then {
+        RS_ACE_PRO_BOOSTER(it.termSetInput, theSchemeDecision);
+        abc = DTAB_ACE_PRO_BOOSTER_LTV(it, theAssetDecision);
+	  
+	  }
+   if (it.LTV contains text(ignoring case) "LTV")
+      then {
+        it.LTV = it.termSetInput.onRoadLTV as a string;
+      }
+    FN_AppendAssetCalcVariables(theAssetDecision, "MAX_LTV", it.LTV as a string, "Real");
+  theAssetDecision=FN_Eligibility(it,theAssetDecision);
+    assetDecision is some array of AssetDecision initially theSchemeDecision.assetDecision as a array of AssetDecision;
+    assetDecision.append(theAssetDecision);
+    theSchemeDecision.assetDecision = assetDecision as a fixed array of AssetDecision;	  
+	  }
+	  if (theApplicationVariables.product.schemeId is(known and available) and(theApplicationVariables.product.schemeId = ("SCHOOL_0517_NTML" or "SCHOOL_0517_V2")))
+      then {
+	  RS_School_Funding_Financial_Norms(theSchemeDecision);
+	  }
+	  
+	  for each
+  BT_ApplicantVariables in theApplicationVariables.applicants do {
+     theBlazeApplicant is some BT_ApplicantVariables initially it;
+	      if (theBlazeApplicant.IS_FI_WAIVER = false and theApplicationVariables.product.schemeId is not equal to(ignoring case)("RENT_0824_STB_4_V2" and "RENT_0824_STB_2_V2" and "RENT_0824_STBLE2V2"))
+      then {
+        RS_FI_NORMS(theSchemeDecision, theBlazeApplicant);
+  }
+  for each
+    AddressDetails in it.termSetInput.address such that(it<> null) do {
+      if (theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "FTU" and theApplicationVariables.product.schemeId is(known and available) and theApplicationVariables.product.schemeId = (ignoring case) ("RENT_0824_STB_4_V2" or "RENT_0824_STB_2_V2" or "RENT_0824_STBLE2V2"))
+        then {
+          RS_RENTED_PROFILE(it, theMessage.input.application.assetDetails[0], theBlazeApplicant, theSchemeDecision);
+        }
+    }
+  }
+schemeDecisions.append(theSchemeDecision);
+theApplicationVariables.product.productDecision.schemeDecision=schemeDecisions as a fixed array of SchemeDecision;
+]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='OWwcyJ'>
+    <instance ref='ParameterNameVH'>
+     <value>theSchemeDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>SchemeDecision</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

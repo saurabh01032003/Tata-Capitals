@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'System Library')
+#Mon Dec 01 10:40:50 IST 2025
+innovatorItemCreationId=Template Developer
+innovatorTemplateRef=ProjectEntityTemplate
+isSystemTemplate=true
+innovatorDisplayName=System Library
+type=Project
+innovatorShortDesc=
+innovatorItemType=Innovator instance
+target=Repository
+system.library.project.version=7.8.0.0
+guid=1ie0zOvN2aM1BaPfZLVRqRQ2p5N
+subType=None
+innovatorItemVersionId=1
+contentType=Fixed

@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_Enquiry_Check_L3M')
+#Thu Jan 08 16:11:24 IST 2026
+contentType=Instance
+guid=VqND05wu9Ow3wFDHpdlWxutmSPu
+innovatorDisplayName=RS_Enquiry_Check_L3M
+innovatorLastModifiedUser=admin
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Test\ Case=
+managementProperty.Test\ Role=None
+subType=None
+target=SRL
+type=SRL Ruleset

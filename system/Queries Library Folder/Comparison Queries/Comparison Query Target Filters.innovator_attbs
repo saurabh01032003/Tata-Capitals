@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Comparison Query Target Filters')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorDisplayName=Comparison Query Target Filters
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=NTs76wzKWp3pl1jLAaQsyE679tJ
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'Entity Type Provider')
+#Mon Dec 01 10:40:46 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Entity Type Provider
+type=Value List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=E8Y7jfwzhFMFJBzxr0XFH3mgLvf
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

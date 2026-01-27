@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_Body_Funding_Tenure')
+#Fri Jan 09 17:28:00 IST 2026
+contentType=Instance
+guid=9sjGZ6XsxPDeTXhsRmXaadchRnK
+innovatorDisplayName=RS_Body_Funding_Tenure
+innovatorLastModifiedUser=admin
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Test\ Case=
+managementProperty.Test\ Role=None
+subType=None
+target=SRL
+type=SRL Ruleset

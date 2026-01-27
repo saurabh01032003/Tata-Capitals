@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='IS_REQ_GUAR_18M_40PCT'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>IS_REQ_GUAR_18M_40PCT</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>boolean</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='IeB1aM'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[
+
+theApplicationVariables.IS_REQ_GUAR_18M_40PCT = false;
+cumulativePOS is a real initially 0; 
+
+for each BT_ApplicantVariables in theApplicationVariables.applicants such that(it.termSetInput.applicantType is (known and available) and it.termSetInput.applicantType = EnumApplicantType.GUARANTOR) do {
+ for each LiabilitiesDetails in it.termSetInput.liabilityDetails such that(it.toBeConsideredForRTR is (known and available) and 
+ it.toBeConsideredForRTR = true and it.noOfEmiPaid is (known and available) and it.noOfEmiPaid > 18 
+ and it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR")) do{
+          cumulativePOS += it.principalOutstanding;
+ }
+}
+if((cumulativePOS / theMessage.input.application.products[0].requestedLoanAmount) = 0.4) then{
+ theApplicationVariables.IS_REQ_GUAR_18M_40PCT = true;
+}
+
+FN_AppendApplicationCalcVariables("IS_REQ_GUAR_18M_40PCT", "boolean", theApplicationVariables.IS_REQ_GUAR_18M_40PCT  as a string);]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='KDIqEx'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='Bd7qdS'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: '__BA_DSA Configuration Template')
+#Mon Dec 01 10:40:50 IST 2025
+innovatorDisplayName=__BA_DSA Configuration Template
+type=Information
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=JoLeXBK1WeqOGrQTnOH40cgHLyD
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

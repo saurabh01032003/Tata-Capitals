@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_IntilizationApplicantDecisionData'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_IntilizationApplicantDecisionData1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_IntilizationApplicantDecisionData</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value>applicantVariables.termSetInput.applicantDecision= a ApplicantDecision;
+
+//Initializing Applicant specific response fields.
+
+
+applicantVariables.bureauVariables = a BureauVariables;
+applicantVariables.bureauVariables.accountVariables = a BureauAccountVariables;
+applicantVariables.bureauVariables.enquiryVariables= a BureauEnquiryVariables;
+applicantVariables.bureauVariables.addressVariables= a BureauAddressVariables;
+
+
+applicantVariables.termSetInput.applicantDecision.UWCriterias=an array of UWCriteria as a fixed array of UWCriteria;
+applicantVariables.termSetInput.applicantDecision.calculatedVariables=an array of CalculatedVariables as a fixed array of CalculatedVariables;
+applicantVariables.termSetInput.applicantDecision.bureauBasedCommitmentDTls=a BureauBasedCommitmentDetails;
+applicantVariables.termSetInput.applicantDecision.bureauBasedCommitmentDTls.existingAccountCommitment=an array of ExistingAccountCommitment as a fixed array of ExistingAccountCommitment;
+applicantVariables.termSetInput.applicantDecision.bureauBasedIncomeEstimation= a BureauBasedIncomeEstimation;
+applicantVariables.termSetInput.applicantDecision.bureauBasedIncomeEstimation.existingAccountIncomeDtls=an array of ExistingAccountIncomeDtls as a fixed array of ExistingAccountIncomeDtls;</value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='CDUiXU'>
+    <instance ref='ParameterNameVH'>
+     <value>applicantVariables</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>BT_ApplicantVariables</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

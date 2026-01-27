@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='No_OF_FINANCIALS_MET'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>NO_OF_FINANCIALS_MET</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>integer</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='66hi1G'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[theApplicationVariables.NO_OF_FINANCIALS_MET =0; 
+
+if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfy((it.termSetInput.applicantType = EnumApplicantType.PRIMARY or it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT) and
+it.termSetInput.financialDetails <> null and it.termSetInput.financialDetails is (known and available) and it.termSetInput.financialDetails.currentYearFinancials <> null and it.termSetInput.financialDetails.currentYearFinancials is (known and available) and
+it.termSetInput.financialDetails.currentYearFinancials.curYearBalanceSheet <> null and it.termSetInput.financialDetails.currentYearFinancials.curYearBalanceSheet is (known and available)
+and  it.termSetInput.financialDetails.currentYearFinancials.curYearBalanceSheet.totalNetworth as a string <> null and it.termSetInput.financialDetails.currentYearFinancials.curYearBalanceSheet.totalNetworth is (known and available ) and it.termSetInput.financialDetails.currentYearFinancials.curYearBalanceSheet.totalNetworth > 0))then{
+  
+			theApplicationVariables.NO_OF_FINANCIALS_MET +=1;
+}
+if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfy( (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT) and
+it.termSetInput.financialDetails <> null and it.termSetInput.financialDetails is (known and available) and it.termSetInput.financialDetails.currentYearFinancials <> null and it.termSetInput.financialDetails.currentYearFinancials is (known and available) and
+it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails <> null and it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails is (known and available)
+and it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails.turnover as a string <> null and  it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails.turnover is (known and available) and it.termSetInput.financialDetails.previousYearFinancials <> null and it.termSetInput.financialDetails.previousYearFinancials is (known and available) 
+and it.termSetInput.financialDetails.previousYearFinancials.prevYearProfitAndLossAccountDetails <> null and it.termSetInput.financialDetails.previousYearFinancials.prevYearProfitAndLossAccountDetails is (known and available)   and it.termSetInput.financialDetails.previousYearFinancials.prevYearProfitAndLossAccountDetails.turnover as a string <> null and  it.termSetInput.financialDetails.previousYearFinancials.prevYearProfitAndLossAccountDetails.turnover is (known and available) 
+and it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails.turnover > it.termSetInput.financialDetails.previousYearFinancials.prevYearProfitAndLossAccountDetails.turnover))then{
+  
+  theApplicationVariables.NO_OF_FINANCIALS_MET += 1;
+  
+}
+if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfy( (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT) and it.termSetInput.financialDetails <> null and
+it.termSetInput.financialDetails is (known and available) and it.termSetInput.financialDetails.currentYearFinancials <> null and it.termSetInput.financialDetails.currentYearFinancials is (known and available) and it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails <> null and 
+it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails is (known and available) and it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails.cashProfits as a string <> null and  it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails.cashProfits is (known and available) and
+								it.termSetInput.financialDetails.currentYearFinancials.curYearProfitAndLossAccountDetails.cashProfits > 0 ))then{
+                                  
+  theApplicationVariables.NO_OF_FINANCIALS_MET += 1;
+                                  
+}
+
+if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfy(
+    (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT) and
+     it.termSetInput.financialDetails <> null and it.termSetInput.financialDetails is (known and available) and
+    it.termSetInput.financialDetails.currentYearFinancials <> null and  it.termSetInput.financialDetails.currentYearFinancials is (known and available) and it.termSetInput.financialDetails.currentYearFinancials.computedFinancialRatio <> null and it.termSetInput.financialDetails.currentYearFinancials.computedFinancialRatio is (known and available) and
+    at least 1 CalculatedVariables in it.termSetInput.financialDetails.currentYearFinancials.computedFinancialRatio satisfy (it.fieldName is (known and available) and it.fieldName = (ignoring case) "RATIO" and it.fieldValue is (known and available) and (it.fieldValue as a real) > 2))) then {
+    theApplicationVariables.NO_OF_FINANCIALS_MET += 1;
+}
+
+FN_AppendApplicationCalcVariables("NO_OF_FINANCIALS_MET", "integer", theApplicationVariables.NO_OF_FINANCIALS_MET  as a string);
+
+
+
+
+
+]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='18tHCp'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='662Hl1'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

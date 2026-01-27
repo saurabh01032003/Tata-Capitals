@@ -1,0 +1,20 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_MAGIC')
+#Wed Jan 07 15:33:18 IST 2026
+contentType=Instance
+guid=Vwm3xfXF9IX5gzmJ3P0tgMcyycR
+innovatorDisplayName=RS_MAGIC
+innovatorItemCreationId=admin
+innovatorLastModifiedUser=admin
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Test\ Case=
+managementProperty.Test\ Role=None
+subType=None
+target=SRL
+type=SRL Ruleset

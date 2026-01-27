@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_TechnicalReasonForDelay')
+#Wed Jan 21 14:47:41 IST 2026
+managementProperty.Test\ Case=
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+innovatorDisplayName=RS_TechnicalReasonForDelay
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Jrtry90dqEis2bC9pAZu45ljEK0
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

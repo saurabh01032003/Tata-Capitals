@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Functions Provider')
+#Mon Dec 01 10:40:46 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Functions Provider
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=8e7d5aKcWQ6ppj0tKpzPcviCjZt
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+innovatorItemVersionId=1
+contentType=Provider

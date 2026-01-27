@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='RESIDENCE_STABILITY'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>RESIDENCE_STABILITY</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>boolean</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='OMBh4p'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[theApplicationVariables.RESIDENCE_STABILITY = false;
+ 
+retrunFlag is a boolean initially false;
+borrowerState is a string initially "";
+borrowerCity is a string initially "";
+borrowerAddress is a string initially "";
+for each BT_ApplicantVariables in theApplicationVariables.applicants such that(it.termSetInput.applicantType = EnumApplicantType.PRIMARY)do{
+     if(it.termSetInput.customerType = EnumCustomerType.I and it.termSetInput.address <> null and it.termSetInput.address is (known and available))then{
+                for each AddressDetails in it.termSetInput.address such that(it.addressType as a string <> null and it.addressType is (known and available) and it.addressType = EnumAddressType.RESIDENCE and
+                               it.state <> null and   it.state is (known and available) and  it.city  <> null and  it.city is (known and available) and it.addressLine1 <> null and it.addressLine1 is (known and available))do{
+                      
+                         borrowerState = it.state;
+        borrowerCity = it.city;
+        borrowerAddress = portable().concat(portable().concat(portable().concat(it.addressLine1,  " "), portable().concat(it.addressLine2,  " ")), it.addressLine3); 
+                    }
+            }
+     else if(it.termSetInput.customerType = EnumCustomerType.NI and it.termSetInput.address <> null and it.termSetInput.address is (known and available))then{
+                for each AddressDetails in it.termSetInput.address such that(it.addressType as a string <> null and it.addressType is (known and available) and it.addressType = EnumAddressType.OFFICE and
+                                it.state <> null and   it.state is (known and available) and  it.city  <> null and  it.city is (known and available) and it.addressLine1 <> null and it.addressLine1 is (known and available))do{
+                      
+                         borrowerState = it.state;
+        borrowerCity = it.city;
+        borrowerAddress = portable().concat(portable().concat(portable().concat(it.addressLine1,  " "), portable().concat(it.addressLine2,  " ")), it.addressLine3); 
+                    }
+            }
+}
+
+
+if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfies((it.termSetInput.applicantType = EnumApplicantType.PRIMARY and it.termSetInput.customerType as a string <> null and it.termSetInput.customerType is (known and available) and it.termSetInput.customerType = EnumCustomerType.NI and (at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType as a string <> null and it.addressType is (known and available) and it.addressType = EnumAddressType.OFFICE and it.timeAtCurrentAddress as a string <> null and it.timeAtCurrentAddress is (known and available) and  it.timeAtCurrentAddress > 0 and it.ownershipStatus as a string <> null and it.ownershipStatus is (known and available) and it.ownershipStatus = (EnumOwnershipStatus.OWNED or EnumOwnershipStatus.PARENT)))) 
+               or (it.termSetInput.applicantType = EnumApplicantType.PRIMARY and it.termSetInput.customerType as a string <> null and it.termSetInput.customerType is (known and available)and it.termSetInput.customerType = EnumCustomerType.I and (at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType as a string <> null and it.addressType is (known and available) and it.addressType = EnumAddressType.RESIDENCE and  it.timeAtCurrentAddress > 0 and  it.ownershipStatus = (EnumOwnershipStatus.OWNED or EnumOwnershipStatus.PARENT)))) 
+               or (it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and it.IS_RELATION_WITH_APPLICANT = true and (at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType as a string <> null and it.addressType is (known and available) and it.addressType =EnumAddressType.RESIDENCE and  it.timeAtCurrentAddress > 0 and  it.ownershipStatus = (EnumOwnershipStatus.OWNED or EnumOwnershipStatus.PARENT) ) ) )))then{
+                                                              
+                   retrunFlag = true;
+}
+
+if(retrunFlag = false )then{
+    for each BT_ApplicantVariables in theApplicationVariables.applicants such that(it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and IS_RELATION_WITH_APPLICANT=true )do{
+             if(at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType = EnumAddressType.RESIDENCE and it.ownershipStatus = (EnumOwnershipStatus.OWNED or EnumOwnershipStatus.PARENT) and borrowerState = it.state))then{
+                         retrunFlag=true;
+                    }
+        }
+}
+
+if (retrunFlag = false) then {
+    for each BT_ApplicantVariables in theApplicationVariables.applicants such that(it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and IS_RELATION_WITH_APPLICANT=true)do{
+            coApplicantResiAdd is some AddressDetails; 
+            coApplicantAddress is an string initially "";
+            for each AddressDetails in it.termSetInput.address such that(it.addressType is (known and available) and it.addressType = EnumAddressType.RESIDENCE and it.addressLine1 is (known and available))do{         
+                coApplicantResiAdd=it;
+                     coApplicantResiAdd = it;
+                     coApplicantAddress = portable().concat(portable().concat(portable().concat(it.addressLine1,  " "), portable().concat(it.addressLine2,  " ")), it.addressLine3); 
+                }
+            if(coApplicantAddress = borrowerAddress and coApplicantResiAdd.timeAtCurrentAddress > 24 and borrowerCity = coApplicantResiAdd.city and  coApplicantResiAdd.ownershipStatus = EnumOwnershipStatus.RENTED and coApplicantResiAdd.timeAtCurrentCity>24 )then{
+                     retrunFlag = true;
+                }
+        }
+}
+
+if (retrunFlag=false) then {
+      for each BT_ApplicantVariables in theApplicationVariables.applicants such that 
+        (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or (it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and IS_RELATION_WITH_APPLICANT = true))do{
+               thebtapplicant is some BT_ApplicantVariables initially it;
+               if(it.termSetInput.customerType = EnumCustomerType.I )then{
+                   if((at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType = EnumAddressType.RESIDENCE and ((it.timeAtCurrentAddress > 12 and it.timeAtCurrentAddress <=24) or (it.timeAtCurrentCity > 12 and it.timeAtCurrentCity <= 24)) )))then{
+       if (every LiabilitiesDetails in thebtapplicant.termSetInput.liabilityDetails satisfies(it.toBeConsideredForRTR = true and it.trackRecord = (ignoring case)("ETR" or "GTR" or "ATR") and it.noOfEmiPaid >=12)) then {retrunFlag = true;}
+                             
+                   if(at least 1 LiabilitiesDetails in thebtapplicant.termSetInput.liabilityDetails satisfies(it.trackRecord=(ignoring case)("etr" or "ptr"))) then {
+                            retrunFlag=false;
+                        }
+               }
+                if(it.termSetInput.customerType = EnumCustomerType.NI )then{
+                   if((at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType = EnumAddressType.OFFICE and ((it.timeAtCurrentAddress > 12 and it.timeAtCurrentAddress <=24) or (it.timeAtCurrentCity > 12 and it.timeAtCurrentCity <= 24)) )))then{
+                             if (every LiabilitiesDetails in thebtapplicant.termSetInput.liabilityDetails satisfies(it.toBeConsideredForRTR = true and it.trackRecord = (ignoring case)("ETR" or "GTR" or "ATR") and it.noOfEmiPaid >=12)) then {retrunFlag = true;}
+                        }
+                   if(at least 1 LiabilitiesDetails in thebtapplicant.termSetInput.liabilityDetails satisfies(it.trackRecord=(ignoring case)("etr" or "ptr"))) then {
+                            retrunFlag=false;
+                        }
+               }
+               
+             }
+}}
+
+
+if (retrunFlag=false) then {
+     for each BT_ApplicantVariables in theApplicationVariables.applicants such that(it.termSetInput.applicantType = EnumApplicantType.PRIMARY)do{
+                 if(it.termSetInput.customerType = EnumCustomerType.I)then{
+                            if(at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType = EnumAddressType.RESIDENCE and ((it.timeAtCurrentAddress > 12 and it.timeAtCurrentAddress <=24) or (it.timeAtCurrentCity > 12 and it.timeAtCurrentCity <= 24))))then{
+                                     if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfies(it.termSetInput.applicantType = EnumApplicantType.GUARANTOR and (at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType = EnumAddressType.RESIDENCE and it.city = borrowerCity and it.timeAtCurrentAddress > 12 and it.ownershipStatus =( EnumOwnershipStatus.PARENT or EnumOwnershipStatus.OWNED)))))then{
+                                                 retrunFlag=true;
+                                            }
+                                }
+                        }
+                 else if(it.termSetInput.customerType = EnumCustomerType.NI)then{
+                            if(at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType = EnumAddressType.OFFICE and ((it.timeAtCurrentAddress > 12 and it.timeAtCurrentAddress <=24) or (it.timeAtCurrentCity > 12 and it.timeAtCurrentCity <= 24))))then{
+                                     if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfies(it.termSetInput.applicantType = EnumApplicantType.GUARANTOR and (at least 1 AddressDetails in it.termSetInput.address satisfies(it.addressType = EnumAddressType.RESIDENCE and it.city = borrowerCity and it.timeAtCurrentAddress > 12 and it.ownershipStatus =( EnumOwnershipStatus.PARENT or EnumOwnershipStatus.OWNED)))))then{
+                                                 retrunFlag=true;
+                                            }
+                                }
+                        }
+            }
+}
+
+
+if (retrunFlag=false) then {
+     CurrentPos is a real initially 0;
+      total_Exposure is a real initially 0;
+      for each BT_ApplicantVariables in theApplicationVariables.applicants such that (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or (it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and IS_RELATION_WITH_APPLICANT = true))do{
+                   for each LiabilitiesDetails in it.termSetInput.liabilityDetails  do{
+                                if(dateClosed is not null)then {CurrentPos += it.principalOutstanding;
+                            }}
+             }
+     total_Exposure = CurrentPos + theApplicationVariables.product.requestedLoanAmount;
+     if(total_Exposure < 1000000)then{
+                 for each BT_ApplicantVariables in theApplicationVariables.applicants such that (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or (it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and IS_RELATION_WITH_APPLICANT = true))do{
+                          theBlazeApplicant is some BT_ApplicantVariables initially it;
+                          if(at least 1 IDDetails in it.termSetInput.idDetails satisfies(it.idType = (ignoring case ) "Commercial DL" and (calendar().date(it.idIssuedDate).subtractInDays(calendar().currentDate()).days)/30.5  > 12 ))then{
+                                    if(theBlazeApplicant.termSetInput.customerType = EnumCustomerType.I and (at least 1 AddressDetails in theBlazeApplicant.termSetInput.address satisfies(it.addressType = EnumAddressType.RESIDENCE and  it.timeAtCurrentAddress > 12 and  it.timeAtCurrentCity > 12 )) )then{
+                                             retrunFlag = true;
+                                        }
+                                    if(theBlazeApplicant.termSetInput.customerType = EnumCustomerType.NI and (at least 1 AddressDetails in theBlazeApplicant.termSetInput.address satisfies(it.addressType = EnumAddressType.OFFICE and  it.timeAtCurrentAddress > 12 and  it.timeAtCurrentCity > 12 )) )then{
+                                             retrunFlag = true;
+                                        }
+                                }
+                     }
+            }
+  
+}
+
+theApplicationVariables.RESIDENCE_STABILITY = retrunFlag;
+
+FN_AppendApplicationCalcVariables("RESIDENCE_STABILITY", "boolean", theApplicationVariables.RESIDENCE_STABILITY  as a string);
+]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='KcfIfB'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='8FhqLx'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

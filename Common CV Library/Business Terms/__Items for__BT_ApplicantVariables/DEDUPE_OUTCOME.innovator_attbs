@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'DEDUPE_OUTCOME')
+#Thu Dec 04 13:04:41 IST 2025
+contentType=Instance
+guid=6WTLqiihkJkqtCDEaVAmJ3lBCxZ
+innovatorDisplayName=DEDUPE_OUTCOME
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+isSeparateStoredSubInstance=true
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Business Term
+target=SRL
+type=SRL Project Items

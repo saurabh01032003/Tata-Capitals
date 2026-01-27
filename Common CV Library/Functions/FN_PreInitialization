@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_PreInitialization'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_PreInitialization1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_PreInitialization</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[//Initialize BTC
+theMessage = a BT_Message;
+theMessage.input = message;
+theMessage.application = a BT_ApplicationVariables;  
+// Capturing the request time stamp
+aRequestTimeStamp is a timestamp initially calendar().currentTimestamp(true);  	
+theMessage.input.blazeRequestTime =  aRequestTimeStamp.format("yyyy-MM-dd'T'HH:mm:ss'Z'");
+//Initializing Application and Applicant business term variables 
+blazeApplicantArray is some array of BT_ApplicantVariables initially an array of BT_ApplicantVariables;
+blazeApplicant is some BT_ApplicantVariables;
+for each Applicant in message.application.applicants do 
+{
+	blazeApplicant= a BT_ApplicantVariables;
+	blazeApplicant.termSetInput=it;
+	blazeApplicantArray.append(blazeApplicant);
+	if(it.applicantType=EnumApplicantType.PRIMARY) then
+	theMessage.application.primaryApplicant = blazeApplicant;
+}
+theMessage.application.applicants=blazeApplicantArray;
+theApplicationVariables=theMessage.application;
+theApplicationVariables.applicants = blazeApplicantArray;
+blazeAssetArray is some array of BT_AssetDetailsVariable initially an array of BT_AssetDetailsVariable;
+blazeAsset is some BT_AssetDetailsVariable;
+for each AssetDetails in message.application.assetDetails do{
+  blazeAsset = a BT_AssetDetailsVariable;
+  blazeAsset.termSetInput = it;
+  blazeAssetArray.append(blazeAsset);
+}
+theMessage.application.assetDetails=blazeAssetArray;
+theApplicationVariables.assetDetails = blazeAssetArray;
+//Initializing product specific variables.
+if(message.application.products <> null and message.application.products.count>0) then
+{
+	theMessage.application.product=message.application.products[0];
+	//theApplicationVariables.schemeId=theMessage.application.product.schemeId;
+    theApplicationVariables.product = theMessage.input.application.products[0];
+//  if(theMessage.input.application.products[0].preApprovedOffer.count > 0 and theMessage.input.application.products[0].preApprovedOffer[0] as a string <> null and theMessage.input.application.products[0].preApprovedOffer[0] as a string  <> "")then
+  //  theApplicationVariables.preApprovedOffer = theMessage.input.application.products[0].preApprovedOffer[0];
+}
+//Initializing application banking variables
+//Initializing application liability variables
+//Initializing other application variables
+//Initializing application decision 
+theMessage.input.application.applicationDecision = an ApplicationDecision;
+theMessage.input.application.applicationDecision.calculatedVariables =an array of CalculatedVariables as a fixed array of CalculatedVariables;
+theMessage.input.application.applicationDecision.UWCriterias= an array of UWCriteria as a fixed array of UWCriteria;
+theMessage.input.application.applicationDecision.ruleAudits= an array of RuleAuditData as a fixed array of RuleAuditData;
+//Initializing product decision
+theApplicationVariables.product.productDecision=a ProductDecision;
+theApplicationVariables.product.productDecision.uwCriterias=an array of UWCriteria as a fixed array of UWCriteria;
+theApplicationVariables.product.productDecision.ruleAudits=an array of RuleAuditData as a fixed array of RuleAuditData;
+theApplicationVariables.product.productDecision.schemeDecision=an array of SchemeDecision as a fixed array of SchemeDecision;
+]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='LZg6JA'>
+    <instance ref='ParameterNameVH'>
+     <value>message</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>Message</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

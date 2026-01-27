@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'RTLCAPTIVE_LTV')
+#Wed Jan 21 14:34:59 IST 2026
+innovatorTemplateRef=WPSyhvrmI2UzqkhstFLV9LnSbLc
+innovatorDisplayName=DTAB_RTLCAPTIVE_LTV
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=9FKtdqPXrTQwHF4vzzwKEOUZWED
+innovatorLastModifiedUser=admin
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

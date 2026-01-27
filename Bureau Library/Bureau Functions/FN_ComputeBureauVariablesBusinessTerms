@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_ComputeBureauVariablesBusinessTerms'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_ComputeBureauScorecardVariables1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_ComputeBureauVariablesBusinessTerms</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value>//calling all bureau variable function
+FN_ALL_ENQUIRIES_SINCE_LAST_OPEN_DATE(applicantVariables);
+FN_AVG_OF_SANCAMT_CLOSED_L36M(applicantVariables);
+FN_COMPUTE_SCORE(applicantVariables);
+FN_NO_OF_MONTHS_WT_CIBIL(applicantVariables);
+FN_TR_TO_ENQ_L36M(applicantVariables);
+FN_UTILISATON_CVL(applicantVariables);
+FN_PCT_0P_L36M(applicantVariables);
+FN_AVG_DELAY(applicantVariables);
+
+if(applicantVariables.termSetInput.bureauResponse.cibilResponse.enquiryList is null or applicantVariables.termSetInput.bureauResponse.cibilResponse.enquiryList.count = 0)then{
+applicantVariables.bureauVariables.enquiryVariables.SECURE_ENQUIRY_LOAN_COUNT_EVER = -999;
+applicantVariables.bureauVariables.enquiryVariables.TOTAL_ENQ_COUNT_L12M = -999;
+applicantVariables.bureauVariables.enquiryVariables.UNSECURE_LOAN_ENQ_L12M = -999;
+applicantVariables.bureauVariables.enquiryVariables.TOTAL_ENQUIRIES_L36M = 0;
+applicantVariables.bureauVariables.enquiryVariables.TOTAL_ENQUIRIES_L6M = 0;
+applicantVariables.bureauVariables.enquiryVariables.MONTHS_SINCE_LAST_ENQ_CD = 999;
+applicantVariables.bureauVariables.enquiryVariables.MONTHS_SINCE_LAST_ENQ_PL = 999;
+applicantVariables.bureauVariables.enquiryVariables.NO_OF_ENQUIRIES_L3_MONTH = 0;
+
+ 
+//applicantVariables.bureauVariables.enquiryVariables.TR_TO_ENQ_L36M = 0;
+//applicantVariables.bureauVariables.enquiryVariables.NO_OF_MONTHS_WT_CIBIL = 0;
+
+}
+
+
+if(applicantVariables.termSetInput.bureauResponse.cibilResponse.accountList is null or applicantVariables.termSetInput.bureauResponse.cibilResponse.accountList.count = 0)then{
+
+applicantVariables.bureauVariables.accountVariables.AMT_TENURE_AGE_TR=-999;
+applicantVariables.bureauVariables.accountVariables.NO_OF_TR_OPEN_L36M=0;
+applicantVariables.bureauVariables.accountVariables.TOTAL_OF_SANCAMT_CLOSED_L36M=0;
+//applicantVariables.bureauVariables.accountVariables.UTILISATON_CVL=-999;
+//applicantVariables.bureauVariables.accountVariables.UTILISATION_LALE10L = -999;
+applicantVariables.bureauVariables.accountVariables.MAX_AGE_OF_TRADE = -999;
+applicantVariables.bureauVariables.accountVariables.MAX_AGE_OF_TRADE_OPEN = -999;
+applicantVariables.bureauVariables.accountVariables.MAX_AGE_OF_TRADE_SECURED_CLOSED = -999;
+applicantVariables.bureauVariables.accountVariables.COMM_VEH_LOAN_COMPLETED = false;
+applicantVariables.bureauVariables.accountVariables.MAX_AGE_OF_TRADE_SECURED_CLOSED=-999;
+applicantVariables.bureauVariables.accountVariables.SUM_TIMES_DECR_IN_DPD_TL_L36M= -999;
+applicantVariables.bureauVariables.accountVariables.TOTAL_LOANS=0;
+applicantVariables.bureauVariables.accountVariables.MAX_DPD_L12M = -99999999999;
+applicantVariables.bureauVariables.accountVariables.PEAK_DELAY_L12M = -99999999999;
+applicantVariables.bureauVariables.accountVariables.PEAK_DELAY_ALL = -99999999999;
+applicantVariables.bureauVariables.accountVariables.MAX_OF_SANCAMT_CLOSED=-999;
+applicantVariables.bureauVariables.accountVariables.AMT_TENURE_AGE_TR=-999;
+applicantVariables.bureauVariables.accountVariables.SECURED_LOAN = -999;
+applicantVariables.bureauVariables.accountVariables.SUM_OF_SANCAMT_CLOSED = -999;
+applicantVariables.bureauVariables.accountVariables.MIN_CIBIL_V3_SCORE_FOR_ALL_APP = 10000;
+
+
+}
+
+if(applicantVariables.termSetInput.bureauResponse.cibilResponse.addressList is null or applicantVariables.termSetInput.bureauResponse.cibilResponse.addressList.count = 0)then{
+
+
+}
+
+
+
+ 
+ 
+ </value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='SMfeNo'>
+    <instance ref='ParameterNameVH'>
+     <value>applicantVariables</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>BT_ApplicantVariables</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'CL_CUR_YR_CURRENTRATIO')
+#Mon Dec 08 13:28:13 IST 2025
+contentType=Instance
+guid=dvTyLz6VkKLPk6HwQ6HQhWajve
+innovatorDisplayName=CL_CUR_YR_CURRENTRATIO
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+isSeparateStoredSubInstance=true
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Business Term
+target=SRL
+type=SRL Project Items

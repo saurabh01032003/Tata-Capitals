@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'DTAB_LTV__FULLY_BUILT_NORMS')
+#Fri Jan 02 13:32:06 IST 2026
+innovatorTemplateRef=ExOG30hvUii8vIub5O4t8bZ9cm0
+innovatorDisplayName=DTAB_LTV__FULLY_BUILT_NORMS
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=K8q6ZS4YtlVWRkubfinoBJzA8aG
+innovatorLastModifiedUser=admin
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

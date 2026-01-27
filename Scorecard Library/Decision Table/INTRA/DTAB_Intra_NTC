@@ -1,0 +1,575 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Ongt3pvEnwAZ7zLc7cPIV0IC9O' name='DTAB_Intra_NTC'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+ </instance>
+ <instance ref='8mLgMs5j'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH4'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH8'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH15'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH16'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH20'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH24'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH31'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH35'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH39'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH46'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH47'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH51'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH55'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH56'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH63'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH67'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH71'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH78'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH79'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH83'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH87'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH88'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH95'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH99'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH103'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH110'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH111'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH115'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH119'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH120'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH127'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH131'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH135'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH142'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH143'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH147'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH151'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH158'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH162'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH166'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH173'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH174'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH178'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH182'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH183'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH184'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH191'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH195'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH199'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH206'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH207'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH211'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH215'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH216'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH223'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH227'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH231'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH238'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH239'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH243'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH247'>
+  <value>_1</value>
+ </instance>
+ <instance ref='VH248'>
+  <value>_1</value>
+ </instance>
+ <instance ref='__GENERIC__ParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='4BrqHn'>
+    <instance ref='ParameterNameVH'>
+     <value>theBlazeApplicant</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>BT_ApplicantVariables</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+ <instance ref='__GENERIC__ReturnTypeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='__GENERIC__CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='__GENERIC__TableLayoutVH'>
+  <value>1</value>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='rulesetName'>
+  <value>DTAB_INTRA_NTC</value>
+ </instance>
+ <instance-list ref='cases'>
+  <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Decision Table Case Template' id='ETBzYg'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='OD9y2g'>
+     <instance ref='CELL GROUP NAME'>
+      <value>All_Entities1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='OoCuR9glnhldIs9PfmtU1EREFkA' id='3GRidi'>
+       <instance-selection ref='value'>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='HpE4iS'>
+         <value>SOUTH 1</value>
+        </item>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='YUbtXA'>
+         <value>SOUTH 2</value>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='8iwU53'>
+     <instance ref='CELL GROUP NAME'>
+      <value>All_Entities1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='OoCuR9glnhldIs9PfmtU1EREFkA' id='3GRidi'>
+       <instance-selection ref='value'>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='MdvbJe'>
+         <value>FTU1</value>
+        </item>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='eqWz2S'>
+         <value>FTU2</value>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='BC56iR'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Return' id='A0JTST'>
+       <instance ref='value'>
+        <value>LOW</value>
+       </instance>
+       <instance ref='ruleID'>
+        <value></value>
+       </instance>
+       <instance ref='Value Holder1'>
+        <value></value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule1</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>1</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>2</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>10-Dec-2025, 1:46 pm</value>
+   </instance>
+  </item>
+  <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Decision Table Case Template' id='3uFoBu'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='E0kRj7'>
+     <instance ref='CELL GROUP NAME'>
+      <value>All_Entities1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='2sKCjizwIBRnGGTf1JTy3Kz42UZ' id='EntppM'>
+       <instance-selection ref='value'>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='5NlRpM'>
+         <value>SOUTH 1</value>
+        </item>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='VNRCEX'>
+         <value>SOUTH 2</value>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='CD0Rwb'>
+     <instance ref='CELL GROUP NAME'>
+      <value>All_Entities1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='4yBjd9'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='FOPcQv'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Return' id='XG90dQ'>
+       <instance ref='value'>
+        <value>MEDIUM</value>
+       </instance>
+       <instance ref='ruleID'>
+        <value></value>
+       </instance>
+       <instance ref='Value Holder1'>
+        <value></value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule2</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>2</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>2</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>10-Dec-2025, 1:46 pm</value>
+   </instance>
+  </item>
+  <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Decision Table Case Template' id='Lk7JG2'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='8Ovpnc'>
+     <instance ref='CELL GROUP NAME'>
+      <value>All_Entities1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='OoCuR9glnhldIs9PfmtU1EREFkA' id='3GRidi'>
+       <instance-selection ref='value'>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='HpE4iS'>
+         <value>SOUTH 1</value>
+        </item>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='YUbtXA'>
+         <value>SOUTH 2</value>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='Jp4uKY'>
+     <instance ref='CELL GROUP NAME'>
+      <value>All_Entities1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Is one of' id='2Y0Hoe'>
+       <instance-selection ref='value'>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='GUDEM5'>
+         <value>FTU1</value>
+        </item>
+        <item template='ZflwwyXLKEhzcbPIeMdeUOafcgR.propertyvalues-provider' id='2R1Pas'>
+         <value>FTU2</value>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Template' id='D8jhfy'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Return' id='5Nw5mA'>
+       <instance ref='value'>
+        <value>HIGH</value>
+       </instance>
+       <instance ref='ruleID'>
+        <value></value>
+       </instance>
+       <instance ref='Value Holder1'>
+        <value></value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule3</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>3</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>2</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>10-Dec-2025, 1:46 pm</value>
+   </instance>
+  </item>
+ </instance-list>
+ <instance ref='editingInfo'>
+  <instance ref='rowCondValueCount'>
+   <value>0</value>
+  </instance>
+  <instance ref='colCondValueCount'>
+   <value>0</value>
+  </instance>
+  <instance ref='isNewInstance'>
+   <value>false</value>
+  </instance>
+ </instance>
+ <instance ref='casesInfo'>
+  <instance-list ref='condition cells'>
+   <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Group Info Template' id='VxR2Rs'>
+    <instance ref='name'>
+     <value>All_Entities1</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>branchZone</value>
+    </instance>
+    <instance ref='property'>
+     <value>theMessage.input.application.branchDetails.branchZone</value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+   <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Group Info Template' id='aAs7l9'>
+    <instance ref='name'>
+     <value>All_Entities1</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>CUSTOMER_SEGMENT</value>
+    </instance>
+    <instance ref='property'>
+     <value>theCVScorecardVariables.CUSTOMER_SEGMENT</value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+  </instance-list>
+  <instance-list ref='action cells'>
+   <item template='Ongt3pvEnwAZ7zLc7cPIV0IC9O.Cell Group Info Template' id='V3S62D'>
+    <instance ref='name'>
+     <value>Action1</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>Return</value>
+    </instance>
+    <instance ref='property'>
+     <value></value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

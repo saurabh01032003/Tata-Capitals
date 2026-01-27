@@ -1,0 +1,3135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='ExOG30hvUii8vIub5O4t8bZ9cm0' name='DTAB_LTV_RETAIL_STRATEGIC_NORMS'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+ </instance>
+ <instance ref='rulesetName'>
+  <value>DTAB_LTV_RETAIL_STRATEGIC_NORMS</value>
+ </instance>
+ <instance-list ref='cases'>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='5jANov'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='9fynvt'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='SuL2rr'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='DLWHLx'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='CrX4oS'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='IzGnSv'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Greater than' id='VHQhju'>
+       <instance ref='value'>
+        <value>100</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='P6x1G7'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='ZmIGAk'>
+       <instance ref='Value Holder1'>
+        <value>LTV_017</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='EN0NlF'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='PsPmLj'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='HPsAJW'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='OajzIy'>
+       <instance ref='reasonPriority Holder'>
+        <value>0</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='BSFSkT'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='WGxx0B'>
+       <instance ref='Value Holder1'>
+        <value>L_10</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='JYlvXc'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='QmpII6'>
+       <instance ref='Value Holder1'>
+        <value>Ltv not met</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='6ZLwmX'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='VXUBnJ'>
+       <instance ref='value'>
+        <value>100</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='2qu2Wb'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='4mAaNb'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule17</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>1</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value></value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='Y6qTe0'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='61JYMP'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='QE8exn'>
+       <instance ref='value'>
+        <value>RTLC1</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='KoSNsM'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='CrX4oS'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='4X9O8v'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Exclude include range' id='FRMmbO'>
+       <instance ref='value1'>
+        <value>90</value>
+       </instance>
+       <instance ref='value2'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Y71pMM'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='ZmIGAk'>
+       <instance ref='Value Holder1'>
+        <value>LTV_001</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='OOFDJr'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='PsPmLj'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='ZmHj7i'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='OajzIy'>
+       <instance ref='reasonPriority Holder'>
+        <value>1</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='R5IN5u'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='WGxx0B'>
+       <instance ref='Value Holder1'>
+        <value>L_2</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='94m4Qs'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='Qw3qum'>
+       <instance ref='Value Holder1'>
+        <value>Ltv as per enhancer</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='V3edcl'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='VXUBnJ'>
+       <instance ref='value'>
+        <value>onRoadLTV</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='FGWZxR'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='4mAaNb'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule1</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>2</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='LgJK31'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='GVdq4a'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='QE8exn'>
+       <instance ref='value'>
+        <value>RTLC1</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='DHtNGE'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='ATSz0z'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='BvthZs'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Greater than' id='CUvSCp'>
+       <instance ref='value'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Fcrnat'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='Ozsfj7'>
+       <instance ref='Value Holder1'>
+        <value>LTV_002</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='MMHVLp'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='Pj4fdW'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='4UU5Rq'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='5ZyFRC'>
+       <instance ref='reasonPriority Holder'>
+        <value>2</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='DmzUOE'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='DpkuAC'>
+       <instance ref='Value Holder1'>
+        <value>L_4</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='95p6Fc'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='QmpII6'>
+       <instance ref='Value Holder1'>
+        <value>Ltv not met</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='W1cKf4'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='QMfrOM'>
+       <instance ref='value'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='SGpnKz'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='6jFYuB'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule2</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>3</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='UazpXB'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='566kUQ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='XV720U'>
+       <instance ref='value'>
+        <value>RTLC2</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='WbKIeG'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Equal to' id='D9QMKo'>
+       <instance ref='value'>
+        <value>false</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='LHPLnj'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Exclude include range' id='NtPo9w'>
+       <instance ref='value1'>
+        <value>85</value>
+       </instance>
+       <instance ref='value2'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Wd2HhM'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='B4TisU'>
+       <instance ref='Value Holder1'>
+        <value>LTV_003</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='BrFTVx'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='GVtimz'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Ac0b5B'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='Lvn94S'>
+       <instance ref='reasonPriority Holder'>
+        <value>3</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='YjxfOH'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='D8ypEu'>
+       <instance ref='Value Holder1'>
+        <value>L_2</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='C9Grrf'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='KjALjR'>
+       <instance ref='Value Holder1'>
+        <value>Ltv as per enhancer</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='LUg7rU'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='GUsmru'>
+       <instance ref='value'>
+        <value>onRoadLTV</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='OzzRMq'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='SugDRD'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule3</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>4</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='IqXGqu'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='1Dl8ug'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='XV720U'>
+       <instance ref='value'>
+        <value>RTLC2</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Q0gzAd'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='EAhQsj'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Xiy9UG'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Greater than' id='Y6dXld'>
+       <instance ref='value'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Mp8RVs'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='4TysQd'>
+       <instance ref='Value Holder1'>
+        <value>LTV_004</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='J37xwF'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='HcDtFV'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Gr4Nol'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='XJg7g8'>
+       <instance ref='reasonPriority Holder'>
+        <value>4</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='RrJm1j'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='8zLTL7'>
+       <instance ref='Value Holder1'>
+        <value>L_4</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Sbc91q'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='2s6gkq'>
+       <instance ref='Value Holder1'>
+        <value>Ltv not met</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='IMPcuz'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='Kc9ByL'>
+       <instance ref='value'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='KpjjOp'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='ALUYRb'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule4</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>5</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='Jvxkg7'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='9iwRqZ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='XV720U'>
+       <instance ref='value'>
+        <value>RTLC2</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Tf5fm5'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Equal to' id='PTF0lp'>
+       <instance ref='value'>
+        <value>true</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='JuWQyP'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Exclude include range' id='V33GzW'>
+       <instance ref='value1'>
+        <value>85</value>
+       </instance>
+       <instance ref='value2'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='G6CcxW'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='KOltrm'>
+       <instance ref='Value Holder1'>
+        <value>LTV_005</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='TT9UvD'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='BmtRw8'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='T2Tm0c'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='EF1AJS'>
+       <instance ref='reasonPriority Holder'>
+        <value>5</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='CDXTKQ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable' id='ABiykU'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='S2JMmU'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='X8kVju'>
+       <instance ref='Value Holder1'>
+        <value>Ltv as per enhancer</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='CaInUh'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='8rTTxx'>
+       <instance ref='value'>
+        <value>onRoadLTV</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='JTk9II'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='KKGMFJ'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule5</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>6</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='Q0qwr4'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='WYVN2s'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='GpKmEX'>
+       <instance ref='value'>
+        <value>RTL1</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='MLuoV8'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Equal to' id='EhZOfK'>
+       <instance ref='value'>
+        <value>false</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='F3LPvO'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Exclude include range' id='WFtp0P'>
+       <instance ref='value1'>
+        <value>85</value>
+       </instance>
+       <instance ref='value2'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='PAwRVB'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='9aZUae'>
+       <instance ref='Value Holder1'>
+        <value>LTV_006</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Tyd6DE'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='UFF5As'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='492V0a'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='MinXk5'>
+       <instance ref='reasonPriority Holder'>
+        <value>6</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Kc5lwI'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='ZrKq9p'>
+       <instance ref='Value Holder1'>
+        <value>L_2</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Y61MNP'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='CasnOo'>
+       <instance ref='Value Holder1'>
+        <value>Ltv as per enhancer</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='UoAzGd'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='OMaiOf'>
+       <instance ref='value'>
+        <value>onRoadLTV</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='TlIQ3y'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='Ch2oe4'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule6</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>7</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='5eCVe9'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Dchyw6'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='WEHCVK'>
+       <instance ref='value'>
+        <value>RTL1</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='1dhFrP'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='SsR5UJ'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='3l1tB6'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Greater than' id='UQLAIj'>
+       <instance ref='value'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='KieTvG'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='62GYau'>
+       <instance ref='Value Holder1'>
+        <value>LTV_007</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='7mtdHL'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='VVehdw'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='MQKSXt'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='O7URnf'>
+       <instance ref='reasonPriority Holder'>
+        <value>7</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Ihb1dI'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='6H63Mj'>
+       <instance ref='Value Holder1'>
+        <value>L_4</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='7ed42i'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='UvYCkt'>
+       <instance ref='Value Holder1'>
+        <value>Ltv not met</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='SMkHf9'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='6jYNcu'>
+       <instance ref='value'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='GWF6H0'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='E5eTHi'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule7</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>8</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='zskngh'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='DafZSA'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='QeYwn3'>
+       <instance ref='value'>
+        <value>RTL1</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='48DUg3'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Equal to' id='9fI5Zp'>
+       <instance ref='value'>
+        <value>true</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='HhJu34'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Exclude include range' id='LgcOa0'>
+       <instance ref='value1'>
+        <value>85</value>
+       </instance>
+       <instance ref='value2'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='aET45h'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='9IfSQQ'>
+       <instance ref='Value Holder1'>
+        <value>LTV_008</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='76Yogk'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='4tJVaa'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='6x6s3e'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='nUCEzg'>
+       <instance ref='reasonPriority Holder'>
+        <value>8</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='ULZRju'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable' id='ZWRW1q'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='DLo5SU'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='6NnQ0e'>
+       <instance ref='Value Holder1'>
+        <value>Ltv as per enhancer</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='8Qul5T'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='Pv9SUR'>
+       <instance ref='value'>
+        <value>onRoadLTV</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='ZlMKv7'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='AA3Xzd'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule8</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='7ecP20'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='3qpeLS'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='2oyJWv'>
+       <instance ref='value'>
+        <value>RTL2</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='YzX2DB'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Equal to' id='22avma'>
+       <instance ref='value'>
+        <value>true</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='2qBy5C'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Exclude include range' id='liybZA'>
+       <instance ref='value1'>
+        <value>85</value>
+       </instance>
+       <instance ref='value2'>
+        <value>90</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='PXFJPw'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='4CwUEm'>
+       <instance ref='Value Holder1'>
+        <value>LTV_011</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='OOEauH'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='LvGFxF'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='UkRsIE'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='3bOBFW'>
+       <instance ref='reasonPriority Holder'>
+        <value>11</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='GouTlr'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Action not applicable' id='5wseSI'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='SiLjYG'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='22xpCM'>
+       <instance ref='Value Holder1'>
+        <value>Ltv as per enhancer</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='UiUrQW'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='VFiIRH'>
+       <instance ref='value'>
+        <value>onRoadLTV</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='IsLkHa'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='TLovs0'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule11</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>10</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='HZTxJr'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='EvjiLa'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='IQa3lQ'>
+       <instance ref='value'>
+        <value>STR</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='76w5yU'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='YBZ90Z'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='9I658g'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Exclude include range' id='T4VfKN'>
+       <instance ref='value1'>
+        <value>90</value>
+       </instance>
+       <instance ref='value2'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='1qEVLd'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='Q7Aome'>
+       <instance ref='Value Holder1'>
+        <value>LTV_012</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='68I6yB'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='DdEXUN'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='V88x5u'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='CrPjwh'>
+       <instance ref='reasonPriority Holder'>
+        <value>12</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='RldDeF'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='DeUSpD'>
+       <instance ref='Value Holder1'>
+        <value>L_3</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='9opPOt'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='7Tk0Gn'>
+       <instance ref='Value Holder1'>
+        <value>Ltv as per enhancer</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='PObaVY'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='Ba0A1c'>
+       <instance ref='value'>
+        <value>onRoadLTV</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Wt1W0K'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='FccxKv'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule12</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>11</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='REW4iV'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='NunJ2W'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='J4ZDQQ'>
+       <instance ref='value'>
+        <value>STR</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='TSKsO7'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='NFR57z'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='7aonPR'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Greater than' id='GYUun9'>
+       <instance ref='value'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='KsAto5'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='IOmfXC'>
+       <instance ref='Value Holder1'>
+        <value>LTV_013</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='KE7Snp'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='Nz2jge'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='PcY0hQ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='MUvYHi'>
+       <instance ref='reasonPriority Holder'>
+        <value>13</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='6fbW3U'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='PQh5tP'>
+       <instance ref='Value Holder1'>
+        <value>L_4</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Q3dN7r'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='OF31nN'>
+       <instance ref='Value Holder1'>
+        <value>Ltv not met</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='RT8u1j'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='JQOwGL'>
+       <instance ref='value'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='DdH91b'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='OD9Twt'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule13</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>12</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='6KbZLC'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='C4DgJ4'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='41HInJ'>
+       <instance ref='value'>
+        <value>SSTR</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='whGiOM'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='Oo9yOi'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Y0blST'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Greater than' id='6TByBO'>
+       <instance ref='value'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='ZUzO0E'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='5kPR2T'>
+       <instance ref='Value Holder1'>
+        <value>LTV_014</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='PN1yH2'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='HsYXa1'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='1rNsHJ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='U70vyz'>
+       <instance ref='reasonPriority Holder'>
+        <value>14</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='UAa7sJ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='K0SVO7'>
+       <instance ref='Value Holder1'>
+        <value>L_4</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='GSvxkQ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='2jLmmQ'>
+       <instance ref='Value Holder1'>
+        <value>Ltv not met</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='9bRlZm'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='RkTbBf'>
+       <instance ref='value'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='2AYmPu'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='7ITzqZ'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule14</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>13</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='VoAlw2'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='KEBuOV'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='EDtAhz'>
+       <instance ref='value'>
+        <value>STRC</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='Ujg5Ln'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='7pBWWS'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='5Z4q4L'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Exclude include range' id='KcZkGl'>
+       <instance ref='value1'>
+        <value>90</value>
+       </instance>
+       <instance ref='value2'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='YyOC17'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='rXOQEk'>
+       <instance ref='Value Holder1'>
+        <value>LTV_015</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='IlrX55'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='2adAHo'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='WttmFQ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='WvzSp7'>
+       <instance ref='reasonPriority Holder'>
+        <value>15</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='DY1dj2'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='6WmJ9h'>
+       <instance ref='Value Holder1'>
+        <value>L_3</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='37aef6'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='DnaKt0'>
+       <instance ref='Value Holder1'>
+        <value>Ltv as per enhancer</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='1bUsjj'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='7LzoNX'>
+       <instance ref='value'>
+        <value>onRoadLTV</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='JDusP7'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='Z4scfz'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule15</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>14</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>16-Dec-2025, 4:43 PM</value>
+   </instance>
+  </item>
+  <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Decision Table Case Template' id='OgG7Dl'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='7BA2PU'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='JcgOqSdhU3hilrwKwgmKTW0vJPO' id='606rir'>
+       <instance ref='value'>
+        <value>STRC</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='5Xqbd8'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='WgNqLs'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='KFDjCH'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Condition1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Greater than' id='2Vp3av'>
+       <instance ref='value'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='3gsMTW'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template2' id='UqBp9P'>
+       <instance ref='Value Holder1'>
+        <value>LTV_016</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='NlZnYH'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action2</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template4' id='3p6dMf'>
+       <instance ref='Value Holder1'>
+        <value>REFER</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='3hMVNH'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action5</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template6' id='X7TsM6'>
+       <instance ref='reasonPriority Holder'>
+        <value>16</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='QHE0KQ'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action4</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template5' id='VM5F96'>
+       <instance ref='Value Holder1'>
+        <value>L_4</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='UU7lPv'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action3</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template3' id='7k44mb'>
+       <instance ref='Value Holder1'>
+        <value>Ltv not met</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='5TVWGs'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action6</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Assignment' id='1UOfpz'>
+       <instance ref='value'>
+        <value>95</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+    <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Template' id='RMrS1g'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action7</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.template7' id='Y3ONfd'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule16</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>15</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>9</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>05-Jan-2026, 1:13 PM</value>
+   </instance>
+  </item>
+ </instance-list>
+ <instance ref='editingInfo'>
+  <instance ref='rowCondValueCount'>
+   <value>0</value>
+  </instance>
+  <instance ref='colCondValueCount'>
+   <value>0</value>
+  </instance>
+  <instance ref='isNewInstance'>
+   <value>false</value>
+  </instance>
+ </instance>
+ <instance ref='casesInfo'>
+  <instance-list ref='condition cells'>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='R0y86d'>
+    <instance ref='name'>
+     <value>Condition2</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>FINAL_CUSTOMER_SEGMENT</value>
+    </instance>
+    <instance ref='property'>
+     <value>theApplicationVariables.FINAL_CUSTOMER_SEGMENT</value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='SSMzxS'>
+    <instance ref='name'>
+     <value>Condition1</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>isRepo</value>
+    </instance>
+    <instance ref='property'>
+     <value>bt_AssetDetails.termSetInput.isRepo</value>
+    </instance>
+    <instance ref='type'>
+     <value>boolean</value>
+    </instance>
+   </item>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='Ul3f7b'>
+    <instance ref='name'>
+     <value>Condition1</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>onRoadLTV</value>
+    </instance>
+    <instance ref='property'>
+     <value>bt_AssetDetails.termSetInput.onRoadLTV</value>
+    </instance>
+    <instance ref='type'>
+     <value>real</value>
+    </instance>
+   </item>
+  </instance-list>
+  <instance-list ref='action cells'>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='50j5mD'>
+    <instance ref='name'>
+     <value>Action1</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>reasonCode</value>
+    </instance>
+    <instance ref='property'>
+     <value>aUWCriteria.reasonCode</value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='aV6RUh'>
+    <instance ref='name'>
+     <value>Action2</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>outcome</value>
+    </instance>
+    <instance ref='property'>
+     <value>aUWCriteria.outcome</value>
+    </instance>
+    <instance ref='type'>
+     <value>EnumUWCriteriaDecision</value>
+    </instance>
+   </item>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='ZN3Chp'>
+    <instance ref='name'>
+     <value>Action5</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>reasonPriority</value>
+    </instance>
+    <instance ref='property'>
+     <value>aUWCriteria.reasonPriority</value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='OVibr4'>
+    <instance ref='name'>
+     <value>Action4</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>overrideAuthority</value>
+    </instance>
+    <instance ref='property'>
+     <value>aUWCriteria.overrideAuthority</value>
+    </instance>
+    <instance ref='type'>
+     <value>EnumUWAuthority</value>
+    </instance>
+   </item>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='KvQcDs'>
+    <instance ref='name'>
+     <value>Action3</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>reasonText</value>
+    </instance>
+    <instance ref='property'>
+     <value>aUWCriteria.reasonText</value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='Tr3kSe'>
+    <instance ref='name'>
+     <value>Action6</value>
+    </instance>
+    <instance ref='displayName'>
+     <value>LTV</value>
+    </instance>
+    <instance ref='property'>
+     <value>bt_AssetDetails.LTV</value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+   <item template='ExOG30hvUii8vIub5O4t8bZ9cm0.Cell Group Info Template' id='PUOgYl'>
+    <instance ref='name'>
+     <value>Action7</value>
+    </instance>
+    <instance ref='displayName'>
+     <value></value>
+    </instance>
+    <instance ref='property'>
+     <value></value>
+    </instance>
+    <instance ref='type'>
+     <value>string</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

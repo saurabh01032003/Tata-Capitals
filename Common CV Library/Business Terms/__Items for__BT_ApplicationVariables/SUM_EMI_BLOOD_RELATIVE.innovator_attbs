@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'SUM_EMI_BLOOD_RELATIVE')
+#Tue Dec 23 16:31:08 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=SUM_EMI_BLOOD_RELATIVE
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=S5SoFsWCbhARBpkiOxhaxkhdbWy
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

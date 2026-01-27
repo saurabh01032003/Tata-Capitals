@@ -1,0 +1,20 @@
+#Extended attributes for Innovator file-based repository (directory: 'FN_ALL_ENQUIRIES_SINCE_LAST_OPEN_DATE')
+#Fri Dec 12 10:26:58 IST 2025
+managementProperty.Test\ Case=
+innovatorItemCreationId=admin
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+innovatorDisplayName=FN_ALL_ENQUIRIES_SINCE_LAST_OPEN_DATE
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=3nDZsh3dDp20PDlqiZpe8YgM1Q4
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

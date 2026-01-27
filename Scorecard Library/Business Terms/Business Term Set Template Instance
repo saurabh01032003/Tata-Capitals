@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='86nq3CaTYPn1V9HrkUwgzwdSrTz' name='CVScorecardVariables'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='termsetNameVH'>
+  <value>CVScorecardVariables</value>
+ </instance>
+ <instance-list ref='termVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='3pR3BT'>
+   <arg name='referenceId'>OQCwEOEHAbriyNE8VvjqEgCcpHM</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='1jrTbO'>
+   <arg name='referenceId'>NuYD5Yvjh6dja2wIK1NCQZRTi9F</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='Iu6EIR'>
+   <arg name='referenceId'>E9zWe4gQxcfK3tGj1LSLBAQiyAU</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='6vxnRI'>
+   <arg name='referenceId'>BLKMnqqDx7DzexGZoQWniTMhlap</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='NunSGt'>
+   <arg name='referenceId'>1g6wH3iHVPcf7f8Wpw8MIpYOACB</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='3N3LDO'>
+   <arg name='referenceId'>BLc3XfamWgYMQDhmYiSdZlmMFdU</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='aQ0mwu'>
+   <arg name='referenceId'>44FETLkHXT55R2lFYH6XY7OTQ7D</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='QVyPrY'>
+   <arg name='referenceId'>CPsGktjdMS0yxJS9jFIdgUAlsKC</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='Yk8JdA'>
+   <arg name='referenceId'>ZxxHaTfhBeQbuwypZ2Gv4xvaiiE</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='HWz5B8'>
+   <arg name='referenceId'>Z6I2C1rNpqrQKrkKpkR45jzZagG</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='9ngX4E'>
+   <arg name='referenceId'>7UxTDNfjjNJVx4V5hEZ0AsApcj9</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='USNr9j'>
+   <arg name='referenceId'>Y51Pd9QIVpEYgn5RMPO7ZCCI28G</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='JuhrOE'>
+   <arg name='referenceId'>HAtSNxv5WBu2IQ6UVxT1YJPqGkc</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='XzWaiM'>
+   <arg name='referenceId'>S13Hk8MyerXLS4R6fB5JMg1n3mx</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='hfp0x2'>
+   <arg name='referenceId'>TZZLqwRZb5H75rcko7nhxx9pYTm</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='O9T1CS'>
+   <arg name='referenceId'>AdCuje7rlqOazDsP2r5bDuJD181</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='gUfHsw'>
+   <arg name='referenceId'>CnYQsky5my8HwriOwxW9kwsFgAx</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='V2s38u'>
+   <arg name='referenceId'>MTlEgDtiNOT5WJZcHXg2sMIqUW7</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='1nBZyp'>
+   <arg name='referenceId'>Cjk1EdEHHgjiE19UOCcdsOMAct4</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='UfHGVL'>
+   <arg name='referenceId'>Oo9uVKqLU1yEdd1gUmO8HwZ7kxQ</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='1i9Tco'>
+   <arg name='referenceId'>LE2tDb6lUhH1aKvuHt61GOFUc9H</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='1d62ha'>
+   <arg name='referenceId'>NRTKh4ACewyuPoabJfzHxLb5RBL</arg>
+  </item>
+ </instance-list>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='valueListCollectionVH'>
+  <instance-list ref='valueListVH'>
+  </instance-list>
+ </instance>
+ <instance ref='inputClassVH'>
+  <value>object</value>
+ </instance>
+ <instance ref='termsetClassVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+ </instance>
+ <instance ref='termsetVariableNameVH'>
+  <value>theCVScorecardVariables</value>
+ </instance>
+</instantiation>

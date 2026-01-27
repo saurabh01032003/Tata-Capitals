@@ -1,0 +1,21 @@
+#Extended attributes for Innovator file-based repository (directory: 'FN_ComputeBureauVariablesBusinessTerms')
+#Wed Dec 31 18:04:09 IST 2025
+managementProperty.Test\ Case=
+innovatorName=FN_ComputeBureauVariablesBusinessTerms
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+innovatorDisplayName=FN_ComputeBureauVariablesBusinessTerms
+innovatorLastModified=3/3/25, 2\:24 PM
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Y4oOZZ60tIPx9tp0pmhZP1qeouA
+innovatorLastModifiedUser=admin
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

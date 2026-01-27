@@ -1,0 +1,20 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_SPLNALAGAR')
+#Thu Jan 08 12:34:56 IST 2026
+managementProperty.Test\ Case=
+innovatorItemCreationId=admin
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+innovatorDisplayName=RS_SPLNALAGAR
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=MaAU70w8NrYAlCpJfzoVVuc0lov
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

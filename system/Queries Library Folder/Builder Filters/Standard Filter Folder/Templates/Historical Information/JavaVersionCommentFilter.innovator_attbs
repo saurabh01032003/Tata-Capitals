@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'JavaVersionCommentFilter')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=CommentForLatestVersion
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=BWhjMBVHHOYILAw3RHgGH1ZH4tg
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+innovatorItemVersionId=1
+contentType=Template

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Before or After a date')
+#Mon Dec 01 10:40:47 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Before or After a date
+type=SRL Code
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=8I1iC3jq0GZPsvFuzpPqmVnfi1M
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+innovatorItemVersionId=1
+contentType=Template

@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'FN_CustomerSegmentReasonUCV')
+#Thu Jan 08 17:27:40 IST 2026
+contentType=Instance
+guid=4i3Ezw8DMXZZUMKnjJQqFoL8Z2D
+innovatorDisplayName=FN_CustomerSegmentReasonUCV
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Test\ Case=
+managementProperty.Test\ Role=None
+subType=None
+target=SRL
+type=SRL Function

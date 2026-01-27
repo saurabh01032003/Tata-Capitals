@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Business Term Set Value List Provider')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorDisplayName=Business Term Set Value List Provider
+type=Value List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=SRfEST4tFO5Xnbh9H6zFUqfXnJU
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

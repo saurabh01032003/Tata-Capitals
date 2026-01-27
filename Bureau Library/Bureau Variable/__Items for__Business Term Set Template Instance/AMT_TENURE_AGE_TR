@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='WykjOq8kR7BSY43ddgvBan5WMen' name='AMT_TENURE_AGE_TR'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>AMT_TENURE_AGE_TR</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>real</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='WykjOq8kR7BSY43ddgvBan5WMen.template3' id='YMDU8e'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='EIpBh1CyvkPLO1nvoMj7XsFEO1S.template5' id='HMDb1p'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>EIpBh1CyvkPLO1nvoMj7XsFEO1S.template5</value>
+  </instance>
+ </instance>
+ <instance ref='variableComputationVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+   <instance ref='Test Role'>
+    <instance ref='value'>
+     <value>None</value>
+    </instance>
+   </instance>
+   <instance ref='Test Case'>
+    <instance ref='value'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Value Holder1'>
+   <value><![CDATA[
+if(    BureauAccountVariables.AMT_TENURE_AGE_TR is unknown or BureauAccountVariables.AMT_TENURE_AGE_TR is unavailable)then
+{
+          BureauAccountVariables.AMT_TENURE_AGE_TR=-999;
+}
+
+
+
+  
+  if(AccountList <> null and AccountList is (known and available)  and (AccountList.dateClosed as a string = null or AccountList.dateClosed as a string = "" )   )then{
+
+
+monthDiff is an real initially 0;
+amt_tenure_age_tr is an real initially 0;
+
+if ( AccountList.dateOpenedOrDisbursed as a string <> null and AccountList.dateOpenedOrDisbursed as a string<> "") then {
+
+monthDiff=(BureauReportDate).subtractInDays(calendar().date(AccountList.dateOpenedOrDisbursed,"ddMMyyyy")).days/30.5;
+    
+ }
+
+   	   	if ( AccountList.highCreditOrSanctionedAmount as a string <> null and AccountList.highCreditOrSanctionedAmount as a string<> "") then {
+	amt_tenure_age_tr = AccountList.highCreditOrSanctionedAmount * monthDiff;
+    }
+BureauAccountVariables.AMT_TENURE_AGE_TR = math().max(BureauAccountVariables.AMT_TENURE_AGE_TR, amt_tenure_age_tr);
+
+
+}  ]]></value>
+  </instance>
+  <instance ref='VH1'>
+  </instance>
+ </instance>
+ <instance-list ref='Value Holder1'>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen.template12' id='5e4I57'>
+   <value>DS_NCV</value>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen.template12' id='72JoFO'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

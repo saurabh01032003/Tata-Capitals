@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_IsStp'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_IsStp1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_IsStp</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[RSPM_Flag is a boolean initially true;
+MaxDeviation_Flag is a boolean initially true;
+RCU_Flag is a boolean initially false;
+DedupeRCU_Flag is a boolean initially false;
+LoanHistory_Flag is a boolean initially true;
+Hunter_Flag is a boolean initially false;
+StructuredEMI_Flag is a boolean initially false;
+CreditQueue_Flag is a boolean initially true;
+SCV_Flag is a boolean initially false;
+Region_Flag is a boolean initially false;
+FIReject_Flag is a boolean initially false;
+BureauEnquiry_Flag is a boolean initially false;
+RentedAge_Flag is a boolean initially false;
+CautionBranch_Flag is a boolean initially false;
+LTVEnhancer_Flag is a boolean initially false;
+Scheme_Flag is a boolean initially false;
+Sourcing_Flag is a boolean initially false;
+monthDiff is a real initially 0;
+
+//1. RSPM Decision = Eligible
+if(theCVScorecardVariables.RISK = (ignoring case)"HIGH" or theCVScorecardVariables.RISK  = (ignoring case)"MEDIUM")then{
+      RSPM_Flag = false;
+    }
+
+
+   if(   schemeDecision.eligibilityRules.count > 0)then{
+      RSPM_Flag = false;
+   }
+   if( schemeDecision.deviationsDetails.count > 0  )then{
+      RSPM_Flag = false;
+   }
+   for each AssetDecision in schemeDecision.assetDecision do {
+   if(  it.eligibilityRules.count > 0 )then{
+      RSPM_Flag = false;
+   }
+   if(  schemeDecision.deviationsDetails.count > 0 )then{
+      RSPM_Flag = false;
+   }
+}
+
+
+for each Applicant in theMessage.input.application.applicants such that(true)do
+        {
+          if(it.applicantDecision is not null)then
+          {
+            if(  it.applicantDecision.UWCriterias.count > 0 )then{
+               RSPM_Flag = false;
+            }
+          }
+        }  
+//2. Maximum Deviation should be CM level (L1)
+
+for each BT_ApplicantVariables in theApplicationVariables.applicants do{
+    blazeApplicant is some BT_ApplicantVariables;
+    blazeApplicant=it; 
+    if(blazeApplicant.termSetInput.applicantDecision <> null and blazeApplicant.termSetInput.applicantDecision is (known and available) and blazeApplicant.termSetInput.applicantDecision.UWCriterias <> null and blazeApplicant.termSetInput.applicantDecision.UWCriterias is (known and available))then{
+             if(at least 1 UWCriteria in blazeApplicant.termSetInput.applicantDecision.UWCriterias satisfy ( it.overrideAuthority is (known and available) and it.overrideAuthority <> EnumUWAuthority.L_1))then{
+                MaxDeviation_Flag = false;
+            }
+        }
+
+    //if(at least 1 PosidexData in blazeApplicant.termSetInput.posidexData satisfies (it.dedupeAdditionalDetails.negativeReason does not contains text(ignoring case)"rcu"))then{
+          //  DedupeRCU_Flag = true;
+        //}
+   //4. Dedupe Negative Reasons must not contain RCU
+    for each PosidexData in blazeApplicant.termSetInput.posidexData such that (it <> null and it is (known and available)) do{
+          if(it.dedupeAdditionalDetails <> null and it.dedupeAdditionalDetails is (known and available) and  it.dedupeAdditionalDetails.negativeReason <> null and  it.dedupeAdditionalDetails.negativeReason is (known and available) and  it.dedupeAdditionalDetails.negativeReason does not contain text(ignoring case) "rcu")then{
+                    DedupeRCU_Flag = true;
+                }
+        }
+     //theApplicationVariables.applicants[0].termSetInput.posidexData[0].dedupeAdditionalDetails.negativeReason
+}
+if(theApplicationVariables.product.productDecision <> null and  theApplicationVariables.product.productDecision is (known and available) and theApplicationVariables.product.productDecision.schemeDecision <> null and  theApplicationVariables.product.productDecision.schemeDecision is (known and available))then{
+
+      if(at least 1 SchemeDecision in theApplicationVariables.product.productDecision.schemeDecision satisfies (at least 1 AssetDecision in it.assetDecision satisfy ( it <> null and  it is (known and available) and (at least 1 UWCriteria in it.deviationsDetails satisfy(it <> null and it is (known and available) and it.overrideAuthority is (known and available) and it.overrideAuthority <> EnumUWAuthority.L_1)))))then{
+        MaxDeviation_Flag = false;
+    }
+
+}
+
+
+if(theApplicationVariables.product.productDecision <> null and  theApplicationVariables.product.productDecision is (known and available) and theApplicationVariables.product.productDecision.schemeDecision <> null and theApplicationVariables.product.productDecision.schemeDecision is (known and available))then{
+
+      if(at least 1 SchemeDecision in theApplicationVariables.product.productDecision.schemeDecision satisfies (at least 1 UWCriteria in it.deviationsDetails satisfy (it <> null and it is (known and available) and it.overrideAuthority is (known and available) and it.overrideAuthority <> EnumUWAuthority.L_1)))then{
+        MaxDeviation_Flag = false;
+    }
+
+}
+
+
+// 3. RCU Decision = Screened
+if(theMessage.input.application.rcuResponse <> null and theMessage.input.application.rcuResponse is (known and available ) and theMessage.input.application.rcuResponse.decision <> null and theMessage.input.application.rcuResponse.decision is (known and available ) and theMessage.input.application.rcuResponse.decision =(ignoring case) "Screened")then{
+    RCU_Flag = true;
+}
+
+
+// 5. Loan taken in last 1 year = No (applicant + co-applicant)
+for each BT_ApplicantVariables in theApplicationVariables.applicants such that (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or (it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and it.IS_RELATION_WITH_APPLICANT = true))do{
+
+    for each LiabilitiesDetails in it.termSetInput.liabilityDetails do  {
+   if (dateClosed is null and  it.dateOpenedOrDisbursed is (known and available)) then {
+    monthDiff= calendar().currentDate().subtractInDays(calendar().date(it.dateOpenedOrDisbursed,"ddMMyyyy")).days/30.5
+   }
+   else if (dateClosed is not null and  it.dateClosed is (known and available))then {
+    monthDiff=calendar().currentDate().subtractInDays(calendar().date(it.dateClosed,"ddMMyyyy")).days/30.5
+   }
+   if (monthDiff>12 and LoanHistory_Flag=true) then {
+   LoanHistory_Flag = true;
+   }
+   else if(monthDiff<=12)then {
+    LoanHistory_Flag =false;
+   } 
+        }
+   }
+
+//6. Hunter Decision not NULL or H0
+
+if(theMessage.input.application.hunterResponse <> null and theMessage.input.application.hunterResponse is (known and available) and theMessage.input.application.hunterResponse.status <> null and  theMessage.input.application.hunterResponse.status is (known and available) and theMessage.input.application.hunterResponse.status <> (ignoring case)"HO")then{
+    Hunter_Flag = true;
+}
+
+
+//7. Application Propose EMI should not be Structured EMI
+
+if(theMessage.input.application.products <> null and theMessage.input.application.products is (known and available) and theMessage.input.application.products.count > 0 and theMessage.input.application.products[0].emiType <> null and theMessage.input.application.products[0].emiType is (known and available ) and theMessage.input.application.products[0].emiType <> (ignoring case)"Structured")then{
+    StructuredEMI_Flag = true;
+}
+
+// 8. Case should not be in Credit Queue
+
+if( theMessage.input.application.isCreditReApprovalRequired as a string<> null  and theMessage.input.application.isCreditReApprovalRequired is (known and available) and theMessage.input.application.isCreditReApprovalRequired = true)then{
+    CreditQueue_Flag = false;
+}
+
+// 9. Only SCV (excluding Winger, INTRA)
+
+if(every AssetDetails in theMessage.input.application.assetDetails satisfies( it <> null and it is (known and available) and  it.assetType <> null and it.assetType is (known and available) and it.assetCategory <> null and  it.assetCategory is (known and available) and 
+   it.assetType = (ignoring case)"SCV" and it.assetCategory does not contain text (ignoring case)"Winger" and it.assetCategory does not contain text (ignoring case) "INTRA"))then{
+
+   SCV_Flag = true;
+}
+
+//10. Region & Branch Restrictions
+
+if(theMessage.input.application.branchDetails <> null and  theMessage.input.application.branchDetails is (known and available) and theMessage.input.application.branchDetails.branchZone <> null and theMessage.input.application.branchDetails.branchZone is (known and available ) and theMessage.input.application.branchDetails.branchName <> null and theMessage.input.application.branchDetails.branchName is (known and available) 
+  and theMessage.input.application.branchDetails.branchZone <> (ignoring case)"East 1" and theMessage.input.application.branchDetails.branchName <> (ignoring case)( "Purnea" and "Saharsa" and "Bhagalpur" and "Begusarai" and "Agra" and "Aligarh" and "Etawah" and "Mathura" and "Noida" and "Meerut"))then{
+
+     Region_Flag = true;
+}
+
+
+max_Age_Applicants is a real initially 0;
+for each BT_ApplicantVariables in theApplicationVariables.applicants such that (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or (it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and IS_RELATION_WITH_APPLICANT=true )) do{
+
+  //11. FI Reject reasons should not contain risky conditions
+  if(( it.IS_FI_WAIVER = true)  or (  it.IS_FI_WAIVER = false and it.FI_NOTIFICATION <> (ignoring case)("Rented Premises" and "Temporarily" and "Kuchha" and "Illegal house" and "Illegal office structure" and "Residence cum office" and "Poor Living Conditions" and "Low office stability < 1 year" and "Low residence stability < 1 year" and "Special Profile C")))then{
+             FIReject_Flag = true;
+        }
+  //12. Bureau enquiries <= 5 in last 3 months
+  print(" it.bureauVariables.enquiryVariables _____---------> " it.bureauVariables.enquiryVariables);
+print(" it.bureauVariables.enquiryVariables.NO_OF_ENQUIRIES_L3_MONTH -------------> " it.bureauVariables.enquiryVariables.NO_OF_ENQUIRIES_L3_MONTH);
+  if(it.bureauVariables.enquiryVariables.NO_OF_ENQUIRIES_L3_MONTH as a string <> null and it.bureauVariables.enquiryVariables.NO_OF_ENQUIRIES_L3_MONTH is (known and available) and it.bureauVariables.enquiryVariables.NO_OF_ENQUIRIES_L3_MONTH <=5)then{
+      BureauEnquiry_Flag = true;
+  }
+
+    //13. If rented → age must be > 25
+    if(((it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and it.IS_RELATION_WITH_APPLICANT = true) or it.termSetInput.applicantType = EnumApplicantType.PRIMARY) and it.termSetInput.age as a string <> null and it.termSetInput.age is (known and available))then{
+            max_Age_Applicants = math().max(max_Age_Applicants, it.termSetInput.age);
+            if( it.termSetInput.customerType is (known and available) and it.termSetInput.customerType = EnumCustomerType.NI and it.termSetInput.companyDetails <> null and it.termSetInput.companyDetails is (known and available) and it.termSetInput.companyDetails.dateOfIncorporation <> null and it.termSetInput.companyDetails.dateOfIncorporation is (known and available))then{
+              year is a real initially 0;
+              year = calendar().currentDate().subtractInDays(it.termSetInput.companyDetails.dateOfIncorporation).days/365.25;
+              max_Age_Applicants = math().max(max_Age_Applicants, year);
+          }
+        }
+
+
+
+}
+
+isRentedPremise is a boolean initially false;
+for each BT_ApplicantVariables in theApplicationVariables.applicants such that (it.termSetInput.applicantType = EnumApplicantType.PRIMARY or (it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and it.IS_RELATION_WITH_APPLICANT)) do{
+     BT_applicant is some BT_ApplicantVariables initially it;
+
+    for each AddressDetails in BT_applicant.termSetInput.address such that (it <> null and it is (known and available)) do{
+            if(BT_applicant.termSetInput.customerType as a string <> null and  BT_applicant.termSetInput.customerType is (known and available) and BT_applicant.termSetInput.customerType = EnumCustomerType.NI)then{
+                    if(it.addressType as a string <> null and  it.addressType is (known and available)  and it.ownershipStatus is (known and available) and  it.addressType = EnumAddressType.OFFICE and it.ownershipStatus = EnumOwnershipStatus.RENTED)then{
+                       isRentedPremise = true;
+         }
+                }
+       if(BT_applicant.termSetInput.customerType as a string <> null and BT_applicant.termSetInput.customerType is (known and available) and BT_applicant.termSetInput.customerType = EnumCustomerType.I  and  it.addressType is (known and available)  and  it.ownershipStatus is (known and available) and  it.addressType = EnumAddressType.RESIDENCE and it.ownershipStatus = EnumOwnershipStatus.RENTED)then{
+                     isRentedPremise = true;
+       }
+    }
+}
+if(isRentedPremise = false or ( isRentedPremise = true and max_Age_Applicants > 25))then{
+    RentedAge_Flag = true;
+}
+
+//14. Branch not in Caution List
+
+
+// 15. Application Branch should not be part of LTV Enhancer list 
+
+//if(theApplicationVariables.product.onRoadLTV <> theApplicationVariables.assetDetails)
+  //for each BT_AssetDetailsVariable in theApplicantVariables
+print(" ltv value ---------> " theApplicationVariables.assetDetails[0].LTV);
+  if(at least 1 BT_AssetDetailsVariable in theApplicationVariables.assetDetails satisfies(it <> null and  it is (known and available) and  it.LTV_ENHANCER_FLAG  = true))then{
+      LTVEnhancer_Flag = true;
+  }
+//16. Scheme not in restricted list
+
+if(theMessage.application.product.schemeId <> null and theMessage.application.product.schemeId is (known and available ) and theMessage.application.product.schemeId <> (ignoring case) ("RENTED_0824_STB_2" and "RENTED_0824_STB_LE2"))then{
+    Scheme_Flag = true;
+}
+
+
+//17. Application not sourced from Micro Branch / Dealer Micro Point
+
+if(theMessage.input.application.branchDetails <> null and theMessage.input.application.branchDetails is (known and available) and theMessage.input.application.branchDetails.branchType <> null and theMessage.input.application.branchDetails.branchType is (known and available ) and theMessage.input.application.branchDetails.branchType <>(ignoring case) ("Micro Branch" and "Dealer Point Micro Branch"))then{
+    Sourcing_Flag = true;
+}
+
+
+if(
+   RSPM_Flag = true and
+   MaxDeviation_Flag = true and
+   RCU_Flag = true and
+   DedupeRCU_Flag = true and
+   LoanHistory_Flag = true and
+   Hunter_Flag = true and
+   StructuredEMI_Flag = true and
+   CreditQueue_Flag = true and
+   SCV_Flag = true and
+   Region_Flag = true and
+   FIReject_Flag = true and
+   BureauEnquiry_Flag = true and
+   RentedAge_Flag = true and
+   LTVEnhancer_Flag = true and
+   Scheme_Flag = true and
+   Sourcing_Flag = true
+  ) then
+{
+     theApplicationVariables.IS_STP = true;
+}
+else {
+    theApplicationVariables.IS_STP = false;
+}
+
+FN_AppendApplicationCalcVariables("IS_STP", "Boolean", theApplicationVariables.IS_STP as a string);
+print(" RSPM_Flag ---------> " RSPM_Flag);
+print(" MaxDeviation_Flag ---------> " MaxDeviation_Flag);
+print(" RCU_Flag ---------> " RCU_Flag);
+print(" DedupeRCU_Flag ---------> " DedupeRCU_Flag);
+print(" LoanHistory_Flag ---------> " LoanHistory_Flag);
+print(" Hunter_Flag ---------> " Hunter_Flag);
+print(" StructuredEMI_Flag ---------> " StructuredEMI_Flag);
+print(" CreditQueue_Flag ---------> " CreditQueue_Flag);
+print(" SCV_Flag ---------> " SCV_Flag);
+print(" Region_Flag ---------> " Region_Flag);
+print(" FIReject_Flag ---------> " FIReject_Flag);
+print(" BureauEnquiry_Flag ---------> " BureauEnquiry_Flag);
+print(" RentedAge_Flag ---------> " RentedAge_Flag);
+print(" LTVEnhancer_Flag ---------> " LTVEnhancer_Flag);
+print(" Scheme_Flag ---------> " Scheme_Flag);
+print(" Sourcing_Flag ---------> " Sourcing_Flag);
+ ]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='UEHKsu'>
+    <instance ref='ParameterNameVH'>
+     <value>schemeDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>SchemeDecision</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

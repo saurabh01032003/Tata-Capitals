@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_RuleCallingNCV'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_RuleCallingNCV1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_RuleCallingNCV</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[ abc is a string;
+FN_SetAssetCategory();
+///////////////////////scheme initilization//////////////////////////
+theSchemeDecision.schemeId="loan";
+theSchemeDecision.schemeName="jh";
+
+theSchemeDecision.calculatedVariables = a array of CalculatedVariables as a fixed array of CalculatedVariables;
+theSchemeDecision.messages = a array of String as a fixed array of String;
+theSchemeDecision.ruleAudits=a array of RuleAuditData as a fixed array of RuleAuditData;
+theSchemeDecision.deviationsDetails=an array of UWCriteria as a fixed array of UWCriteria;
+theSchemeDecision.eligibilityRules=an array of UWCriteria as a fixed array of UWCriteria;
+
+
+
+	aschemeDecisions is some array of SchemeDecision initially theApplicationVariables.product.productDecision.schemeDecision as a array of SchemeDecision ;
+////////////////////////////////
+for each   BT_AssetDetailsVariable in theApplicationVariables.assetDetails such that(it.termSetInput<> null
+      // and it.termSetInput.schemeId is (known and available) and theApplicationVariables.product.schemeId is (known and available) and it.termSetInput.schemeId = theApplicationVariables.product.schemeId
+      ) do {
+    theAssetDecision is some AssetDecision initially an AssetDecision;
+    theAssetDecision.deviationsDetails = an array of UWCriteria as a fixed array of UWCriteria;
+    if (theApplicationVariables.IS_NONTML = true)
+      then {
+        RS_Repayment_Mode_NonTML(theSchemeDecision, it.termSetInput, theAssetDecision);
+        RS_Non_TML_Exposure_Norms(theAssetDecision, theSchemeDecision, it.termSetInput)
+      }
+    else {
+      RS_Exposure_Norms(theAssetDecision, theSchemeDecision, it.termSetInput);
+      RS_Repayment_Mode(theSchemeDecision, it.termSetInput, theAssetDecision);
+    }
+    
+    RS_Moratorium(theAssetDecision, theSchemeDecision);
+    RS_Body_Funding(it.termSetInput, theAssetDecision, theSchemeDecision);
+    RS_Body_Funding_Norms(it.termSetInput, theAssetDecision, theSchemeDecision);
+    RS_Body_Funding_Tenure(theSchemeDecision,it.termSetInput, theAssetDecision);
+    RS_Tenure_Incl_Moratorium(theSchemeDecision, it, theAssetDecision);
+
+
+    if (theApplicationVariables.IS_NONTML = true)
+      then {
+        if (it.termSetInput.assetSubType is(known and available) and it.termSetInput.assetSubType = (ignoring case) ("Chassis") and it.termSetInput.assetLevel is(known and available) and it.termSetInput.assetLevel<> null and theApplicationVariables.product.repaymentMode is(known and available) and theApplicationVariables.product.repaymentMode<> null and it.termSetInput.onRoadLTV is(known and available))
+          then {
+            abc = DTAB_LTV_CHASSIS_NORMS(it, theAssetDecision);
+          }
+
+        else if (it.termSetInput.assetSubType is(known and available) and it.termSetInput.assetSubType = (ignoring case) ("Fully Built") and it.termSetInput.assetLevel is(known and available) and it.termSetInput.assetLevel<> null and theApplicationVariables.product.repaymentMode is(known and available) and theApplicationVariables.product.repaymentMode<> null and it.termSetInput.onRoadLTV is(known and available))
+          then {
+            abc = DTAB_LTV__FULLY_BUILT_NORMS(it, theAssetDecision);
+          }
+        else if (it.termSetInput.assetSubType is(known and available) and it.termSetInput.assetSubType = (ignoring case) ("Body") and it.termSetInput.assetType is(known and available) and it.termSetInput.assetType<> null and it.termSetInput.bodyType is(known and available) and it.termSetInput.bodyType<> null and theApplicationVariables.product.repaymentMode is(known and available) and theApplicationVariables.product.repaymentMode<> null and it.termSetInput.onRoadLTV is(known and available))
+          then {
+            abc = DTAB_LTV_BODYFUNDING_NORMSS(it, theAssetDecision);
+          }
+      }
+
+    else if ((theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "FTU" or theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "SRT" or theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "RTLC") and it.termSetInput.assetType is(known and available) and it.termSetInput.assetType<> null and it.termSetInput.assetCategory is(known and available) and it.termSetInput.assetCategory<> null and it.termSetInput.assetSubType is(known and available) and it.termSetInput.assetSubType<> null and theApplicationVariables.product.repaymentMode is(known and available) and theApplicationVariables.product.repaymentMode<> null and it.termSetInput.onRoadLTV is(known and available))
+      then {
+        abc = DTAB_LTV_CAPTIVE_NORMS(it, theAssetDecision);
+      }
+    else if ((theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "RTL" or theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "STR" or theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "SSTR" or theApplicationVariables.FINAL_CUSTOMER_SEGMENT contains text(ignoring case) "STRC") and it.termSetInput.assetType is(known and available) and it.termSetInput.assetType<> null and it.termSetInput.assetCategory is(known and available) and it.termSetInput.assetCategory<> null and it.termSetInput.assetSubType is(known and available) and it.termSetInput.assetSubType<> null and it.termSetInput.bodyType is(known and available) and it.termSetInput.bodyType<> null and theApplicationVariables.product.repaymentMode is(known and available) and theApplicationVariables.product.repaymentMode<> null and it.termSetInput.onRoadLTV is(known and available) and it.ASSET_PURPOSE is(known and available))
+      then {
+        abc = DTAB_LTV_STRATEGIC_CAPTIVE_NORMS(it, theAssetDecision);
+      }
+    if (it.termSetInput.assetSubType is(known and available) and it.termSetInput.assetSubType = (ignoring case) ("Body") and it.termSetInput.bodyCompletionPercentage is(known and available) and it.termSetInput.bodyCostIsMoreThanGrid is(known and available) and it.termSetInput.isOEMApproved is(known and available) and it.termSetInput.missingGSTProformaGrid is(known and available) and it.termSetInput.isBodyFundingUnverified is(known and available))
+      then {
+        RS_BODY_FUNDING_LTV(it, theSchemeDecision, theAssetDecision);
+      }
+
+    if (it.LTV contains text(ignoring case) "LTV")
+      then {
+        it.LTV = it.termSetInput.onRoadLTV as a string;
+      }
+    FN_AppendAssetCalcVariables(theAssetDecision, "MAX_LTV", it.LTV as a string, "Real");
+  theAssetDecision=FN_Eligibility(it,theAssetDecision);
+    assetDecision is some array of AssetDecision initially theSchemeDecision.assetDecision as a array of AssetDecision;
+    assetDecision.append(theAssetDecision);
+    theSchemeDecision.assetDecision = assetDecision as a fixed array of AssetDecision;
+  }
+RS_Co_App_Gurantor(theSchemeDecision);
+RS_CustomerSegmentMet(theSchemeDecision);
+RS_Banking_Norms(theSchemeDecision, theMessage.input.application.assetDetails[0]);
+RS_Collateral_Ownership(theSchemeDecision);
+RS_Employee_Visit_Check(theSchemeDecision);
+RS_FFR_Velocity_Range(theSchemeDecision);
+RS_Fleet_Eligible(theSchemeDecision);
+RS_Free_Fleet_Ratio(theSchemeDecision);
+RS_Guarantor_Guarantee_Count(theSchemeDecision);
+RS_RCU_Deviation(theSchemeDecision);
+RS_Residence_Stability(theSchemeDecision);
+RS_Age_Maturity(theSchemeDecision);
+
+
+if (theMessage.input.application.collateralDetails is(known and available))
+  then {
+  for each
+    CollateralDetails in theMessage.input.application.collateralDetails such that(it<> null) do {
+      RS_Vehicle_Age(it, theSchemeDecision);
+    }
+  }
+for each
+  BT_ApplicantVariables in theApplicationVariables.applicants do {
+    theBlazeApplicant is some BT_ApplicantVariables initially it;
+    RS_TechnicalReasonForDelay(theBlazeApplicant, theSchemeDecision);
+    RS_Approved_Financier(theSchemeDecision, theBlazeApplicant);
+    
+    // RS_Applicant_Nature(theSchemeDecision, theBlazeApplicant);
+    RS_Caution_Profile(theBlazeApplicant, theSchemeDecision);
+    // RS_CoApplicant_Nature(theBlazeApplicant, theSchemeDecision);
+    RS_Concerned_Match_Other(theBlazeApplicant, theMessage.input.application.assetDetails[0], theSchemeDecision);
+    RS_Concerned_Match_Wilful(theBlazeApplicant, theSchemeDecision);
+    RS_Eligible_Borrower(theBlazeApplicant, theSchemeDecision);
+    RS_Enquiry_Check_L3M(theBlazeApplicant, theMessage.input.application.assetDetails[0], theSchemeDecision);
+    RS_Grouping(theBlazeApplicant, theSchemeDecision);
+    if (it.EXEMPTION_WITH_IN_GEO_LIMIT is(known and available) and it.EXEMPTION_WITH_IN_GEO_LIMIT = false)
+      then {
+        RS_GEO_Norms(theBlazeApplicant, theMessage.input.application.assetDetails[0], theSchemeDecision);
+      }
+    RS_Incorrect_Bureau_Reporting(theBlazeApplicant, theSchemeDecision);
+    RS_Incorrect_Tradeline_Reporting(theBlazeApplicant, theSchemeDecision);
+    RS_Overdue_Amount(theBlazeApplicant, theMessage.input.application.assetDetails[0], theSchemeDecision);
+    RS_Overdue_Reason(theBlazeApplicant, theSchemeDecision);
+    RS_Prohibited_Area(theBlazeApplicant, theSchemeDecision);
+    RS_Financial_Norms(theBlazeApplicant, theSchemeDecision);
+    RS_Prohibited_Profile(theBlazeApplicant, theSchemeDecision);
+    RS_PTR_TRACK_NORM(theSchemeDecision, theBlazeApplicant);
+    RS_Repeat_Funding_Norm(theBlazeApplicant, theSchemeDecision);
+    RS_RTR_NORMS(theSchemeDecision, theBlazeApplicant);
+    RS_MaxAge_Check(theBlazeApplicant, theSchemeDecision);
+       if (theBlazeApplicant.IS_FI_WAIVER = false and theApplicationVariables.product.schemeId is not equal to(ignoring case)("RENT_0824_STB_4_V2" and "RENT_0824_STB_2_V2" and "RENT_0824_STBLE2V2"))
+      then {
+        RS_FI_NORMS(theSchemeDecision, theBlazeApplicant);
+      }
+
+  for each
+    PosidexData in theBlazeApplicant.termSetInput.posidexData such that(it<> null and it.dedupeAdditionalDetails is(known and available) and it.dedupeAdditionalDetails is not null) do {
+      apply RS_DEDUPE_NORMS(theSchemeDecision, it.dedupeAdditionalDetails, theBlazeApplicant);
+    }
+
+  }
+// RS_Moratorium_Tenure_Topup(theAssetDetails, theAssetDecision, anyLiabilityDetails);
+
+aschemeDecisions.append(theSchemeDecision);
+theApplicationVariables.product.productDecision.schemeDecision=aschemeDecisions as a fixed array of SchemeDecision;]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='YFb7ZE'>
+    <instance ref='ParameterNameVH'>
+     <value>theSchemeDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>SchemeDecision</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

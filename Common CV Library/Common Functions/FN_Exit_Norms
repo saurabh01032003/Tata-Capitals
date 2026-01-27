@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_Exit_Norms'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_Exit_Norms1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_Exit_Norms</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[RISK is an string initially theCVScorecardVariables.RISK;
+Temp is a boolean initially false;
+Temp_1 is a boolean initially false;
+Temp_2 is a boolean initially false;
+Temp_3 is a boolean initially false;
+Temp_4 is a boolean initially false;
+aApplicant is some Applicant;
+// decline HIGH    refer medium   approved low  
+
+for each BT_ApplicantVariables in theApplicationVariables.applicants such that (it.termSetInput.applicantType is (known and available) and it.termSetInput.applicantType = EnumApplicantType.GUARANTOR) do{
+  aApplicant=it.termSetInput; 
+
+  if(aApplicant.liabilityDetails.count > 0 and at most 0 LiabilitiesDetails in  aApplicant.liabilityDetails satisfy (it <> null and it is (known and available) and trackRecord <> null and trackRecord is (known and available) and  trackRecord=("PTR" or "ATR"))) then {
+for each LiabilitiesDetails in aApplicant.liabilityDetails do{
+   if(((it.financierName <> null and it.financierName is (known and available) and it.financierName <> (ignoring case)("TMFL" and "TMFSL" and "TCL") and 
+      it.trackRecord <> null and  it.trackRecord is (known and available) and it.trackRecord <> (ignoring case)("PTR" and "ATR") and 
+      ( it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR") and it.noOfEmiPaid  as a string <> null and it.noOfEmiPaid is (known and available) and  it.noOfEmiPaid < 12)) and 
+      theApplicationVariables.FINAL_CUSTOMER_SEGMENT = (ignoring case)("FTU1" or "FTU2" or "SRT2")) or (theApplicationVariables.LTV_DEVIATION = true))then{
+          Temp = true;
+      }
+   else if(it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = ("PTR" or "ATR") and it.noOfEmiPaid as a string <> null and it.noOfEmiPaid is (known and available) and it.noOfEmiPaid < 12)then{
+      Temp_1 = true;
+   }
+  else if(it.financierName <> null and it.financierName is (known and available) and it.financierName = (ignoring case)("TMFL" or "TMFSL" or "TCL") and it.worstTrackStatus <> null and it.worstTrackStatus is (known and available) and  it.worstTrackStatus = (ignoring case)("ETR" or "GTR") and  it.noOfEmiPaid as a string <> null and  it.noOfEmiPaid is (known and available) and  it.noOfEmiPaid >= 12)then{
+       Temp_3 = true;
+    } 
+  }
+}
+}
+for each BT_ApplicantVariables in theApplicationVariables.applicants do {
+   if (it.termSetInput.liabilityDetails.count > 0 and every LiabilitiesDetails in it.termSetInput.liabilityDetails satisfy (it <> null and it is (known and available) and trackRecord <> null and trackRecord is (known and available) and trackRecord="PTR")) then {
+           Temp_2 = true;
+  }
+}
+aApplicant=a Applicant;
+  for each BT_ApplicantVariables  in theApplicationVariables.applicants do { 
+    aApplicant=it.termSetInput;
+  for each AddressDetails in aApplicant.address such that (it <> null and it is (known and available) and it.addressType as a string<> null and it.addressType is (known and available) and it.ownershipStatus as a string <> null and it.ownershipStatus is (known and available)) do{
+    if(aApplicant.customerType=EnumCustomerType.I and it.addressType = EnumAddressType.RESIDENCE and it.ownershipStatus = EnumOwnershipStatus.RENTED)then{
+       Temp_4 = true; 
+    }
+  else if (aApplicant.customerType=EnumCustomerType.NI and  it.addressType = EnumAddressType.OFFICE and it.ownershipStatus = EnumOwnershipStatus.RENTED) then{
+      Temp_4 = true;
+    }
+  }
+  }
+
+
+for each AssetDetails in theMessage.input.application.assetDetails do{
+  if(((theApplicationVariables.product.productType = (ignoring case)("NCV") and it.assetCategory contains match(ignoring case)("ACE") and theMessage.input.application.branchDetails.branchCity = (ignoring case)("CHITRADURGA" or "COOCH BIHAR" or "MEERUT" or "TUMKUR" or "COIMBATORE" or "NALGONDA" or "GULBARGA" or "MATHURA")) or 
+       (theApplicationVariables.product.productType = (ignoring case)("NCV") and it.assetCategory contains match(ignoring case)("INTRA") and theMessage.input.application.branchDetails.branchCity = ("JABALPUR" or "BHIMAVARAM" or "SANGLI" or "SATARA" or "BOKARO" or "SOLAPUR" or "RATNAGIRI" or "BAGALKOT" or "ERNAKULAM" or "HASSAN"))) and 
+        RISK = "HIGH")then{
+       RISK = "HIGH";
+
+  }  
+
+  else if((theApplicantVariables.bureauVariables.accountVariables.MIN_CIBIL_V3_SCORE_FOR_ALL_APP > 299) and (theApplicantVariables.bureauVariables.accountVariables.MIN_CIBIL_V3_SCORE_FOR_ALL_APP < 550) and 
+             RISK = "HIGH")then{
+       RISK = "HIGH";
+               print("STATUS :"RISK);
+  }
+  else if((((it.assetCategory does not contain match (ignoring case)"ACE" and it.assetCategory does not contain match (ignoring case) "INTRA") or it.assetType <> (ignoring case)(("MCV" or "HCV") and "ICV")) and it.supplierCode = (ignoring case)("1001250" or "100A160" or "100B070" or "100B950" or "1007160" or "000100A160")) and 
+             (theMessage.input.application.applicationInfo.channelId = (ignoring case)("Dealer") and RISK = "HIGH"))then{
+       RISK = "MEDIUM";
+  }
+  else if(it.supplierCode = (ignoring case)("1000930" or "1009850") and theMessage.input.application.applicationInfo.channelId = (ignoring case)("Dealer") and 
+              RISK = "HIGH")then{
+       RISK = "MEDIUM";
+  }
+  else if(theApplicationVariables.product.productType = (ignoring case)("NCV") and (it.assetCategory contains match(ignoring case)("207") or it.assetCategory contains match(ignoring case)("XENON")) and it.supplierCode = ("1001250" or "100A160" or "100B070") and 
+             RISK = "HIGH")then{
+       RISK = "MEDIUM";
+  }
+  else if(theApplicationVariables.product.productType = (ignoring case)("NCV") and it.vehicleEndUsage = (ignoring case)("Personal") and theMessage.input.application.branchDetails.branchCity = (ignoring case)("Tinsukia") and 
+             it.dealerName = (ignoring case)("SUBHANGSHU MOTORS") and RISK = "MEDIUM")then{
+      RISK = "MEDIUM";
+  }
+  else if(theApplicationVariables.product.productType = (ignoring case)("NCV") and theMessage.input.application.products[0].schemeId = (ignoring case)("SCHOOL_0517") and 
+              theMessage.input.application.branchDetails.branchGrade <> (ignoring case)("E2") and RISK = "MEDIUM")then{
+       RISK = "MEDIUM";
+  }
+  else if(theApplicationVariables.product.productType = (ignoring case)("UCV") and it.vehicleEndUsage = (ignoring case)("Personal") and RISK = "MEDIUM")then{ 
+      RISK = "MEDIUM";
+  }
+else if(theMessage.input.application.branchDetails.branchGrade <> (ignoring case)("E2") and  RISK = "LOW")then{
+      RISK = "LOW";
+  }
+  else if(theApplicationVariables.product.productType = (ignoring case)("NCV") and it.assetType = (ignoring case)("SCV" or "ICV" or "LCV") and it.onRoadLTV > 95 and
+             RISK = "HIGH")then{
+      RISK = "HIGH";
+  }
+  else if(it.fuelType = (ignoring case)("Electric") and RISK = "HIGH")then{
+      RISK = "HIGH";
+  }
+  else if(it.vehicleEndUsage = (ignoring case)("Personal") and theMessage.input.application.branchDetails.branchCity = (ignoring case)("Guwahati") and 
+             it.dealerName = (ignoring case)("Tiddim Motors" or "Pragati Motors" or "Subhangshu Motors" or "Nili Motors") and RISK = "HIGH")then{
+      RISK = "HIGH";
+  }
+  else if(theApplicationVariables.product.productType = (ignoring case)("UCV") and theMessage.input.application.branchDetails.branchCity = (ignoring case)("PURNEA") and
+             (Temp = true or (theMessage.input.application.branchDetails.branchCity = (ignoring case)("Saharsha"))) and RISK = "HIGH")then{
+       RISK = "HIGH";
+   }
+  else if(theApplicationVariables.product.productType = (ignoring case)("NCV") and theMessage.input.application.branchDetails.branchCity = (ignoring case)("AGRA") and
+             ((((it.assetCategory contains match (ignoring case)("ACE") or it.assetCategory contains match (ignoring case)("INTRA")) and theApplicationVariables.FINAL_CUSTOMER_SEGMENT = (ignoring case)("FTU1" or "FTU2" or "SRT1" or "SRT2")  and it.onRoadLTV > 85 ) or
+             ((it.assetCategory contains match (ignoring case)("INTRA") and theApplicationVariables.FINAL_CUSTOMER_SEGMENT = (ignoring case)("FTU2")) or (it.assetType = (ignoring case)(("MCV" or "HCV")) and theApplicationVariables.FINAL_CUSTOMER_SEGMENT = (ignoring case)("FTU2" )))) or
+             (theApplicationVariables.product.productType = (ignoring case)("NCV") and it.assetType = (ignoring case)(("MCV" or "HCV")) and theApplicationVariables.FINAL_CUSTOMER_SEGMENT = (ignoring case)("FTU2") and theMessage.input.application.branchDetails.branchCity = (ignoring case)("Jhansi"))) and 
+              RISK = "HIGH")then{
+       RISK = "HIGH";
+  }
+else if(theApplicationVariables.product.productType = (ignoring case)("UCV") and theMessage.input.application.branchDetails.branchCity = (ignoring case)("AURANGABAD" or "NAGPUR") and 
+            it.assetType = (ignoring case)("ICV" or ("MCV" or "HCV")) and theApplicationVariables.FINAL_CUSTOMER_SEGMENT = (ignoring case)("FTU1" or "FTU2" or "SRT2") and 
+        ((Temp_1 = true and theApplicationVariables.FINAL_CUSTOMER_SEGMENT = (ignoring case)("FTU1" or "FTU2")) or
+       (Temp_4 = true) or (theApplicationVariables.LTV_DEVIATION = true and theApplicationVariables.FINAL_CUSTOMER_SEGMENT = (ignoring case)("FTU1" or "FTU2" or "SRT2"))) and RISK = "HIGH")then{
+       RISK = "HIGH";
+    }
+  else if(RISK ="LOW" and theApplicantVariables.bureauVariables.accountVariables.DPD30PSTATUS = true and RISK = "MEDIUM")then{
+       RISK = "MEDIUM";
+  }
+  else if(it.assetCategory contains match (ignoring case)("ACE or INTRA") and theMessage.input.application.products[0].requestedTenor > 72 and RISK = ("MEDIUM") )then{
+       RISK = "MEDIUM";
+  }
+  else if(RISK= "LOW" and Temp_2 = true)then{
+       RISK = "MEDIUM";
+   }
+  else if(theMessage.input.application.assetDetails.count > 1 and RISK = "MEDIUM")then{
+       RISK = "MEDIUM";
+  }
+  else if(theApplicationVariables.product.productType = (ignoring case)("NCV") and it.vehicleEndUsage= (ignoring case)("Commercial") and RISK = "MEDIUM")then{
+       RISK = "MEDIUM";
+  }
+  else if(theApplicationVariables.product.productType = (ignoring case)("NCV") and it.assetType = (ignoring case)(("MCV" or "HCV")) and RISK = "MEDIUM")then{
+       RISK = "MEDIUM";
+  }
+  else if(theMessage.input.application.products[0].schemeId = (ignoring case)("CIBIL_17") and RISK = "HIGH")then{
+       RISK = "MEDIUM";
+  }
+   else if(theMessage.input.application.branchDetails.branchGrade = (ignoring case)("E2") and RISK = "HIGH")then{
+      RISK = "HIGH";
+   }
+  else if(theMessage.input.application.branchDetails.branchGrade = (ignoring case)("E2") and Temp_3 = true and RISK ="LOW")then{
+       RISK = "LOW";
+   } 
+  theCVScorecardVariables.RISK = RISK;
+}
+ ]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+  </instance-list>
+ </instance>
+</instantiation>

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'DTAB_LTV_BODYFUNDING_NORMS')
+#Mon Jan 05 13:32:40 IST 2026
+innovatorTemplateRef=ExOG30hvUii8vIub5O4t8bZ9cm0
+innovatorDisplayName=DTAB_LTV_BODYFUNDING_NORMS
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=LVhLooVOnh94O36wp6UNOiQJ8uQ
+innovatorLastModifiedUser=admin
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

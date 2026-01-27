@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'fn_setRuleAudit')
+#Tue Apr 01 13:15:23 IST 2025
+managementProperty.Test\ Case=
+innovatorDisplayName=fn_setRuleAudit
+innovatorLastModified=5/10/23, 12\:56 PM
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=BPsmKbOl4ydW5ATBK5QV9Oncv8Z
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Fixed
+managementProperty.Test\ Role=None

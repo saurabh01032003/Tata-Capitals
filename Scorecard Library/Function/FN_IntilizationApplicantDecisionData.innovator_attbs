@@ -1,0 +1,18 @@
+#Extended attributes for Eclipse file-based repository (directory: 'FN_IntilizationApplicantDecisionData')
+#Fri Dec 12 17:53:01 IST 2025
+managementProperty.Test\ Case=
+innovatorTemplateRef=Q8jH6kHdOYIZ1uG0WKXqvvejqv0
+innovatorDisplayName=FN_IntilizationApplicantDecisionData
+type=SRL Function
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=PJGztdiRCoWrJvZ6ZF4fYGSfFrv
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+managementProperty.Test\ Role=None

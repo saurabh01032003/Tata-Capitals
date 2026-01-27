@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'CV_OWNING_COUNT_BLOOD_RELATIVE')
+#Tue Dec 23 15:18:02 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=CV_OWNING_COUNT_BLOOD_RELATIVE
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=2MDUILpfr3hpLrMYSASlMLQZzzi
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

@@ -1,0 +1,11 @@
+#Extended attributes for Innovator file-based repository (directory: 'Query Bom')
+#Mon Dec 01 10:40:49 IST 2025
+_@ROM_MANAGEMENT_PROPERTY_management\ properties\ definition\ templates/Entry\ Nature\ Properties.Properties.Backup\ Date\ VH=Jan 1, 1900
+_@ROM_MANAGEMENT_PROPERTY_management\ properties\ definition\ templates/Entry\ Nature\ Properties.Properties.Backup\ Status\ VH=Ready for Backup
+isSystemTemplate=true
+guid=PchI9dzGIbcVtpuY0zhRmL9ZOaa
+innovatorDisplayName=Query Bom
+subType=None
+type=Business Object Model
+contentType=Fixed
+target=SRL

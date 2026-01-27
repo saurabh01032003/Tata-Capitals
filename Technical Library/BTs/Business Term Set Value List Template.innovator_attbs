@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Business Term Set Value List Template')
+#Tue Apr 01 13:15:23 IST 2025
+innovatorName=Business Term Set Value List Template
+innovatorDisplayName=Business Term Set Value List Template
+innovatorLastModified=5/10/23, 12\:56 PM
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=/Technical Library/Common Technical Library/Templates/BTS/Business Term Set Value List Template
+managementProperty.Source\ Reference.releaseDateVH=1628043408261
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=F5OA1FV2FB6OdTLdflzT9ubD8kY
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

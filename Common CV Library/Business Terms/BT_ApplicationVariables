@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='86nq3CaTYPn1V9HrkUwgzwdSrTz' name='BT_ApplicationVariables'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='termsetNameVH'>
+  <value>BT_ApplicationVariables</value>
+ </instance>
+ <instance-list ref='termVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='9woNWw'>
+   <arg name='referenceId'>ReRDzxlTxXaiHFLnFtnGdIxx9GE</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='OvDl5Y'>
+   <arg name='referenceId'>KtvwEtUxXcLkRoSVCKTfzJwlrhu</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='2etbQi'>
+   <arg name='referenceId'>Lg6J0Wz1I5MSTGGGXnhLaeQqGPs</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='1edsAR'>
+   <arg name='referenceId'>DYttXHGBbciq1Fo7HDJEfXy4ptp</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='DZzqSS'>
+   <arg name='referenceId'>ReUrFgS8mayIfjxlWbrTkQ0alFY</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='eiJmO7'>
+   <arg name='referenceId'>YxF0UmmSpBPnJk6Nn25o5vTCg0V</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='8H5QAZ'>
+   <arg name='referenceId'>EpMCVbWIsr9p596xS55SEeXmFin</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='An7XzD'>
+   <arg name='referenceId'>46UDTLihUspoUsUfwvC2wRCTVH1</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='777Pjf'>
+   <arg name='referenceId'>IsWbw6kOBs27ziUHIYzjRoneQu6</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='9MVsw3'>
+   <arg name='referenceId'>PIvijAaeRKq4dzfZEpNKTS6ZVfa</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='7YPI0u'>
+   <arg name='referenceId'>OPgDwXa71EB4hsg6MASrSzn23dJ</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='5p11Fs'>
+   <arg name='referenceId'>PfLAvSnhxK0P3H6CdgZj3Ki2DiB</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='ME5Eyi'>
+   <arg name='referenceId'>FnTD5hP8enJcAWAsR5g65qdAJTu</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='BnkxUN'>
+   <arg name='referenceId'>VuQHDnZheXg9e6jBFYHvZ4hO3c3</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='OtEKbw'>
+   <arg name='referenceId'>Z4UgYOjQAYGR1iCu05JDjIzA6Jz</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='DKtSci'>
+   <arg name='referenceId'>PGJQFlmkqFoBXQhR8MSkg7nuXoD</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='26fnTZ'>
+   <arg name='referenceId'>R79nfEugNNEbT4ErEIugkybBvQv</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='8yE1Y8'>
+   <arg name='referenceId'>KydDAk20LHGR5E4t359smareRzi</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='AdwcBG'>
+   <arg name='referenceId'>WnxLdRdpE6FUL4zqmMBIzmMPooa</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='EwWi6Z'>
+   <arg name='referenceId'>ZbMT8GPut8L9F00ou19580v3NsV</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='CtJrFY'>
+   <arg name='referenceId'>MabmZs7quG1qe34Rvw8BnZLaf8q</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='SoA0Gm'>
+   <arg name='referenceId'>aGHFvOBrongDV0p9JOWKbvDh3GK</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='RNfID7'>
+   <arg name='referenceId'>QNcJdV8Xw3bR6TU6rEmDPkiHfA9</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='FZlBCB'>
+   <arg name='referenceId'>PUXzEDKUb9d1COfosoGVQ7uY7Aq</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='20lsZQ'>
+   <arg name='referenceId'>AMgpj0TaIl8CDpFfj1WjcRPDnRF</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='8SffkU'>
+   <arg name='referenceId'>GQwu8VfvAs7ia0hX0C5KjfBEVR2</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='DFbY4U'>
+   <arg name='referenceId'>5ucsmh960HXWx1TRhsHJPREKAMf</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='SKOUmT'>
+   <arg name='referenceId'>BlVsPWPg8zkqjFLwDF8aiwqtlNQ</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='UsT1XN'>
+   <arg name='referenceId'>PgdCZPvCRYb6GDT9JmuTCbieJmD</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='3Bgy34'>
+   <arg name='referenceId'>MidrgXrqbUkDLYOvs8LWtHI73ct</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='8ozsDW'>
+   <arg name='referenceId'>QwORXRCCLBSEH2qhgshZwl1sm4u</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='3mZoik'>
+   <arg name='referenceId'>8dSSXtztWuvpMhquizUfkP5IL7J</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='WtkSM4'>
+   <arg name='referenceId'>aBpkCoWn2X7cRF954eTL6XbzO0q</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='NPGApD'>
+   <arg name='referenceId'>2MDUILpfr3hpLrMYSASlMLQZzzi</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='UP3b3U'>
+   <arg name='referenceId'>Ere5xj9Gq0CgPcj1sPoxQjHTIWl</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='CJT646'>
+   <arg name='referenceId'>ArpdVydPJ89LrzYf8O44wy4kDLT</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='Rkokdb'>
+   <arg name='referenceId'>84r7BjOlmlxUoWUSW98iWxets8w</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='ZTuBBC'>
+   <arg name='referenceId'>TIVny1GdC1cEodPhf6bfBF39Gh2</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='5LpDzK'>
+   <arg name='referenceId'>QDE5rSRE7zfOKd1w2luo6gxOCVp</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='50Px86'>
+   <arg name='referenceId'>Esdjj9JkKkwa7Sj0reu9bnHpFDR</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='QE1mZS'>
+   <arg name='referenceId'>aU0BcE2rID6i7ixLoLAGl1JMtIy</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='Iog4FI'>
+   <arg name='referenceId'>x187KVDiyskwhfrDUdls97hLsm</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='VF4QLp'>
+   <arg name='referenceId'>15JT77wPrdLd97LMbIEx6lXW39E</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='PbxNA2'>
+   <arg name='referenceId'>NTVqz2ZAzuv7lYXCRVKULG7NtiL</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='2l7syJ'>
+   <arg name='referenceId'>IICoc4FLF2daTQAJziAvRpTeNz4</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='Ophc0A'>
+   <arg name='referenceId'>Drd5hqv85owQpSueJ4g5YkH7p3T</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='ZZpewo'>
+   <arg name='referenceId'>XRlsocI1TDgfZr4CgAb1ehONqca</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='I5nhki'>
+   <arg name='referenceId'>g1ps09cF86GKBy4KPasRen9v6E</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='FaDIRS'>
+   <arg name='referenceId'>RZBEm6wRisJOGsmzKxK859Bi8PJ</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='YlCauf'>
+   <arg name='referenceId'>3eINWPa9SQV2mFa9ppfSUrZb7xo</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='L3ds9l'>
+   <arg name='referenceId'>LHBE8SioQl0i2QJV6lCYXHsyYIU</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='Uqv4DL'>
+   <arg name='referenceId'>Hl7mmcC90tMeoB1cWCPJMCcwVBz</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='OuU8Jr'>
+   <arg name='referenceId'>FJXF9kO7Ljg0XGrc6smef9fqz98</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='QCMvO7'>
+   <arg name='referenceId'>JfuJwsujMr46ZBP4bQW5GAh8BYA</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='5iGO3f'>
+   <arg name='referenceId'>AZABtGgkmTCMwcLyQ13BdLg2L8P</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='KOODmV'>
+   <arg name='referenceId'>2ItaVGD4S1chaSrjEqUcCC3CfM4</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='LjaOAn'>
+   <arg name='referenceId'>FWnK7VidsI3nYjCUPu99aqHhE88</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='12X3O7'>
+   <arg name='referenceId'>ZkFMHHr37QKWV4eNP84AEZbqxEX</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='KeIG1g'>
+   <arg name='referenceId'>C9p6rk8k3mGPU62HDqGTYQTrNXk</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='UkdSww'>
+   <arg name='referenceId'>2haagiq0ddBKSqT21gIeZKV9eM7</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='YlcbMm'>
+   <arg name='referenceId'>aJ29tsOpX1yfvuypHHCLLTb9e7j</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='24nyQE'>
+   <arg name='referenceId'>KOnhUPwhFOvcehWwIoCw2NCVsjZ</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='3VCnHT'>
+   <arg name='referenceId'>XaXSpiugKw5Ror8Rh1P1Czqx8lH</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='XcaXuh'>
+   <arg name='referenceId'>KeanBVT7OugvqjqRCoWRnjmOXjg</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='VnAtRs'>
+   <arg name='referenceId'>RXIIXgqZjhCVuMoK6YK5EmlGqaA</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='UmTrQ4'>
+   <arg name='referenceId'>S5SoFsWCbhARBpkiOxhaxkhdbWy</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='1Y664q'>
+   <arg name='referenceId'>6xaYzveOFRz17qXJsNTZNEISEsq</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='9nDxgF'>
+   <arg name='referenceId'>DZOVKfSz0Dp0EN4gSGutWwUVS60</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='C6IESx'>
+   <arg name='referenceId'>Sd9FO8stBUtiZ6z6eCR3wAa8tsv</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='4oBV3O'>
+   <arg name='referenceId'>DtQKE3Rrjl7K54mFF2K10zqDHBn</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='2EdmCq'>
+   <arg name='referenceId'>7QY3KXZtFFpKR6BOfI2qLMOBy0E</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='98RcPV'>
+   <arg name='referenceId'>Aj0cdxRQhHr0hc3sk5yKmxqwlNo</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='JcbzIg'>
+   <arg name='referenceId'>RnLaa5UeNEITTpZqhWWDdsVBnov</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='BniSBx'>
+   <arg name='referenceId'>21qZwcD1U1Hqq2wraPNFqFnBenK</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='W6Otji'>
+   <arg name='referenceId'>7MQS6UOOHlnZq4ou645Yg193Bhk</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='VeFTo5'>
+   <arg name='referenceId'>DpitcIWsO0XnlfJZ5UtC0cRyN0O</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='XIG7EV'>
+   <arg name='referenceId'>ltYyRx8AzHaGwSFwBeT1ujIPE2</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='CCXoCk'>
+   <arg name='referenceId'>DF6FObBqKa45kHuEmwnXRVohN7L</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='LuOqwA'>
+   <arg name='referenceId'>ZF9YixGYxCVdM1kYR0EJKbwOilI</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='WOCLDc'>
+   <arg name='referenceId'>2nMWTP01V6wkgvvs4gscicuvo2S</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='FyYavf'>
+   <arg name='referenceId'>553x5xOHIalWY1S4mHXBX77CC1w</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='84xlui'>
+   <arg name='referenceId'>MDXdwwI0znoVr7MuAFzSmWyMBLm</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='PsRFft'>
+   <arg name='referenceId'>6pGTrSXHjoWIbFRvNU7VgrbEvZO</arg>
+  </item>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3' id='a7JtzJ'>
+   <arg name='referenceId'>yQS0FhhUYrUDxi81dpqFzuu8bc</arg>
+  </item>
+ </instance-list>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='valueListCollectionVH'>
+  <instance-list ref='valueListVH'>
+  </instance-list>
+ </instance>
+ <instance ref='inputClassVH'>
+  <value>object</value>
+ </instance>
+ <instance ref='termsetClassVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+ </instance>
+ <instance ref='termsetVariableNameVH'>
+  <value>theApplicationVariables</value>
+ </instance>
+</instantiation>

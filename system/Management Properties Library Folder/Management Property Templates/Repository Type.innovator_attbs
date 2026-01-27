@@ -1,0 +1,11 @@
+#Extended attributes for Innovator file-based repository (directory: 'Repository Type')
+#Mon Dec 01 10:40:52 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+guid=1EHayHY4lFvY2L4M6cQUDnQ98vX
+innovatorDisplayName=Repository Type
+subType=Management Property
+type=Management Properties Definition
+contentType=Template
+innovatorItemVersionId=1
+target=Repository

@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_RuleCallingUCV'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_RuleCallingUCV1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_RuleCallingUCV</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[theSchemeDecision.schemeId="loan";
+theSchemeDecision.schemeName="jh";
+
+theSchemeDecision.calculatedVariables = a array of CalculatedVariables as a fixed array of CalculatedVariables;
+theSchemeDecision.messages = a array of String as a fixed array of String;
+theSchemeDecision.ruleAudits=a array of RuleAuditData as a fixed array of RuleAuditData;
+theSchemeDecision.deviationsDetails=an array of UWCriteria as a fixed array of UWCriteria;
+theSchemeDecision.eligibilityRules=an array of UWCriteria as a fixed array of UWCriteria;
+
+
+
+ aschemeDecisions is some array of SchemeDecision initially theApplicationVariables.product.productDecision.schemeDecision as a array of SchemeDecision ;
+
+abc is a string;
+FN_SetGuarantor();
+FN_SetLTVEnhancer();
+
+for each BT_AssetDetailsVariable in theApplicationVariables.assetDetails such that(it.termSetInput<>null 
+                                                                               //    and  it.termSetInput.schemeId is (known and available) and theApplicationVariables.product.schemeId is (known and available) and
+//it.termSetInput.schemeId = theApplicationVariables.product.schemeId
+    )do{
+      theAssetDecision is some AssetDecision initially an AssetDecision;
+      theAssetDecision.deviationsDetails=an array of UWCriteria as a fixed array of UWCriteria;
+  RS_Eligible_Asset(it.termSetInput, theAssetDecision);
+  RS_EXPOSURE_NORMS(it.termSetInput, theAssetDecision, theSchemeDecision);
+  RS_FMV_Norms(it.termSetInput, theAssetDecision, theSchemeDecision);
+  RS_MAX_AGE_VEHICLE(it.termSetInput, theAssetDecision, theSchemeDecision);
+RS_Ownership_Count(theSchemeDecision, it.termSetInput, theAssetDecision);
+RS_TRANSACTION_NORMS(theSchemeDecision, it.termSetInput);
+RS_Repayment_Mode(theSchemeDecision, it.termSetInput, theAssetDecision);
+RS_Moratorium(theSchemeDecision, theAssetDecision);
+RS_Body_Funding(it.termSetInput, theAssetDecision, theSchemeDecision);
+RS_Body_Funding_Norms(it.termSetInput, theAssetDecision, theSchemeDecision);
+  RS_Tenure_Incl_Moratorium(theSchemeDecision, it, theAssetDecision);
+  RS_Body_Funding_Tenure(theSchemeDecision, it.termSetInput, theAssetDecision);
+  //--------------------------------------------
+if (it.termSetInput.assetType is (known and available) and it.termSetInput.assetType <> null and it.termSetInput.isRepo is (known and available) and it.termSetInput.onRoadLTV is (known and available) and it.termSetInput.assetType = (ignoring case) "SCV" and it.termSetInput.assetCategory is (known and available) and it.termSetInput.assetCategory <> null and ((it.termSetInput.assetCategory does not contain text (ignoring case) "Bolero") and (it.termSetInput.assetCategory does not contain text (ignoring case) "Yodha") and (it.termSetInput.assetCategory does not contain text (ignoring case) "Xenon") and (it.termSetInput.assetCategory does not contain text (ignoring case) "207") and (it.termSetInput.assetCategory does not contain text (ignoring case) "Magic"))) then {
+            abc=DTAB_LTV_SCV_NORMS(it, theAssetDecision);
+            abc=DTAB_LTV_RETAIL_STRATEGIC_NORMS(it, theAssetDecision);
+  }
+
+    else if(it.termSetInput.assetCategory is (known and available) and it.termSetInput.assetCategory <> null and it.termSetInput.assetCategory contains text (ignoring case) "Bolero" and it.termSetInput.onRoadLTV is (known and available) )then {    
+      abc=DTAB_LTV_BOLERO_NORMS(it, theAssetDecision);
+    }
+    else if (it.termSetInput.assetType is (known and available) and it.termSetInput.assetType <> null and it.termSetInput.isRepo is (known and available) and it.termSetInput.onRoadLTV is (known and available) and it.termSetInput.assetType = (ignoring case)("LCV" or "ICV" or "MCV" or "HCV")) then {
+      abc=DTAB_LTV_CUSTOMER_BASED_LTV(it, theAssetDecision);
+      abc=DTAB_LTV_LCV_ICV_MHCV_NORMS(it, theAssetDecision);
+    }
+     if(it.LTV contains text (ignoring case)"LTV")then{
+    it.LTV = it.termSetInput.onRoadLTV as a string;
+  }
+   FN_AppendAssetCalcVariables(theAssetDecision, "MAX_LTV", it.LTV as a string, "Real");
+
+
+
+
+if(theApplicationVariables.product.schemeId is (known and available) and (theApplicationVariables.product.schemeId  = ("SCHOOL_0517_NTML" or "SCHOOL_0517_V2")))then{
+RS_School_Funding(it.termSetInput, theSchemeDecision);
+}
+  theAssetDecision=FN_Eligibility(it,theAssetDecision);
+    assetDecision  is some array of AssetDecision initially theSchemeDecision.assetDecision as a array of AssetDecision ;
+      assetDecision.append(theAssetDecision);
+      theSchemeDecision.assetDecision = assetDecision as a fixed array of AssetDecision;
+    }
+RS_Co_App_Gurantor(theSchemeDecision);
+RS_CustomerSegmentMet(theSchemeDecision);
+  RS_RETENTION_REFINANCE(theSchemeDecision);
+RS_Banking_Norms(theSchemeDecision, theMessage.input.application.assetDetails[0]);
+RS_Collateral_Ownership(theSchemeDecision);
+RS_Employee_Visit_Check(theSchemeDecision);
+RS_FFR_Velocity_Range(theSchemeDecision);
+
+RS_Fleet_Eligible(theSchemeDecision);
+RS_Free_Fleet_Ratio(theSchemeDecision);
+RS_Guarantor_Guarantee_Count(theSchemeDecision);
+RS_RCU_Deviation(theSchemeDecision);
+RS_Residence_Stability(theSchemeDecision);
+RS_Age_Maturity(theSchemeDecision);
+
+
+//RS_RSPM_Output_Norm(theSchemeDecision);
+if(theApplicationVariables.product.schemeId is (known and available) and (theApplicationVariables.product.schemeId  = ("SCHOOL_0517_NTML" or "SCHOOL_0517_V2")))then{
+RS_School_Funding_Financial_Norms(theSchemeDecision);
+}
+//RS_Tenure_Incl_Moratorium(theAssetDetails, theAssetDecision);
+if(theMessage.input.application.collateralDetails is (known and available))then{
+for each CollateralDetails in theMessage.input.application.collateralDetails such that(it<>null)do{
+RS_Vehicle_Age(it, theSchemeDecision);}
+}
+for each BT_ApplicantVariables in theApplicationVariables.applicants do{
+theBlazeApplicant is some BT_ApplicantVariables initially it;
+   // RS_TechnicalReasonForDelay(theBlazeApplicant, theSchemeDecision);
+  RS_Approved_Financier(theSchemeDecision, theBlazeApplicant);
+
+//  RS_Applicant_Nature(theSchemeDecision, theBlazeApplicant);
+RS_Caution_Profile(theBlazeApplicant, theSchemeDecision);
+//RS_CoApplicant_Nature(theBlazeApplicant, theSchemeDecision);
+  RS_Concerned_Match_Other(theBlazeApplicant, theMessage.input.application.assetDetails[0], theSchemeDecision);
+RS_Concerned_Match_Wilful(theBlazeApplicant, theSchemeDecision);
+RS_Eligible_Borrower(theBlazeApplicant, theSchemeDecision);
+RS_Enquiry_Check_L3M(theBlazeApplicant, theMessage.input.application.assetDetails[0], theSchemeDecision);
+RS_Grouping(theBlazeApplicant, theSchemeDecision);
+if(it.EXEMPTION_WITH_IN_GEO_LIMIT is (known and available) and  it.EXEMPTION_WITH_IN_GEO_LIMIT = false)then{
+RS_GEO_Norms(theBlazeApplicant, theMessage.input.application.assetDetails[0],theSchemeDecision);
+}
+RS_Incorrect_Bureau_Reporting(theBlazeApplicant, theSchemeDecision);
+RS_Incorrect_Tradeline_Reporting(theBlazeApplicant, theSchemeDecision);
+RS_Overdue_Amount(theBlazeApplicant, theMessage.input.application.assetDetails[0], theSchemeDecision);
+RS_Overdue_Reason(theBlazeApplicant, theSchemeDecision);
+RS_Prohibited_Area(theBlazeApplicant, theSchemeDecision);
+RS_Prohibited_Profile(theBlazeApplicant, theSchemeDecision);
+RS_PTR_TRACK_NORM(theSchemeDecision, theBlazeApplicant);
+RS_Repeat_Funding_Norm(theBlazeApplicant, theSchemeDecision);
+RS_RTR_NORMS(theSchemeDecision, theBlazeApplicant);
+RS_MaxAge_Check(theBlazeApplicant, theSchemeDecision);
+RS_Financial_Norms(theBlazeApplicant,theSchemeDecision);
+if(theBlazeApplicant.IS_FI_WAIVER = false)then{
+RS_FI_NORMS(theSchemeDecision, theBlazeApplicant);
+}
+    for each PosidexData in theBlazeApplicant.termSetInput.posidexData such that(it<>null and it.dedupeAdditionalDetails is (known and available) and  it.dedupeAdditionalDetails is not null) do {
+    apply RS_DEDUPE_NORMS(theSchemeDecision, it.dedupeAdditionalDetails, theBlazeApplicant);
+  }
+}
+//RS_DROPLINE_LIMIT_NORM(assetDetails, theSchemeDecision);
+//RS_PRE_APPROVED_PROGRAM_IMHCV(assetDetails, theSchemeDecision);
+//RS_PRE_APPROVED_SLCV_NORMS(theSchemeDecision, assetDetails);
+//RS_SARAL_NORMS(assetDetails, theSchemeDecision);
+//RS_Special_Retention_Refinance_Norms(assetDetails, theSchemeDecision);
+//RS_TATA_OK_NORMS(assetDetails, theSchemeDecision);
+//DTAB_LTV_PRE_APPROVED_PROGRAM_IMHCV(bt_AssetDetails, theAssetDecision);
+//DTAB_LTV_Special_Retention_Refinance_Norms(bt_AssetDetails, theAssetDecision);
+//DTAB_PRE_APPROVED_SLCV_NORMS(bt_AssetDetails, theAssetDecision);
+
+//RS_Moratorium_Tenure_Topup(theAssetDetails, theAssetDecision, anyLiabilityDetails);
+
+aschemeDecisions.append(theSchemeDecision);
+theApplicationVariables.product.productDecision.schemeDecision=aschemeDecisions as a fixed array of SchemeDecision;]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='IND5X7'>
+    <instance ref='ParameterNameVH'>
+     <value>theSchemeDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>SchemeDecision</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

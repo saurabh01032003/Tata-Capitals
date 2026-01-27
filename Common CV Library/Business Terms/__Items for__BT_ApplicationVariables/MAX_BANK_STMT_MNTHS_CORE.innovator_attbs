@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'MAX_BANK_STMT_MNTHS_CORE')
+#Mon Jan 05 11:26:39 IST 2026
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=MAX_BANK_STMT_MNTHS_CORE
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=RnLaa5UeNEITTpZqhWWDdsVBnov
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

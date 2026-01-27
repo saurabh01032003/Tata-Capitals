@@ -1,0 +1,21 @@
+#Extended attributes for Innovator file-based repository (directory: 'Projects Provider')
+#Mon Dec 01 10:40:46 IST 2025
+managementProperty.Last\ Modified\ Date=
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Projects Provider
+type=Generic
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Repository\ Type=Generic
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Is\ Versioned=false
+managementProperty.Source\ Reference.filterVH=
+guid=KNHy58xNHDnDwZZ9muJbXvIIk3g
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider
+innovatorItemVersionId=1
+managementProperty.Repository\ Content\ Type=Provider

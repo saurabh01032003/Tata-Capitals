@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'IS_FREE_FLEET_RATIO')
+#Mon Jan 12 16:25:55 IST 2026
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=IS_FREE_FLEET_RATIO
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=g1ps09cF86GKBy4KPasRen9v6E
+innovatorLastModifiedUser=admin
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

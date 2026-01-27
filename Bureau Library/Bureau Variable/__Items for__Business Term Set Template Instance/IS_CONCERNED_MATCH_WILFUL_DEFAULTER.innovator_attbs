@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'IS_CONCERNED_MATCH_WILFUL_DEFAULTER')
+#Mon Jan 12 14:15:00 IST 2026
+innovatorItemCreationId=admin
+innovatorTemplateRef=WykjOq8kR7BSY43ddgvBan5WMen
+innovatorDisplayName=IS_CONCERNED_MATCH_WILFUL_DEFAULTER
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=CD5d9W46ylTqbommHMVHte9fkht
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

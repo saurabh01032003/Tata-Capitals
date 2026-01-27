@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='AGE_NEW_V1'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>AGE_NEW_V1</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>real</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='LvJuLh'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value>//theCVScorecardVariables.AGE_NEW_V1 = (calendar().date(theMessage.input.application.applicationInfo.applicationDate as a string,"ddMMyyyy")).subtractInDays(calendar().date(theApplicationVariables.primaryApplicant.termSetInput.dateOfBirth as a string,"ddMMyyyy")).days/30.5;
+//theCVScorecardVariables.AGE_NEW_V1=  theApplicationVariables.primaryApplicant.termSetInput.age;
+theCVScorecardVariables.AGE_NEW_V1 =  theApplicationVariables.primaryApplicant.termSetInput.age;
+
+//BureauReportDate.subtractInDays(calendar().date(AccountList.dateOpenedOrDisbursed,"ddMMyyyy")).days/30.5;</value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='Tft06j'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='PtjTXE'>
+   <value>ALL</value>
+  </item>
+ </instance-list>
+</instantiation>

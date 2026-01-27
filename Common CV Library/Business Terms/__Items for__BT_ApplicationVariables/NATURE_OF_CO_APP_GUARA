@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='NATURE_OF_CO_APP_GUARA'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>NATURE_OF_CO_APP_GUARA</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>boolean</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='QYn2Vm'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[theApplicationVariables.NATURE_OF_CO_APP_GUARA=false;
+aApplicant is some Applicant;
+aConstitution is a EnumConstitution initially theApplicationVariables.primaryApplicant.termSetInput.constitution;
+aCustomerType is a EnumCustomerType initially theApplicationVariables.primaryApplicant.termSetInput.customerType ;
+ 
+for each BT_ApplicantVariables in theApplicationVariables.applicants do {
+  aApplicant=it.termSetInput;
+  if(aApplicant.applicantType<>EnumApplicantType.PRIMARY) then  {
+    if(aConstitution is (known and available) and
+                    (aConstitution = EnumConstitution.PARTNERSHIP or
+                     aConstitution = EnumConstitution.LIMITED_LIABILITY_PARTNERSHIP) and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    (aApplicant.relationWithApplicant = (ignoring case)("MANAGING_PARTNER") or
+                     aApplicant.relationWithApplicant = (ignoring case)("PARTNER"))) then {
+                       theApplicationVariables.NATURE_OF_CO_APP_GUARA= true;
+                   }
+ 
+                else if( aConstitution is (known and available) and
+                    aConstitution = EnumConstitution.PVT_LIMITED_CO and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    (aApplicant.relationWithApplicant = (ignoring case)("MANAGING_DIRECTOR") or
+                     aApplicant.relationWithApplicant = (ignoring case)("CHAIRMAN") or
+                     aApplicant.relationWithApplicant = (ignoring case)("DIRECTOR"))) then {
+                    theApplicationVariables.NATURE_OF_CO_APP_GUARA= true;
+                }
+ 
+                else if( aConstitution is (known and available) and
+                    aConstitution = EnumConstitution.PUB_LIMITED_CO and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    (aApplicant.relationWithApplicant = (ignoring case)("MANAGING_DIRECTOR") or
+                     aApplicant.relationWithApplicant = (ignoring case)("CHAIRMAN") or
+                     aApplicant.relationWithApplicant = (ignoring case)("DIRECTOR"))) then {
+                    theApplicationVariables.NATURE_OF_CO_APP_GUARA = true;
+                }
+ 
+                else if(aConstitution is (known and available) and
+                    aConstitution = EnumConstitution.HINDU_UNDIVIDED_FAMILY and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    aApplicant.relationWithApplicant = (ignoring case)("KARTA")) then {
+                    theApplicationVariables.NATURE_OF_CO_APP_GUARA=true;
+                }
+ 
+                else if(aConstitution is (known and available) and
+                    aConstitution = (EnumConstitution.PUBLIC_TRUST or EnumConstitution.PRIVATE_TRUST) and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    (aApplicant.relationWithApplicant = (ignoring case)("MANAGING_TRUSTEE") or
+                     aApplicant.relationWithApplicant = (ignoring case)("CHAIRMAN"))) then {
+                    theApplicationVariables.NATURE_OF_CO_APP_GUARA=true;
+                }
+ 
+                else if(  aConstitution is (known and available) and
+                    aConstitution = EnumConstitution.SOCIETY and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    aApplicant.relationWithApplicant = (ignoring case)("CHAIRMAN")) then {
+                    theApplicationVariables.NATURE_OF_CO_APP_GUARA=true;
+                }
+            }
+  } 
+
+FN_AppendApplicationCalcVariables( "NATURE_OF_CO_APP_GUARA",  "boolean", theApplicationVariables.NATURE_OF_CO_APP_GUARA as a string);]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='Teh6Sh'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='4B9Uk5'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

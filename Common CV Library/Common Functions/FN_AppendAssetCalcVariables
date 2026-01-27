@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_AppendAssetCalcVariables'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_AppendSchemeCalcVariables1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_AppendAssetCalcVariables</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value>//Create a Calculated Variable Object from fieldName, fieldValue, fieldType
+calculatedVariable is some CalculatedVariables initially a CalculatedVariables;
+calculatedVariable.fieldName  = aFieldName; //DOA
+calculatedVariable.fieldType  = aFieldType; //string 
+calculatedVariable.fieldValue  = aFieldValue;//reason text
+calculatedVariable.level = "Asset";
+
+//Append the Calculated Variable Object to theSchemeDecision.calculatedVariables[]
+calcVariableArray is some array of CalculatedVariables initially theAssetDecision.calculatedVariables as an array of CalculatedVariables;
+calcVariableArray.append(calculatedVariable);
+theAssetDecision.calculatedVariables = calcVariableArray as a fixed array of CalculatedVariables;</value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='MDzQfa'>
+    <instance ref='ParameterNameVH'>
+     <value>theAssetDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>AssetDecision</value>
+    </instance>
+   </item>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='OrgCcZ'>
+    <instance ref='ParameterNameVH'>
+     <value>aFieldName</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>string</value>
+    </instance>
+   </item>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='CrvdXb'>
+    <instance ref='ParameterNameVH'>
+     <value>aFieldValue</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>string</value>
+    </instance>
+   </item>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='C89HNL'>
+    <instance ref='ParameterNameVH'>
+     <value>aFieldType</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>string</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

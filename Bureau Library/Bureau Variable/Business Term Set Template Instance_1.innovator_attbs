@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Business Term Set Template Instance_1')
+#Thu Dec 04 15:06:35 IST 2025
+innovatorTemplateRef=9TNa7OcHPaZGR7CGvujy72MJUYd
+innovatorDisplayName=BureauAddressVariables
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=IaIQb9dXSCiAr1RYNcq55iRESSJ
+innovatorLastModifiedUser=admin
+subType=Business Term Set
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

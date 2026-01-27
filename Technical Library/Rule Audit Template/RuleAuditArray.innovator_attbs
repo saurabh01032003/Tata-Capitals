@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'RuleAuditArray')
+#Tue Apr 01 13:15:23 IST 2025
+innovatorName=RuleAuditArray
+innovatorDisplayName=RuleAuditArray
+innovatorLastModified=5/10/23, 12\:56 PM
+type=SRL Variable
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=XhLMOfrQqXxMJKkETuD0st5oX7D
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Fixed

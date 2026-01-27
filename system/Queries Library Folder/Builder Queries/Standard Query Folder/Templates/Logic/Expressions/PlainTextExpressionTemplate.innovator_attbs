@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'PlainTextExpressionTemplate')
+#Mon Dec 01 10:40:48 IST 2025
+innovatorDisplayName=PlainTextExpressionTemplate
+type=SRL Code
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=VGCoFTZaPyTSSvLouo3l2FWtRey
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

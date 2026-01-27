@@ -1,0 +1,457 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='5nrT9calkTxODnluALdD788RpOy' name='DFlow_Main'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+ </instance>
+ <instance ref='GDFPropertiesVH'>
+  <instance ref='instanceName'>
+   <value></value>
+  </instance>
+  <instance ref='FlowCommentsVH'>
+   <value>Main flow which takes to subflows based on call type</value>
+  </instance>
+  <instance ref='FlowStartEventClassVH'>
+   <value>Message</value>
+  </instance>
+  <instance ref='FlowStartEventObjectVH'>
+   <value>message</value>
+  </instance>
+  <instance-list ref='FlowVariablesVH'>
+   <item template='5nrT9calkTxODnluALdD788RpOy.template21' id='C1UbNG'>
+    <instance ref='FlowVariableTypeVH'>
+     <value>Message</value>
+    </instance>
+    <instance ref='FlowVariableCommentsVH'>
+     <value></value>
+    </instance>
+    <instance-selection ref='FlowVariableInitialValueVH'>
+     <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='7fNsZb'>
+      <instance ref='value'>
+       <value></value>
+      </instance>
+     </item>
+    </instance-selection>
+    <instance ref='FlowVariableNameVH'>
+     <value>message</value>
+    </instance>
+   </item>
+  </instance-list>
+  <instance ref='FlowNameVH'>
+   <value>DFlow_Main</value>
+  </instance>
+ </instance>
+ <instance-list ref='FlowElementsVH'>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='D3IsR2'>
+   <instance ref='TaskImplementationVH'>
+    <value>FN_PreInitialization(Message)</value>
+   </instance>
+   <instance ref='TaskImplementationParameterCountVH'>
+    <value></value>
+   </instance>
+   <instance ref='TaskImplementationTypeVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='TaskArgumentsVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='DLuDBW'>
+     <instance ref='ArgumentIndexVH'>
+      <value></value>
+     </instance>
+     <instance ref='ArgumentTypeVH'>
+      <value></value>
+     </instance>
+     <instance ref='ParameterName'>
+      <value></value>
+     </instance>
+     <instance-selection ref='ArgumentValueVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='9sUl9M'>
+       <instance ref='value'>
+        <value>message</value>
+       </instance>
+      </item>
+     </instance-selection>
+    </item>
+   </instance-list>
+   <instance ref='TaskReturnTypeVH'>
+    <value></value>
+   </instance>
+   <instance-selection ref='TaskReturnValueVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='QHLFpY'>
+     <instance ref='value'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-selection>
+   <instance ref='TaskCommentsVH'>
+    <value>Common application level initializations.</value>
+   </instance>
+   <instance ref='TaskNameVH'>
+    <value>Pre Processing</value>
+   </instance>
+  </item>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template11' id='Al8yIQ'>
+   <instance ref='SubflowImplementationVH'>
+    <value>DFlow_BusinessTermsComputation()</value>
+   </instance>
+   <instance ref='SubflowImplementationParameterCountVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='SubflowArgumentsVH'>
+   </instance-list>
+   <instance ref='SubflowReturnTypeVH'>
+    <value></value>
+   </instance>
+   <instance ref='ImplementationArgType'>
+    <value></value>
+   </instance>
+   <instance-selection ref='SubflowReturnValueVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='8Hxjxl'>
+     <instance ref='value'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-selection>
+   <instance ref='SubFlowCommentsVH'>
+    <value></value>
+   </instance>
+   <instance ref='SubflowNameVH'>
+    <value>Business Term Computation</value>
+   </instance>
+  </item>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='1sAXso'>
+   <instance ref='TaskImplementationVH'>
+    <value>FN_UpdateFleetDetails()</value>
+   </instance>
+   <instance ref='TaskImplementationParameterCountVH'>
+    <value></value>
+   </instance>
+   <instance ref='TaskImplementationTypeVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='TaskArgumentsVH'>
+   </instance-list>
+   <instance ref='TaskReturnTypeVH'>
+    <value></value>
+   </instance>
+   <instance-selection ref='TaskReturnValueVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='P3ZU31'>
+     <instance ref='value'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-selection>
+   <instance ref='TaskCommentsVH'>
+    <value>update the fleet as per given request.</value>
+   </instance>
+   <instance ref='TaskNameVH'>
+    <value>Update Fleet Details</value>
+   </instance>
+  </item>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template12' id='7Y6E4S'>
+   <instance ref='SplitCommentsVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='BranchesVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='1x1yml'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template12' id='K2ctW1'>
+       <instance ref='SplitCommentsVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='BranchesVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='EyCf9L'>
+         <instance-list ref='BranchFlowElementsVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='FCQgys'>
+           <instance ref='TaskImplementationVH'>
+            <value>FN_CustomerSegmentComputationNCV()</value>
+           </instance>
+           <instance ref='TaskImplementationParameterCountVH'>
+            <value></value>
+           </instance>
+           <instance ref='TaskImplementationTypeVH'>
+            <value></value>
+           </instance>
+           <instance-list ref='TaskArgumentsVH'>
+           </instance-list>
+           <instance ref='TaskReturnTypeVH'>
+            <value></value>
+           </instance>
+           <instance-selection ref='TaskReturnValueVH'>
+            <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='FWoU8P'>
+             <instance ref='value'>
+              <value></value>
+             </instance>
+            </item>
+           </instance-selection>
+           <instance ref='TaskCommentsVH'>
+            <value>This Function Derive the Customer Segment for NCV.</value>
+           </instance>
+           <instance ref='TaskNameVH'>
+            <value>Customer Segment NCV</value>
+           </instance>
+          </item>
+         </instance-list>
+         <instance ref='BranchConditionVH'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"IS_NONTML","fqName":"theApplicationVariables.IS_NONTML","externalType":"boolean","isTerm":true,"implClass":"BT_ApplicationVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"boolean","elements":[{"valueType":"boolean","instValue":"false","voType":"boolean","isTerm":true,"termName":"IS_NONTML","termsetName":"BT_ApplicationVariables","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='Hr0yE7'>
+         <instance-list ref='BranchFlowElementsVH'>
+          <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='Gpp0Fk'>
+           <instance ref='TaskImplementationVH'>
+            <value>FN_CustomerSegmentComputationNonTML()</value>
+           </instance>
+           <instance ref='TaskImplementationParameterCountVH'>
+            <value></value>
+           </instance>
+           <instance ref='TaskImplementationTypeVH'>
+            <value></value>
+           </instance>
+           <instance-list ref='TaskArgumentsVH'>
+           </instance-list>
+           <instance ref='TaskReturnTypeVH'>
+            <value></value>
+           </instance>
+           <instance-selection ref='TaskReturnValueVH'>
+            <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='CSUPnA'>
+             <instance ref='value'>
+              <value></value>
+             </instance>
+            </item>
+           </instance-selection>
+           <instance ref='TaskCommentsVH'>
+            <value></value>
+           </instance>
+           <instance ref='TaskNameVH'>
+            <value>Customer Segment Non TML</value>
+           </instance>
+          </item>
+         </instance-list>
+         <instance ref='BranchConditionVH'>
+          <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"IS_NONTML","fqName":"theApplicationVariables.IS_NONTML","externalType":"boolean","isTerm":true,"implClass":"BT_ApplicationVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"boolean","elements":[{"valueType":"boolean","instValue":"true","voType":"boolean","isTerm":true,"termName":"IS_NONTML","termsetName":"BT_ApplicationVariables","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+         </instance>
+        </item>
+       </instance-list>
+       <instance ref='SplitNameVH'>
+        <value>NON TML</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"productType","fqName":"theApplicationVariables.product.productType","externalType":"string","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"NCV","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='Bqlu12'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='2byBPJ'>
+       <instance ref='TaskImplementationVH'>
+        <value>FN_CustomerSegmentComputationUCV()</value>
+       </instance>
+       <instance ref='TaskImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance ref='TaskImplementationTypeVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='TaskArgumentsVH'>
+       </instance-list>
+       <instance ref='TaskReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance-selection ref='TaskReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='6TS8V1'>
+         <instance ref='value'>
+          <value></value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='TaskCommentsVH'>
+        <value>This function calculates the customer segment for UCV. </value>
+       </instance>
+       <instance ref='TaskNameVH'>
+        <value>Customer Segment UCV</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"string","elements":[{"valueType":"string","name":"productType","fqName":"theApplicationVariables.product.productType","externalType":"string","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"string","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"UCV","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='SplitNameVH'>
+    <value>Customer Segment</value>
+   </instance>
+  </item>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template12' id='5Cbu0Y'>
+   <instance ref='SplitCommentsVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='BranchesVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='YvIh19'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template11' id='DnthN3'>
+       <instance ref='SubflowImplementationVH'>
+        <value>DFlow_GO_NOGO()</value>
+       </instance>
+       <instance ref='SubflowImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='SubflowArgumentsVH'>
+       </instance-list>
+       <instance ref='SubflowReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance ref='ImplementationArgType'>
+        <value></value>
+       </instance>
+       <instance-selection ref='SubflowReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='9ey8Yk'>
+         <instance ref='value'>
+          <value></value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='SubFlowCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='SubflowNameVH'>
+        <value>GO_NOGO SubFlow</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"EnumCallType","elements":[{"valueType":"EnumCallType","name":"callType","fqName":"theMessage.input.callType","externalType":"com.fico.blaze.bom.bl.EnumCallType","isEnum":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.bl.EnumCallType","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"EnumCallType","elements":[{"valueType":"EnumCallType","instValue":"EnumCallType.DP_GO_NOGO","isEnum":true,"voType":"EnumCallType","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template13' id='WxrqIv'>
+     <instance-list ref='BranchFlowElementsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template11' id='Tnj7Zx'>
+       <instance ref='SubflowImplementationVH'>
+        <value>DFlow_Underwriting()</value>
+       </instance>
+       <instance ref='SubflowImplementationParameterCountVH'>
+        <value></value>
+       </instance>
+       <instance-list ref='SubflowArgumentsVH'>
+       </instance-list>
+       <instance ref='SubflowReturnTypeVH'>
+        <value></value>
+       </instance>
+       <instance ref='ImplementationArgType'>
+        <value></value>
+       </instance>
+       <instance-selection ref='SubflowReturnValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='ApYvBN'>
+         <instance ref='value'>
+          <value></value>
+         </instance>
+        </item>
+       </instance-selection>
+       <instance ref='SubFlowCommentsVH'>
+        <value></value>
+       </instance>
+       <instance ref='SubflowNameVH'>
+        <value>Underwriting SubFlow</value>
+       </instance>
+      </item>
+     </instance-list>
+     <instance ref='BranchConditionVH'>
+      <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"EnumCallType","elements":[{"valueType":"EnumCallType","name":"callType","fqName":"theMessage.input.callType","externalType":"com.fico.blaze.bom.ucl.EnumCallType","isEnum":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.ucl.EnumCallType","__meta_klass":"Expr"},{"opValue":"is not equal to","__meta_klass":"Operator"},{"valueType":"EnumCallType","elements":[{"valueType":"EnumCallType","instValue":"EnumCallType.DP_GO_NOGO","isEnum":true,"voType":"EnumCallType","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='SplitNameVH'>
+    <value>call Type</value>
+   </instance>
+  </item>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='ROuxHe'>
+   <instance ref='TaskImplementationVH'>
+    <value>FN_Application_Level_Append()</value>
+   </instance>
+   <instance ref='TaskImplementationParameterCountVH'>
+    <value></value>
+   </instance>
+   <instance ref='TaskImplementationTypeVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='TaskArgumentsVH'>
+   </instance-list>
+   <instance ref='TaskReturnTypeVH'>
+    <value></value>
+   </instance>
+   <instance-selection ref='TaskReturnValueVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='IKlq9t'>
+     <instance ref='value'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-selection>
+   <instance ref='TaskCommentsVH'>
+    <value></value>
+   </instance>
+   <instance ref='TaskNameVH'>
+    <value>Append Application BTC</value>
+   </instance>
+  </item>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='WH0eot'>
+   <instance ref='TaskImplementationVH'>
+    <value>FN_PostProcessing()</value>
+   </instance>
+   <instance ref='TaskImplementationParameterCountVH'>
+    <value></value>
+   </instance>
+   <instance ref='TaskImplementationTypeVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='TaskArgumentsVH'>
+   </instance-list>
+   <instance ref='TaskReturnTypeVH'>
+    <value></value>
+   </instance>
+   <instance-selection ref='TaskReturnValueVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='M1cLrt'>
+     <instance ref='value'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-selection>
+   <instance ref='TaskCommentsVH'>
+    <value>Final logic to set application variables.</value>
+   </instance>
+   <instance ref='TaskNameVH'>
+    <value>Post Processing</value>
+   </instance>
+  </item>
+ </instance-list>
+ <instance ref='StylesheetVH'>
+ </instance>
+</instantiation>

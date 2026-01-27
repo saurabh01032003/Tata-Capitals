@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Decision Test Library')
+#Mon Dec 01 10:40:52 IST 2025
+innovatorTemplateRef=ProjectEntityTemplate
+innovatorDisplayName=Decision Test Library
+type=Project
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+simulator.version=7.8.0.0
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=DGJPDnoXB5dZAd9oyrhAXTpouGF
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Fixed

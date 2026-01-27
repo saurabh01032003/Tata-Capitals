@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Single Standard Filter')
+#Mon Dec 01 10:40:43 IST 2025
+innovatorDisplayName=Single Standard Filter
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=5mg3wxD9QE10wcdjfYcPK9OF2Dz
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

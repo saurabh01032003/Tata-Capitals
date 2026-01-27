@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'DEDUPE_NORMS')
+#Tue Jan 13 15:12:42 IST 2026
+contentType=Instance
+guid=GhuMb0UDNIqQYxUSHqkTS91iBtK
+innovatorDisplayName=RS_DEDUPE_NORMS
+innovatorLastModifiedUser=admin
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Test\ Case=
+managementProperty.Test\ Role=None
+subType=None
+target=SRL
+type=SRL Ruleset

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'IS_NO_OF_EMIPAID_SMA_THEN_9')
+#Wed Jan 14 12:05:43 IST 2026
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=IS_NO_OF_EMIPAID_SMA_THEN_9
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=3f3GAWLN1sMiWHT5JElrajwOx2R
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

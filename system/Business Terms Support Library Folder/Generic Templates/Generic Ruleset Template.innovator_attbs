@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Generic Ruleset Template')
+#Mon Dec 01 10:40:49 IST 2025
+managementProperty.Test\ Case=
+innovatorDisplayName=Generic Ruleset Template
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template
+managementProperty.Test\ Role=None

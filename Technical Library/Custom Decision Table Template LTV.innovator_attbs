@@ -1,0 +1,15 @@
+#Extended attributes for Eclipse file-based repository (directory: 'Custom Decision Table Template LTV')
+#Wed Dec 31 16:57:20 IST 2025
+contentType=Template
+guid=WPSyhvrmI2UzqkhstFLV9LnSbLc
+innovatorDisplayName=Custom Decision Table Template LTV
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Decision Table
+target=SRL
+type=SRL Ruleset

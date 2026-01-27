@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'SRL Event Rule Value List Provider')
+#Mon Dec 01 10:40:44 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=SRL Event Rule Value List Provider
+type=Value List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=2q1xsCqTWiODL6hIOD5B3huOA3M
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+innovatorItemVersionId=1
+contentType=Provider

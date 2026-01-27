@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'Decision Table Value List Provider')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Decision Table Value List Provider
+type=Value List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=5Ml4pCeaInixYnFfbruEwSsWV75
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider
+innovatorItemVersionId=1

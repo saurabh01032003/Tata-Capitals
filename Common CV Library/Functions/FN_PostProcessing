@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_PostProcessing'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_PostProcessing1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_PostProcessing</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[if(theApplicationVariables.isKnockOut=false) then {
+	FN_Exit_Norms();
+    blazeApplicant is some BT_ApplicantVariables;
+    theMessage.input.application.applicationDecision.systemDecisionDate=calendar().currentDate();
+    theMessage.input.application.applicationDecision.systemDecision =EnumDecision.APPROVE;
+    if(theCVScorecardVariables.RISK = (ignoring case)"HIGH")then{
+      theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;
+    }
+    else {
+      if(theMessage.input.callType = EnumCallType.DP_GO_NOGO)then
+      {
+        theApplicationVariables.product.productDecision.productDecision = EnumDecision.APPROVE;
+  for each Applicant in theMessage.input.application.applicants such that(true)do
+        {
+          if(it.applicantDecision is not null)then
+          {
+            if(at least 1 UWCriteria  in it.applicantDecision.UWCriterias satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+              theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;   
+            }
+          }
+        }  
+for each SchemeDecision in theApplicationVariables.product.productDecision.schemeDecision do {
+schemeDec is a EnumDecision  initially EnumDecision.APPROVE;
+   if( at least 1 UWCriteria in it.eligibilityRules  satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+   theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE; 
+it.schemeDecision = EnumDecision.DECLINE;
+schemeDec = EnumDecision.DECLINE;
+         theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+   }
+   if( at least 1 UWCriteria in it.deviationsDetails  satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+     theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE; 
+it.schemeDecision = EnumDecision.DECLINE;
+schemeDec = EnumDecision.DECLINE;
+          theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+   }
+   for each AssetDecision in it.assetDecision do {
+it.assetDecision = EnumDecision.APPROVE;
+   if( at least 1 UWCriteria in it.eligibilityRules  satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+it.assetDecision = EnumDecision.DECLINE;
+schemeDec = EnumDecision.DECLINE;
+     theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;
+         theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+   }
+   if( at least 1 UWCriteria in it.deviationsDetails  satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+it.assetDecision = EnumDecision.DECLINE;
+schemeDec = EnumDecision.DECLINE;
+     theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;
+         theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+   }
+}
+
+it.schemeDecision = schemeDec ;
+}
+if(theCVScorecardVariables.RISK = (ignoring case)"LOW" and theMessage.input.application.applicationDecision.systemDecision<>EnumDecision.DECLINE )then{
+}
+if(theCVScorecardVariables.RISK = (ignoring case)"MEDIUM" and theMessage.input.application.applicationDecision.systemDecision<>EnumDecision.DECLINE )then{
+        theMessage.input.application.applicationDecision.systemDecision=EnumDecision.APPROVE;
+}
+      }
+      if( theMessage.input.callType = (EnumCallType.DP_UNDERWRITING or EnumCallType.DP_ELIGIBILITY_POLICY or EnumCallType.DP_ELIGIBILITY_REVISED) )then
+      {
+        theApplicationVariables.product.productDecision.productDecision = EnumDecision.APPROVE;
+
+for each SchemeDecision in theApplicationVariables.product.productDecision.schemeDecision do {
+schemeDec is a EnumDecision initially EnumDecision.APPROVE;
+
+   if( at least 1 UWCriteria in it.eligibilityRules  satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+      //theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE; 
+it.schemeDecision = EnumDecision.DECLINE;
+schemeDec = EnumDecision.DECLINE;
+          //theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+   }
+   if( at least 1 UWCriteria in it.deviationsDetails  satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+      //theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE; 
+it.schemeDecision = EnumDecision.DECLINE;
+schemeDec = EnumDecision.DECLINE;
+          //theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+   }
+   for each AssetDecision in it.assetDecision do {
+it.assetDecision = EnumDecision.APPROVE;
+   if( at least 1 UWCriteria in it.eligibilityRules  satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+it.assetDecision = EnumDecision.DECLINE;
+schemeDec = EnumDecision.DECLINE;
+     // theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;
+       //   theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+   }
+   if( at least 1 UWCriteria in it.deviationsDetails  satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+it.assetDecision = EnumDecision.DECLINE;
+schemeDec = EnumDecision.DECLINE;
+     // theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;
+         // theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+   }
+}
+it.schemeDecision = schemeDec ;
+}
+
+        for each Applicant in theMessage.input.application.applicants such that(true)do
+        {
+          if(it.applicantDecision is not null)then
+          {
+            if(at least 1 UWCriteria  in it.applicantDecision.UWCriterias satisfies (it.outcome=EnumUWCriteriaDecision.DECLINE))then{
+              theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;   
+            }
+          }
+        }  
+        if( theMessage.input.application.applicationDecision.systemDecision<>EnumDecision.DECLINE)then{
+     for each SchemeDecision in theApplicationVariables.product.productDecision.schemeDecision such that (schemeDecision <> EnumDecision.DECLINE ) do {
+schemeDec is a EnumDecision initially EnumDecision.APPROVE;
+
+   if( at least 1 UWCriteria in it.eligibilityRules  satisfies (it.outcome=EnumUWCriteriaDecision.REFER))then{
+it.schemeDecision = EnumDecision.REFER;
+schemeDec = EnumDecision.REFER;
+      //theMessage.input.application.applicationDecision.systemDecision=EnumDecision.REFER;
+          //theApplicationVariables.product.productDecision.productDecision=EnumDecision.REFER;
+   }
+   if( at least 1 UWCriteria in it.deviationsDetails  satisfies (it.outcome=EnumUWCriteriaDecision.REFER))then{
+it.schemeDecision = EnumDecision.REFER;
+schemeDec = EnumDecision.REFER;
+      //theMessage.input.application.applicationDecision.systemDecision=EnumDecision.REFER;
+          //theApplicationVariables.product.productDecision.productDecision=EnumDecision.REFER;
+   }
+   for each AssetDecision in it.assetDecision such that (assetDecision <> EnumDecision.DECLINE )do {
+   if( at least 1 UWCriteria in it.eligibilityRules  satisfies (it.outcome=EnumUWCriteriaDecision.REFER))then{
+it.assetDecision = EnumDecision.REFER;
+schemeDec = EnumDecision.REFER;
+      //theMessage.input.application.applicationDecision.systemDecision=EnumDecision.REFER;
+          //theApplicationVariables.product.productDecision.productDecision=EnumDecision.REFER;
+   }
+   if( at least 1 UWCriteria in it.deviationsDetails  satisfies (it.outcome=EnumUWCriteriaDecision.REFER))then{
+it.assetDecision = EnumDecision.REFER;
+schemeDec = EnumDecision.REFER;
+      //theMessage.input.application.applicationDecision.systemDecision=EnumDecision.REFER;
+          //theApplicationVariables.product.productDecision.productDecision=EnumDecision.REFER;
+   }
+}
+it.schemeDecision = schemeDec;
+}
+
+if(at least 1 SchemeDecision in theApplicationVariables.product.productDecision.schemeDecision satisfies (it.schemeDecision=EnumDecision.DECLINE)) then{
+	  theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;
+          theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+}
+else if(at least 1 SchemeDecision in theApplicationVariables.product.productDecision.schemeDecision satisfies (it.schemeDecision=EnumDecision.REFER)) then{ 
+	  theMessage.input.application.applicationDecision.systemDecision=EnumDecision.REFER;
+          theApplicationVariables.product.productDecision.productDecision=EnumDecision.REFER;
+}
+ if( theMessage.input.application.applicationDecision.systemDecision<>EnumDecision.DECLINE)then{
+          for each Applicant in theMessage.input.application.applicants such that(true)do
+          {
+            if(it.applicantDecision is not null)then
+            {
+              if(at least 1 UWCriteria  in it.applicantDecision.UWCriterias satisfies (it.outcome=EnumUWCriteriaDecision.REFER))then{
+                theMessage.input.application.applicationDecision.systemDecision=EnumDecision.REFER;   
+              }
+            }
+ }  }
+        }
+if(theCVScorecardVariables.RISK = (ignoring case)"LOW" and theMessage.input.application.applicationDecision.systemDecision<>EnumDecision.DECLINE )then{
+}
+if(theCVScorecardVariables.RISK = (ignoring case)"MEDIUM" and theMessage.input.application.applicationDecision.systemDecision<>EnumDecision.DECLINE )then{
+        theMessage.input.application.applicationDecision.systemDecision=EnumDecision.REFER;
+}
+      }
+    }}
+else {  theMessage.input.application.applicationDecision.systemDecision=EnumDecision.DECLINE;
+           theApplicationVariables.product.productDecision.productDecision=EnumDecision.DECLINE;
+     }
+apply RS_RSPM();
+FN_AppendApplicationCalcVariables("Version", "String", "023");]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+  </instance-list>
+ </instance>
+</instantiation>

@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Folder Storage Path Provider')
+#Mon Dec 01 10:40:48 IST 2025
+innovatorDisplayName=Folder Storage Path Provider
+type=Generic
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=HUx4m816VhwTNR8K3EV3WnC1QFn
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

@@ -1,0 +1,11 @@
+#Extended attributes for Innovator file-based repository (directory: 'Test Roles')
+#Mon Dec 01 10:40:51 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+guid=MgcyiRh9l6gEY13zG9Zb12kVAw
+innovatorDisplayName=Test Roles
+subType=None
+type=Value List
+contentType=Provider
+innovatorItemVersionId=1
+target=Repository

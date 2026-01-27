@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'INTRA_BOOSTER_LTV')
+#Wed Jan 07 19:03:00 IST 2026
+innovatorTemplateRef=WPSyhvrmI2UzqkhstFLV9LnSbLc
+innovatorDisplayName=DTAB_INTRA_BOOSTER_LTV
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=5URRB9xfQTwYW3rCNvWF0nw53s
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

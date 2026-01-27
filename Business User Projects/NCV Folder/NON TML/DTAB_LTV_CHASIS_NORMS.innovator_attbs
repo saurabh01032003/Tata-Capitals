@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'DTAB_LTV_CHASIS_NORMS')
+#Fri Jan 02 16:35:40 IST 2026
+innovatorTemplateRef=ExOG30hvUii8vIub5O4t8bZ9cm0
+innovatorDisplayName=DTAB_LTV_CHASSIS_NORMS
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=PPzBuPbAewY3qEt7L9dyLnC7FSy
+innovatorLastModifiedUser=admin
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

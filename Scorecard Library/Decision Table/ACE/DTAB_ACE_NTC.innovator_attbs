@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'DTAB_ACE_NTC')
+#Tue Jan 13 12:33:50 IST 2026
+innovatorItemCreationId=admin
+innovatorTemplateRef=Ongt3pvEnwAZ7zLc7cPIV0IC9O
+innovatorDisplayName=DTAB_ACE_NTC
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=KVLDFPxCmRujZvP21quUJPj2CnB
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

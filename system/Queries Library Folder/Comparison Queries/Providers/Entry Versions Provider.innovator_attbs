@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Entry Versions Provider')
+#Mon Dec 01 10:40:48 IST 2025
+innovatorDisplayName=Entry Versions Provider
+type=Intersection
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=CDEo9QeGDyzvwSRXkLIJWeQg8cd
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

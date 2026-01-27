@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'TOTAL_TRACK_OTHER_THAN_PTR')
+#Tue Dec 23 11:06:40 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=TOTAL_TRACK_OTHER_THAN_PTR
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=5dyj0qlnjVlI9vQZLpmziEQPJwq
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

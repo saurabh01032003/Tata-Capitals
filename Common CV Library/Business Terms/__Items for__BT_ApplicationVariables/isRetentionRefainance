@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='isRetentionRefainance'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>isRetentionRefainance</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>boolean</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='ks8Xei'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[theApplicationVariables.isRetentionRefainance=true;
+balancetenure is a integer initially 0;
+aAssetDetails is some AssetDetails initially theApplicationVariables.assetDetails[0].termSetInput ;
+for each BT_ApplicantVariables in theApplicationVariables.applicants such that((it.termSetInput.applicantType=(EnumApplicantType.PRIMARY or EnumApplicantType.GUARANTOR) or(it.termSetInput.applicantType=EnumApplicantType.CO_APPLICANT  and theApplicantVariables.IS_RELATION_WITH_APPLICANT))and it.termSetInput.liabilityDetails is (known and available) and  it.termSetInput.liabilityDetails is not null and aAssetDetails is (known and available) and aAssetDetails is not null ) do {
+  theblazeApplicant is some BT_ApplicantVariables initially it;
+  if((at most 0  LiabilitiesDetails in it.termSetInput.liabilityDetails satisfy(it.trackRecord=("PTR" or "ATR") ))and  theApplicationVariables.isRetentionRefainance=true)then {
+  for each LiabilitiesDetails in it.termSetInput.liabilityDetails such that( it.assetType is (known and available) and it.assetType is not null and aAssetDetails.assetType is not null and aAssetDetails.assetType is(known and available) and it.assetType= aAssetDetails.assetType and 
+                                                                           it.chassisNumber is (known and available)and chassisNumber is not null and
+                                                                           aAssetDetails.chassisNumber  is not null and aAssetDetails.chassisNumber is (known and available) and it.accountType is(known and available) and  it.accountType is not null and    it.chassisNumber=aAssetDetails.chassisNumber and it.accountType ="17" and
+                                                                            it.financierName is not null and it.financierName is (known and available)  and it.toBeConsideredForRTR is (known and available) 
+                                                                            and   it.financierName=(ignoring case) ("TMFL" or "TMFSL"or"TCL")  and it.toBeConsideredForRTR = true and
+                                                                            it.dateClosed=null ) do{
+                                             seasoning is a real initially 0 ;
+                                            maxDpdInLast3Months is a integer initially 0;
+                                             if (  it.noOfEmiPaid is (known and available)and it.tenure is (known and available ) and it.tenure>0 ) then {seasoning = it.noOfEmiPaid/it.tenure;}
+                                             if(it.noOfEmiPaid < 12 or seasoning < 0.5 or theblazeApplicant.bureauVariables.accountVariables.IS_DPD_0P_L3M=false)then{
+theApplicationVariables.isRetentionRefainance= false;
+} 
+   else {
+  balancetenure=0;
+if(it.tenure is (known and available) and it.dateOpenedOrDisbursed  is (known and available) )then { 
+  balancetenure=it.tenure - (calendar().currentDate().subtractInMonths(it.dateOpenedOrDisbursed as a date)).months}
+if((it.tenure >= 36 and balancetenure <12) or (it.tenure < 36 and balancetenure < 6) or (it.overdueAmount is( known and available) and it.overdueAmount > 0) )then{
+theApplicationVariables.isRetentionRefainance= false;
+}
+  }
+}
+} else theApplicationVariables.isRetentionRefainance=false;
+}
+
+FN_AppendApplicationCalcVariables( "isRetentionRefainance",  "Boolean", theApplicationVariables.isRetentionRefainance as a string);]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='FgxJ3Z'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='SHthBu'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

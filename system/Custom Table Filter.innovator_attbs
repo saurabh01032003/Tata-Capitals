@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'Custom Table Filter')
+#Mon Dec 01 10:40:50 IST 2025
+innovatorTemplateRef=ProjectEntityTemplate
+isSystemTemplate=true
+innovatorDisplayName=Custom Table Filter
+type=Project
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=YqKjzcpKH1rPWDq4VR4znYTvLLv
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Fixed

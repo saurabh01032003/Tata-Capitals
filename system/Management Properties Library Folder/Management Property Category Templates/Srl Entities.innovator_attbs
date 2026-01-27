@@ -1,0 +1,7 @@
+#Extended attributes for Innovator file-based repository (directory: 'Srl Entities')
+#Mon Dec 01 10:40:51 IST 2025
+isSystemDirectory=true
+resourceBundle=com.blazesoft.template.repository.properties.strings
+guid=1tAbcPksfJuw62XuArifCQdfpQM
+innovatorDisplayName=SrlEntitiesFolder
+isNameLocalized=true

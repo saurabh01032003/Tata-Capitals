@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'BT_ApplicationVariables')
+#Wed Jan 21 13:20:02 IST 2026
+innovatorTemplateRef=86nq3CaTYPn1V9HrkUwgzwdSrTz
+innovatorDisplayName=BT_ApplicationVariables
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=HdxWYXc7fmN9nGWVqCC3axfIKbb
+innovatorLastModifiedUser=admin
+subType=Business Term Set
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

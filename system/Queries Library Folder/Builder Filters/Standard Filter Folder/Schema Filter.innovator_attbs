@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Schema Filter')
+#Mon Dec 01 10:40:43 IST 2025
+isSystemTemplate=true
+innovatorDisplayName=Schema Filter
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=UTnA6tLzvVGkUk4D9mdP4D0APGn
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

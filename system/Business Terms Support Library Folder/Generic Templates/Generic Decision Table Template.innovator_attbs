@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'Generic Decision Table Template')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorItemCreationId=a
+com.blazesoft.repository.local.locallycreated=true
+innovatorDisplayName=Generic Decision Table Template
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=6wJBDnNMEpPfdP4wizmesDxkko8
+innovatorLastModifiedUser=a
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

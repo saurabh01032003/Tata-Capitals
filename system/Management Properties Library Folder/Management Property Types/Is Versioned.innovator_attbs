@@ -1,0 +1,11 @@
+#Extended attributes for Innovator file-based repository (directory: 'Is Versioned')
+#Mon Dec 01 10:40:51 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+guid=1CUqPhs63gM1vRcRGZtKEeg00ib
+innovatorDisplayName=is versioned
+subType=None
+type=Generic
+contentType=Provider
+innovatorItemVersionId=1
+target=Repository

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'LOAN_AMOUNT_GUARANTOR')
+#Wed Dec 24 14:22:37 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=LOAN_AMOUNT_GUARANTOR
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=ZkFMHHr37QKWV4eNP84AEZbqxEX
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='QzixEYa1EHH8Jr6Fk8nhguBcZtu' name='RS_Concerned_Match_Wilful'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='styleSheet'>
+ </instance>
+ <instance ref='rulesetMetadata'>
+  <instance ref='instanceName'>
+   <value></value>
+  </instance>
+  <instance ref='UniqueInstanceNameVH'>
+   <value>RS_Concerned_Match_With_Wilful1</value>
+  </instance>
+  <instance ref='name'>
+   <value>RS_Concerned_Match_Wilful</value>
+  </instance>
+  <instance ref='comment'>
+   <value></value>
+  </instance>
+ </instance>
+ <instance ref='rulesetInitialization'>
+  <instance-list ref='newEntity'>
+  </instance-list>
+ </instance>
+ <instance ref='initializationRule'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='initializationAction'>
+   <value></value>
+  </instance>
+ </instance>
+ <instance-list ref='newRules'>
+  <item template='QzixEYa1EHH8Jr6Fk8nhguBcZtu.Generic Rule Template' id='GLHRae'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance ref='name'>
+    <value>Concerned_Match_Wilful_1</value>
+   </instance>
+   <instance ref='startDate'>
+    <value></value>
+   </instance>
+   <instance ref='endDate'>
+    <value></value>
+   </instance>
+   <instance ref='comment'>
+    <value></value>
+   </instance>
+   <instance ref='styleSheet'>
+   </instance>
+   <instance ref='ruleCondition'>
+    <value>{"rootGroup":{"exprs":[{"valueType":"boolean","elements":[{"valueType":"boolean","elements":[{"valueType":"boolean","name":"IS_CONCERNED_MATCH_WILFUL_DEFAULTER","fqName":"theBlazeApplicant.bureauVariables.accountVariables.IS_CONCERNED_MATCH_WILFUL_DEFAULTER","externalType":"boolean","implClass":"BureauAccountVariables","isTerm":true,"__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"boolean","__meta_klass":"Expr"},{"opValue":"is equal to","__meta_klass":"Operator"},{"valueType":"boolean","elements":[{"valueType":"boolean","instValue":"true","voType":"boolean","isTerm":true,"termsetName":"BureauAccountVariables","termName":"IS_CONCERNED_MATCH_WILFUL_DEFAULTER","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"CompExpr"}],"subGroups":[],"operator":"and","__meta_klass":"ConditionGroup"},"ctr":0,"isVisible":true,"__meta_klass":"ConditionBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+   <instance ref='ruleAction'>
+    <value>{"rootGroup":{"exprs":[{"stmt":{"varName":"aDeviation","varTypeDesc":[{"varType":"UWCriteria"}],"__meta_klass":"VarDeclareStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","__meta_klass":"NewInstance"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"ruleId","fqName":"aDeviation.ruleId","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"Concerned_Match_Wilful_1","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","name":"outcome","fqName":"aDeviation.outcome","externalType":"com.fico.blaze.bom.cv.EnumUWCriteriaDecision","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWCriteriaDecision","elements":[{"valueType":"EnumUWCriteriaDecision","instValue":"EnumUWCriteriaDecision.REFER","isEnum":true,"voType":"EnumUWCriteriaDecision","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","name":"overrideAuthority","fqName":"aDeviation.overrideAuthority","externalType":"com.fico.blaze.bom.cv.EnumUWAuthority","isEnum":true,"__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"EnumUWAuthority","elements":[{"valueType":"EnumUWAuthority","instValue":"EnumUWAuthority.L_10","isEnum":true,"voType":"EnumUWAuthority","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonPriority","fqName":"aDeviation.reasonPriority","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"1","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"string","elements":[{"valueType":"string","name":"reasonCode","fqName":"aDeviation.reasonCode","externalType":"string","__meta_klass":"PropertyOperand"},{"opValue":"=","__meta_klass":"Operator"},{"valueType":"string","elements":[{"valueType":"string","instValue":"BUREAU_028","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"}],"exprType":0,"__meta_klass":"AssignStmt"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetApplicantLevelDeviations","fqName":"FN_SetApplicantLevelDeviations","externalType":"void","family":"function","params":[{"name":"theBlazeApplicant","valueType":"BT_ApplicantVariables","externalType":"BT_ApplicantVariables","valueExpr":{"valueType":"BT_ApplicantVariables","elements":[{"valueType":"BT_ApplicantVariables","name":"theBlazeApplicant","fqName":"theBlazeApplicant","externalType":"BT_ApplicantVariables","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"BT_ApplicantVariables","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"theDeviation","valueType":"UWCriteria","externalType":"com.fico.blaze.bom.cv.UWCriteria","valueExpr":{"valueType":"UWCriteria","elements":[{"valueType":"UWCriteria","name":"aDeviation","fqName":"aDeviation","externalType":"UWCriteria","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"UWCriteria","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"aLevel","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"Applicant","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"},{"stmt":{"valueType":"void","name":"FN_SetSchemeDecisionRuleAudit","fqName":"FN_SetSchemeDecisionRuleAudit","externalType":"void","family":"function","params":[{"name":"theSchemeDecision","valueType":"SchemeDecision","externalType":"com.fico.blaze.bom.cv.SchemeDecision","valueExpr":{"valueType":"SchemeDecision","elements":[{"valueType":"SchemeDecision","name":"theSchemeDecision","fqName":"theSchemeDecision","externalType":"com.fico.blaze.bom.cv.SchemeDecision","__meta_klass":"PropertyOperand"}],"exprType":0,"externalType":"com.fico.blaze.bom.cv.SchemeDecision","__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"metaphorName","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"RS_Concerned_Match_Wilful","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"},{"name":"ruleID","valueType":"string","externalType":"string","valueExpr":{"valueType":"string","elements":[{"valueType":"string","instValue":"Concerned_Match_Wilful_1","__meta_klass":"LiteralOperand"}],"exprType":0,"__meta_klass":"Expr"},"__meta_klass":"Parameter"}],"__meta_klass":"Functional"},"__meta_klass":"StmtExpr"}],"__meta_klass":"StmtGroup"},"ctr":1,"isVisible":true,"__meta_klass":"CodeBuilderViewModel","__meta_version":"3.0"}</value>
+   </instance>
+  </item>
+ </instance-list>
+ <instance ref='rulesetParameters'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='4cTKEi'>
+    <instance ref='ParameterNameVH'>
+     <value>theBlazeApplicant</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>BT_ApplicantVariables</value>
+    </instance>
+   </item>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='H5xCsj'>
+    <instance ref='ParameterNameVH'>
+     <value>theSchemeDecision</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>SchemeDecision</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+ <instance ref='rulesetReturnType'>
+  <value>void</value>
+ </instance>
+</instantiation>

@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Generic Decision Tree Template')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorDisplayName=Generic Decision Tree Template
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=GZ4ltXPwEu7TdtwoQXRqanVPg9L
+subType=Decision JS Tree
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

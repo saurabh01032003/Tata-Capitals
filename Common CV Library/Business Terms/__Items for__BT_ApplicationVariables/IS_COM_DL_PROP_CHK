@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='IS_COM_DL_PROP_CHK'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>IS_COM_DL_PROP_CHK</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>boolean</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='J7SmfJ'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[theApplicationVariables.IS_COM_DL_PROP_CHK = false;
+
+  for each BT_ApplicantVariables in theApplicationVariables.applicants such that(it.termSetInput.applicantType is (known and available) and it.termSetInput.applicantType = EnumApplicantType.GUARANTOR or 
+        (it.termSetInput.applicantType is (known and available) and it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and
+        it.IS_RELATION_WITH_APPLICANT is (known and available) and it.IS_RELATION_WITH_APPLICANT = true)) do {
+             if((at least 1 IDDetails in it.termSetInput.idDetails satisfies(it.idType is (known and available) and it.idType = "Commercial DL" and (calendar().currentDate().subtractInMonths(calendar().date(it.idIssuedDate)).months) > 12)) and 
+                (at least 1 PropertyDetails in it.termSetInput.propertyDetails satisfy (it.ownershipStatus is (known and available) and  it.ownershipStatus = (ignoring case)("OWNED" or "PARENT")))) then{
+			           theApplicationVariables.IS_COM_DL_PROP_CHK = true;
+		}
+   }
+FN_AppendApplicationCalcVariables("IS_COM_DL_PROP_CHK", "boolean", theApplicationVariables.IS_COM_DL_PROP_CHK  as a string);
+
+   ]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='VPk1HH'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='LbD7X1'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

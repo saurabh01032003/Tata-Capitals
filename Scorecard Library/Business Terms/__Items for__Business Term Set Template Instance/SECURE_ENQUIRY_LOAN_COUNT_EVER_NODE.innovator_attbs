@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'SECURE_ENQUIRY_LOAN_COUNT_EVER_NODE')
+#Tue Dec 09 16:25:29 IST 2025
+innovatorItemCreationId=admin
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=SECURE_ENQUIRY_LOAN_COUNT_EVER_NODE
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=Y51Pd9QIVpEYgn5RMPO7ZCCI28G
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

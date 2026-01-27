@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Management Properties Library')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorItemCreationId=Template Developer
+innovatorTemplateRef=ProjectEntityTemplate
+isSystemTemplate=true
+innovatorDisplayName=Management Properties Library
+type=Project
+innovatorShortDesc=
+innovatorItemType=Innovator instance
+target=Repository
+guid=1bxrltkdfYPx3ZA5vUaPgA3XizN
+subType=None
+innovatorItemVersionId=1
+contentType=Fixed

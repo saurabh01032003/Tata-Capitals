@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'isTopUpTenunreMoreThen24Mnts')
+#Wed Dec 24 17:36:42 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=isTopUpTenunreMoreThen24Mnts
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=PGJQFlmkqFoBXQhR8MSkg7nuXoD
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

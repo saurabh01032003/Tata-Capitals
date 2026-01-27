@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='5nrT9calkTxODnluALdD788RpOy' name='DFlow_BusinessTermsComputation'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+ </instance>
+ <instance ref='GDFPropertiesVH'>
+  <instance ref='instanceName'>
+   <value></value>
+  </instance>
+  <instance ref='FlowCommentsVH'>
+   <value>This is a common decision flow for the call types.
+All the business terms computations are being done here</value>
+  </instance>
+  <instance ref='FlowStartEventClassVH'>
+   <value>start</value>
+  </instance>
+  <instance ref='FlowStartEventObjectVH'>
+   <value></value>
+  </instance>
+  <instance-list ref='FlowVariablesVH'>
+   <item template='5nrT9calkTxODnluALdD788RpOy.template21' id='QGnUSW'>
+    <instance ref='FlowVariableTypeVH'>
+     <value>BT_ApplicantVariables</value>
+    </instance>
+    <instance ref='FlowVariableCommentsVH'>
+     <value></value>
+    </instance>
+    <instance-selection ref='FlowVariableInitialValueVH'>
+     <item template='5nrT9calkTxODnluALdD788RpOy.template39' id='ROb1t2'>
+      <instance ref='value'>
+       <value>null</value>
+      </instance>
+     </item>
+    </instance-selection>
+    <instance ref='FlowVariableNameVH'>
+     <value>theBlazeApplicant</value>
+    </instance>
+   </item>
+  </instance-list>
+  <instance ref='FlowNameVH'>
+   <value>DFlow_BusinessTermsComputation</value>
+  </instance>
+ </instance>
+ <instance-list ref='FlowElementsVH'>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='27sJUB'>
+   <instance ref='TaskImplementationVH'>
+    <value>FN_CommonPreProcessing()</value>
+   </instance>
+   <instance ref='TaskImplementationParameterCountVH'>
+    <value></value>
+   </instance>
+   <instance ref='TaskImplementationTypeVH'>
+    <value></value>
+   </instance>
+   <instance-list ref='TaskArgumentsVH'>
+   </instance-list>
+   <instance ref='TaskReturnTypeVH'>
+    <value></value>
+   </instance>
+   <instance-selection ref='TaskReturnValueVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='YNhtbq'>
+     <instance ref='value'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-selection>
+   <instance ref='TaskCommentsVH'>
+    <value>Executing pre-processing statements such variable declarations and initializations.</value>
+   </instance>
+   <instance ref='TaskNameVH'>
+    <value>Pre Processing</value>
+   </instance>
+  </item>
+  <item template='5nrT9calkTxODnluALdD788RpOy.template17' id='HfN1tS'>
+   <instance-list ref='LoopFlowElementsVH'>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='J4dgSP'>
+     <instance ref='TaskImplementationVH'>
+      <value>FN_InitializingApplicantData(BT_ApplicantVariables)</value>
+     </instance>
+     <instance ref='TaskImplementationParameterCountVH'>
+      <value></value>
+     </instance>
+     <instance ref='TaskImplementationTypeVH'>
+      <value></value>
+     </instance>
+     <instance-list ref='TaskArgumentsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='V0a8U5'>
+       <instance ref='ArgumentIndexVH'>
+        <value></value>
+       </instance>
+       <instance ref='ArgumentTypeVH'>
+        <value></value>
+       </instance>
+       <instance ref='ParameterName'>
+        <value></value>
+       </instance>
+       <instance-selection ref='ArgumentValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='KuldQ1'>
+         <instance ref='value'>
+          <value>theBlazeApplicant</value>
+         </instance>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-list>
+     <instance ref='TaskReturnTypeVH'>
+      <value></value>
+     </instance>
+     <instance-selection ref='TaskReturnValueVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='S7yPAy'>
+       <instance ref='value'>
+        <value></value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='TaskCommentsVH'>
+      <value>Initializing applicant Business Terms variables.</value>
+     </instance>
+     <instance ref='TaskNameVH'>
+      <value>Initializing Applicant Business Terms</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template11' id='XUmTgt'>
+     <instance ref='SubflowImplementationVH'>
+      <value>DFlow_CalculateBureauVariables(BT_ApplicantVariables) : BT_ApplicantVariables</value>
+     </instance>
+     <instance ref='SubflowImplementationParameterCountVH'>
+      <value></value>
+     </instance>
+     <instance-list ref='SubflowArgumentsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='XTIjB8'>
+       <instance ref='ArgumentIndexVH'>
+        <value></value>
+       </instance>
+       <instance ref='ArgumentTypeVH'>
+        <value></value>
+       </instance>
+       <instance ref='ParameterName'>
+        <value></value>
+       </instance>
+       <instance-selection ref='ArgumentValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='TlWwAq'>
+         <instance ref='value'>
+          <value>theBlazeApplicant</value>
+         </instance>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-list>
+     <instance ref='SubflowReturnTypeVH'>
+      <value></value>
+     </instance>
+     <instance ref='ImplementationArgType'>
+      <value></value>
+     </instance>
+     <instance-selection ref='SubflowReturnValueVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='971XgE'>
+       <instance ref='value'>
+        <value>theBlazeApplicant</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='SubFlowCommentsVH'>
+      <value>Computing Bureau derivations for each applicant.</value>
+     </instance>
+     <instance ref='SubflowNameVH'>
+      <value>Bureau Derivations</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='CCXvEM'>
+     <instance ref='TaskImplementationVH'>
+      <value>FN_AppendCalculatedVariables(BT_ApplicantVariables)</value>
+     </instance>
+     <instance ref='TaskImplementationParameterCountVH'>
+      <value></value>
+     </instance>
+     <instance ref='TaskImplementationTypeVH'>
+      <value></value>
+     </instance>
+     <instance-list ref='TaskArgumentsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='Qplgqz'>
+       <instance ref='ArgumentIndexVH'>
+        <value></value>
+       </instance>
+       <instance ref='ArgumentTypeVH'>
+        <value></value>
+       </instance>
+       <instance ref='ParameterName'>
+        <value></value>
+       </instance>
+       <instance-selection ref='ArgumentValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='3cd7fF'>
+         <instance ref='value'>
+          <value>theBlazeApplicant</value>
+         </instance>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-list>
+     <instance ref='TaskReturnTypeVH'>
+      <value></value>
+     </instance>
+     <instance-selection ref='TaskReturnValueVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='8tLLL2'>
+       <instance ref='value'>
+        <value></value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='TaskCommentsVH'>
+      <value></value>
+     </instance>
+     <instance ref='TaskNameVH'>
+      <value>Appending Bureau Variables</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='GVEaCG'>
+     <instance ref='TaskImplementationVH'>
+      <value>FN_ComputeApplicantVariables(BT_ApplicantVariables)</value>
+     </instance>
+     <instance ref='TaskImplementationParameterCountVH'>
+      <value></value>
+     </instance>
+     <instance ref='TaskImplementationTypeVH'>
+      <value></value>
+     </instance>
+     <instance-list ref='TaskArgumentsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='93HWgB'>
+       <instance ref='ArgumentIndexVH'>
+        <value></value>
+       </instance>
+       <instance ref='ArgumentTypeVH'>
+        <value></value>
+       </instance>
+       <instance ref='ParameterName'>
+        <value></value>
+       </instance>
+       <instance-selection ref='ArgumentValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='J4382h'>
+         <instance ref='value'>
+          <value>theBlazeApplicant</value>
+         </instance>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-list>
+     <instance ref='TaskReturnTypeVH'>
+      <value></value>
+     </instance>
+     <instance-selection ref='TaskReturnValueVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='ZIUBOA'>
+       <instance ref='value'>
+        <value></value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='TaskCommentsVH'>
+      <value></value>
+     </instance>
+     <instance ref='TaskNameVH'>
+      <value>Calculate BT Applicant Variables</value>
+     </instance>
+    </item>
+    <item template='5nrT9calkTxODnluALdD788RpOy.template25' id='ZYGjK4'>
+     <instance ref='TaskImplementationVH'>
+      <value>FN_OtherDerivations(BT_ApplicantVariables)</value>
+     </instance>
+     <instance ref='TaskImplementationParameterCountVH'>
+      <value></value>
+     </instance>
+     <instance ref='TaskImplementationTypeVH'>
+      <value></value>
+     </instance>
+     <instance-list ref='TaskArgumentsVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template23' id='BdJfsl'>
+       <instance ref='ArgumentIndexVH'>
+        <value></value>
+       </instance>
+       <instance ref='ArgumentTypeVH'>
+        <value></value>
+       </instance>
+       <instance ref='ParameterName'>
+        <value></value>
+       </instance>
+       <instance-selection ref='ArgumentValueVH'>
+        <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='ESVRsp'>
+         <instance ref='value'>
+          <value>theBlazeApplicant</value>
+         </instance>
+        </item>
+       </instance-selection>
+      </item>
+     </instance-list>
+     <instance ref='TaskReturnTypeVH'>
+      <value></value>
+     </instance>
+     <instance-selection ref='TaskReturnValueVH'>
+      <item template='5nrT9calkTxODnluALdD788RpOy.template40' id='Liz5mU'>
+       <instance ref='value'>
+        <value></value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='TaskCommentsVH'>
+      <value></value>
+     </instance>
+     <instance ref='TaskNameVH'>
+      <value>Others Derivation</value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='LoopCommentsVH'>
+    <value>for each loop iterating with Applicant BT object and assigning to flow variable</value>
+   </instance>
+   <instance ref='LoopCollectionsVH'>
+    <value>theApplicationVariables.applicants</value>
+   </instance>
+   <instance ref='LoopCollectionItemVH'>
+    <value>theBlazeApplicant</value>
+   </instance>
+   <instance ref='LoopCollectionContainedTypeVH'>
+    <value></value>
+   </instance>
+   <instance ref='LoopInitialAssignmentVH'>
+    <value></value>
+   </instance>
+   <instance ref='LoopIncrementerVH'>
+    <value></value>
+   </instance>
+   <instance ref='LoopNameVH'>
+    <value>Applicant</value>
+   </instance>
+  </item>
+ </instance-list>
+ <instance ref='StylesheetVH'>
+ </instance>
+</instantiation>

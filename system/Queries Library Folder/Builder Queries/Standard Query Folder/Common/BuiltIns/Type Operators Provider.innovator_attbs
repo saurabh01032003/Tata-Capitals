@@ -1,0 +1,21 @@
+#Extended attributes for Innovator file-based repository (directory: 'Type Operators Provider')
+#Mon Dec 01 10:40:46 IST 2025
+managementProperty.Last\ Modified\ Date=
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Type Operators Provider
+type=Type Operator
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Repository\ Type=Type Operator
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Is\ Versioned=false
+managementProperty.Source\ Reference.filterVH=
+guid=I65e4RAJ30fEr1nGFtRuFeRBID6
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider
+innovatorItemVersionId=1
+managementProperty.Repository\ Content\ Type=Provider

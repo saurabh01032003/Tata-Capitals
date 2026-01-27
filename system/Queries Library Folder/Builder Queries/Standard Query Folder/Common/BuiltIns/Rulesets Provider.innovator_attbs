@@ -1,0 +1,21 @@
+#Extended attributes for Innovator file-based repository (directory: 'Rulesets Provider')
+#Mon Dec 01 10:40:46 IST 2025
+managementProperty.Last\ Modified\ Date=
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Rulesets Provider
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Repository\ Type=SRL Ruleset
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Is\ Versioned=false
+managementProperty.Source\ Reference.filterVH=
+guid=VxFWqNMPNkeqH8BIC9X3taGFlNs
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider
+innovatorItemVersionId=1
+managementProperty.Repository\ Content\ Type=Provider

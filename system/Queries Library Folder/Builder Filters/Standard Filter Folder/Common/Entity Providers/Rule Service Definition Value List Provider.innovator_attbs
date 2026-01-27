@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'Rule Service Definition Value List Provider')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorItemCreationId=user1
+com.blazesoft.repository.local.locallycreated=true
+innovatorDisplayName=Rule Service Definition Value List Provider
+managementProperty.Simulation\ Role=<None>
+type=Value List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=P22z5WFelcl3Q2nNS9RLL7beoiw
+innovatorLastModifiedUser=user1
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

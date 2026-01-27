@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'ConstraintExpressionProvider')
+#Mon Dec 01 10:40:48 IST 2025
+innovatorDisplayName=ConstraintExpressionProvider
+type=Template List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=9GUPS6PeFFKB7JQDyfYVh3kgZfu
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

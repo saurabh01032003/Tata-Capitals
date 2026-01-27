@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'Verification Query')
+#Mon Dec 01 10:40:43 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Verification Query
+type=Query
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=aRe3KG6OP8utjI4Wvol5qcNJgAW
+innovatorLastModifiedUser=Template Developer
+subType=Verification
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template
+innovatorItemVersionId=1

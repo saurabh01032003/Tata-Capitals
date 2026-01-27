@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='WykjOq8kR7BSY43ddgvBan5WMen' name='TOTAL_DELAY_ALL'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>TOTAL_DELAY_ALL</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>real</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='WykjOq8kR7BSY43ddgvBan5WMen.template3' id='K0BZmY'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='EIpBh1CyvkPLO1nvoMj7XsFEO1S.template5' id='KFzfiz'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>EIpBh1CyvkPLO1nvoMj7XsFEO1S.template5</value>
+  </instance>
+ </instance>
+ <instance ref='variableComputationVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+   <instance ref='Test Role'>
+    <instance ref='value'>
+     <value>None</value>
+    </instance>
+   </instance>
+   <instance ref='Test Case'>
+    <instance ref='value'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Value Holder1'>
+   <value><![CDATA[
+    if(    BureauAccountVariables.TOTAL_DELAY_ALL is unknown or BureauAccountVariables.TOTAL_DELAY_ALL is unavailable)then
+    {
+      BureauAccountVariables.TOTAL_DELAY_ALL=0;  
+    }
+    //checking accountList is received in request or not
+    if(AccountList is not null and AccountList is (known and available))then
+    {
+      totalOPDpd  is an integer initially 0;      
+      dpdCount is an integer initially 0;
+      monthCount is an integer;
+      monthDiff is an real;
+      count is a integer initially 0;
+      count = BureauAccountVariables.updatedPaymentHistory.count;
+      monthCount=0;
+      monthDiff=BureauReportDate.subtractInDays(calendar().date(AccountList.paymentHistoryStartDate,"ddMMyyyy")).days/30.5;
+      for each integer in BureauAccountVariables.updatedPaymentHistory 
+      do{
+        if(it>0)then
+        {
+          BureauAccountVariables.TOTAL_DELAY_ALL = BureauAccountVariables.TOTAL_DELAY_ALL+it;
+        }
+        //monthCount = monthCount  + 1;
+        BureauAccountVariables.DELAY_COUNT_ALL +=  1;
+
+      }
+
+
+  
+
+
+
+    }
+
+    //---------------------------------------------------- Function Ends-------------------------------------------------------------------------------------------------------------------------------//]]></value>
+  </instance>
+  <instance ref='VH1'>
+  </instance>
+ </instance>
+ <instance-list ref='Value Holder1'>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen.template12' id='GlwVt9'>
+   <value>DS_NCV</value>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen.template12' id='6h3Yyx'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'LOAN_AMNT_BR_WITH_12EMI')
+#Wed Dec 24 14:21:59 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=LOAN_AMNT_BR_WITH_12EMI
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=XaXSpiugKw5Ror8Rh1P1Czqx8lH
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

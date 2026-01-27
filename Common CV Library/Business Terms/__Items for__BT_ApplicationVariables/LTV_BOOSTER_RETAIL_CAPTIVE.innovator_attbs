@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'LTV_BOOSTER_RETAIL_CAPTIVE')
+#Tue Dec 23 15:50:59 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=LTV_BOOSTER_RETAIL_CAPTIVE
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=ltYyRx8AzHaGwSFwBeT1ujIPE2
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

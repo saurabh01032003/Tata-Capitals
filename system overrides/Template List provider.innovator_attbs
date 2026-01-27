@@ -1,0 +1,22 @@
+#Extended attributes for Eclipse file-based repository (directory: 'Template List provider')
+#Wed Jan 07 17:14:37 IST 2026
+=\=\=\=\=\=\=
+innovatorItemCreationId=venkatravipati
+innovatorName=Template List provider
+innovatorDisplayName=Template List provider
+>>>>>>>=.r47620
+type=Template List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+|||||||=.r47580
+guid=4rDE6hFUJbJI18drVRQz2KBwbi3
+innovatorLastModifiedUser=venkatravipati
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider
+<<<<<<<=.mine

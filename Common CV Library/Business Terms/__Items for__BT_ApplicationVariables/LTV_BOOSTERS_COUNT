@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='LTV_BOOSTERS_COUNT'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>LTV_BOOSTERS_COUNT</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>integer</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='RnIPlC'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[theApplicationVariables.LTV_BOOSTERS_COUNT =  0;
+
+if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfies(it.termSetInput.applicantType is (known and available) and it.termSetInput.applicantType = EnumApplicantType.PRIMARY and 
+  (at least 1 IDDetails in it.termSetInput.idDetails satisfies(it.idType is (known and available) and it.idType = ("LMV" or "Commercial Driving License") and 
+   it.idIssuedDate is (known and available) and (calendar().currentDate().subtractInMonths(calendar().date(it.idIssuedDate)).months) >=12))))then{
+	theApplicationVariables.LTV_BOOSTERS_COUNT= theApplicationVariables.LTV_BOOSTERS_COUNT + 1;
+}
+
+if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfies 
+   (((it.termSetInput.applicantType is (known and available) and it.termSetInput.applicantType = EnumApplicantType.PRIMARY) or
+    (it.termSetInput.applicantType is (known and available) and it.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and it.IS_RELATION_WITH_APPLICANT is (known and available) and it.IS_RELATION_WITH_APPLICANT = true))and
+	  (at least 1 AddressDetails in it.termSetInput.address satisfies 
+	  (it.addressType is (known and available) and it.addressType = EnumAddressType.PERMANENT and it.ownershipStatus is (known and available)and 
+	  (it.ownershipStatus = EnumOwnershipStatus.OWNED or it.ownershipStatus = EnumOwnershipStatus.PARENT))))) then{	
+	theApplicationVariables.LTV_BOOSTERS_COUNT = theApplicationVariables.LTV_BOOSTERS_COUNT+1;
+}
+
+if(at least 1 BT_ApplicantVariables in theApplicationVariables.applicants satisfies((it.termSetInput.applicantType is (known and available) and it.termSetInput.applicantType = EnumApplicantType.GUARANTOR) and
+  (at least 1 PropertyDetails in it.termSetInput.propertyDetails satisfies(it.ownershipStatus is (known and available) and it.ownershipStatus = ("SELF" or "PARENT")  and it.propertyAddress.state is (known and available) and it.propertyAddress.state = theApplicantVariables.APPLICANT_STATE))))then{
+      theApplicationVariables.LTV_BOOSTERS_COUNT = theApplicationVariables.LTV_BOOSTERS_COUNT+1;
+}
+
+if(((theApplicationVariables.ABB_BANK_BALANCE / theMessage.input.application.products[0].requestedEMI) >1.5) or ((theApplicationVariables.ACC_CREDIT_BALANCE / theMessage.input.application.products[0].requestedEMI) >1.5))then{
+theApplicationVariables.LTV_BOOSTERS_COUNT = theApplicationVariables.LTV_BOOSTERS_COUNT+1;
+}
+FN_AppendApplicationCalcVariables("LTV_BOOSTERS_COUNT", "integer", theApplicationVariables.LTV_BOOSTERS_COUNT  as a string);
+]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='XnszMX'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='Hn9aZb'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

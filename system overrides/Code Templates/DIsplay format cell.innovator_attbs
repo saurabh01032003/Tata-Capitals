@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'DIsplay format cell')
+#Sat Jul 24 06:59:29 UTC 2021
+contentType=Template
+guid=SHc3Ya5lJXfcy7wy91PZMQi3J5J
+innovatorDisplayName=Display format cell
+innovatorItemCreationId=venkatravipati
+innovatorLastModifiedUser=venkatravipati
+innovatorName=DIsplay format cell
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=None
+target=SRL
+type=SRL Code

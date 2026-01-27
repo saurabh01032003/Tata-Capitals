@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Comparison Query SubType Value List Provider')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorDisplayName=Comparison Query SubType Value List Provider
+type=Value List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=OvFHZQ5x5AWPo9qNB1jOy9b3fqX
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

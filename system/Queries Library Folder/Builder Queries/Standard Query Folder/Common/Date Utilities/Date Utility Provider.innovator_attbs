@@ -1,0 +1,21 @@
+#Extended attributes for Innovator file-based repository (directory: 'Date Utility Provider')
+#Mon Dec 01 10:40:47 IST 2025
+managementProperty.Last\ Modified\ Date=
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Date Utility Provider
+type=Template List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Repository\ Type=Template List
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Is\ Versioned=false
+managementProperty.Source\ Reference.filterVH=
+guid=68yfulJ0pEKQUlDdOr2KYdEWvfj
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider
+innovatorItemVersionId=1
+managementProperty.Repository\ Content\ Type=Provider

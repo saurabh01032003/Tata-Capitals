@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: '__BA_Show Hide Boolean Provider')
+#Mon Dec 01 10:40:50 IST 2025
+innovatorDisplayName=__BA_Show Hide Boolean Provider
+type=Generic
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=WogYPTWVKBcaLMDP5x0IiqLbg65
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

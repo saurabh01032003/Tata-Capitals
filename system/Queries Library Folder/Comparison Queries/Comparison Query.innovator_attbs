@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Comparison Query')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorDisplayName=Comparison Query
+type=Query
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=QcX3ZSeQ8javrdP4bySJdi04Asl
+subType=Comparison
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

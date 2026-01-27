@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'XML SubType Entity Association Provider')
+#Mon Dec 01 10:40:44 IST 2025
+innovatorItemCreationId=user1
+innovatorDisplayName=XML SubType Entity Association Provider
+managementProperty.Simulation\ Role=<None>
+type=Association
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=N3z7UQOjJDxDRPIpdNnXgGKTu6q
+innovatorLastModifiedUser=user1
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Rule Audit Multi Hit Decision Table')
+#Tue Apr 01 13:15:23 IST 2025
+innovatorName=Rule Audit Multi Hit Decision Table
+innovatorDisplayName=Rule Audit Multi Hit Decision Table
+innovatorLastModified=5/10/23, 12\:56 PM
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=YOraJcoPFM7RWLcVbjw5bUv78AJ
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

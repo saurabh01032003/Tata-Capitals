@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'DTAB_LTV_CUSTOMER_BASED_LTV')
+#Tue Jan 20 12:30:31 IST 2026
+innovatorItemCreationId=admin
+innovatorTemplateRef=ExOG30hvUii8vIub5O4t8bZ9cm0
+innovatorDisplayName=DTAB_LTV_CUSTOMER_BASED_LTV
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+innovatorLastModifiedUser=admin
+guid=AXjIQV0rsZwy8znq9O2Sm7vYBv9
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance

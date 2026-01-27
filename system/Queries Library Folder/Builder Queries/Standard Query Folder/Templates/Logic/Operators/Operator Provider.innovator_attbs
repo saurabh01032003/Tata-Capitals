@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'Operator Provider')
+#Mon Dec 01 10:40:48 IST 2025
+innovatorDisplayName=OperatorProvider
+type=Value List
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=970LUda5g8Eot2MJRg8VbWdqh9V
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

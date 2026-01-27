@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Generic Decision Model Template')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorDisplayName=Generic Decision Model Template
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Rc1M1COHvQeYjgTsuRNKvNrISSG
+subType=Decision Model
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

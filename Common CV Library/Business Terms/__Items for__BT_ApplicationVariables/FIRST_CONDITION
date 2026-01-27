@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='FIRST_CONDITION'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>FIRST_CONDITION</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>boolean</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='SVBVN0'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[theApplicationVariables.FIRST_CONDITION = false;
+
+if((at least 1 BT_FleetDetails  in theApplicationVariables.fleetDetails satisfies(it <> null and it is (known and available) and  it.termSetInput.isFreeVehicle as a string <> null and it.termSetInput.isFreeVehicle is (known and available)
+		and (it.termSetInput.isFreeVehicle = true or it.IS_DEEMED_FREE_VEHICLE = true))))then{
+                  
+  						theApplicationVariables.FIRST_CONDITION = true;
+}
+
+if(theApplicationVariables.FIRST_CONDITION = false)then{
+  		count is an integer initially 0;
+        for each BT_FleetDetails in theApplicationVariables.fleetDetails such that(it <> null and it is (known and available) and  it.termSetInput.chassisNumber <> null and  it.termSetInput.chassisNumber is (known and available) and it.termSetInput.fleetApplicantID <> null and  it.termSetInput.fleetApplicantID is (known and available))do{
+          		theBlazeFleet is some FleetDetails initially it.termSetInput as a FleetDetails;
+          		for each BT_ApplicantVariables in theApplicationVariables.applicants such that (it.termSetInput.applicantID <> null and it.termSetInput.applicantID is (known and available) and it.termSetInput.applicantID = theBlazeFleet.fleetApplicantID )do{
+                  		for each LiabilitiesDetails in it.termSetInput.liabilityDetails such that (it <> null and it is (known and available) and  it.chassisNumber <> null and it.chassisNumber is (known and available) and it.chassisNumber = theBlazeFleet.chassisNumber and it.toBeConsideredForRTR as a string <> null and it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR = true and  it.trackRecord <> null and  it.trackRecord is (known and available) and  it.noOfEmiPaid as a string <> null and  it.noOfEmiPaid is (known and available) )do{
+                          		//	if(count >=2)then{
+                                   //   break;
+                                    //}
+                              		 if(it.trackRecord = (ignoring case)("ETR" or "GTR" or "ATR") and it.noOfEmiPaid > 24)then{
+                                       		count += 1;
+                                     }
+                        			
+                            }
+                  			//if(count >=2)then{
+                               //       break;
+                            //}
+                }
+                       
+        }
+        if(count >= 2)then{
+          		theApplicationVariables.FIRST_CONDITION = true;
+        }
+}
+
+FN_AppendApplicationCalcVariables("FIRST_CONDITION", "boolean", theApplicationVariables.FIRST_CONDITION  as a string);
+]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='Wju5tI'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='YRuFGt'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_Preprocessing'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_Preprocessing1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_Preprocessing</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value>fn_setRuleAuditForFunction("FN_Preprocessing");
+
+
+
+//initializing application response variables
+theMessage.input.application.applicationDecision=an ApplicationDecision;
+theMessage.input.application.applicationDecision.systemDecision=EnumDecision.APPROVE;
+
+//initializing default values
+
+
+
+theMessage.input.application.applicationDecision.UWCriterias=an array of UWCriteria as an fixed array of UWCriteria;
+theMessage.input.application.applicationDecision.traditionalScoreModels=an array of ScoreModelData  as an fixed array of ScoreModelData;
+
+//Intializing Applicants
+
+for each Applicant in theMessage.input.application.applicants do {
+ aBT_Applicant is some BT_ApplicantVariables initially a BT_ApplicantVariables;
+ aBT_Applicant.termSetInput = it;
+
+ theApplicationVariables.applicants.append(aBT_Applicant);
+
+if(it.applicantType=EnumApplicantType.PRIMARY) then
+
+	theApplicationVariables.primaryApplicant = aBT_Applicant;
+ 
+}
+</value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value>This function initialize the required classe.</value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+  </instance-list>
+ </instance>
+</instantiation>

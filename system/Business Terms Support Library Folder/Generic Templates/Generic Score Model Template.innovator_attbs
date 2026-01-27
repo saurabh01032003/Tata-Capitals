@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Generic Score Model Template')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorDisplayName=Generic Score Model Template
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=KNeIPzI6e9AyE3AOoalz7GNjpJJ
+subType=Score Model
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

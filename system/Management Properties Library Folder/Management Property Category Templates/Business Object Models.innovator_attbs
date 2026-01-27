@@ -1,0 +1,7 @@
+#Extended attributes for Innovator file-based repository (directory: 'Business Object Models')
+#Mon Dec 01 10:40:51 IST 2025
+isSystemDirectory=true
+resourceBundle=com.blazesoft.template.repository.properties.strings
+guid=1ezxcz2DI7WCYlF3JtxWtAMfRg7
+innovatorDisplayName=BusinessObjectModelsFolder
+isNameLocalized=true

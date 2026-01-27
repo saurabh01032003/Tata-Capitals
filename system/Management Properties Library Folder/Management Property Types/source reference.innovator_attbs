@@ -1,0 +1,12 @@
+#Extended attributes for Innovator file-based repository (directory: 'source reference')
+#Mon Dec 01 10:40:51 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+guid=XpejyWamCMMB9C2QsZB0PDj6aCg
+innovatorDisplayName=source reference
+subType=None
+type=Information
+contentType=Template
+innovatorItemVersionId=1
+managementProperty.Source\ Reference=
+target=Repository

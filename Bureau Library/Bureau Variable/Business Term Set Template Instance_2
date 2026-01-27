@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='9TNa7OcHPaZGR7CGvujy72MJUYd' name='BureauEnquiryVariables'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='termsetNameVH'>
+  <value>BureauEnquiryVariables</value>
+ </instance>
+ <instance-list ref='termVH'>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='Ru4pGY'>
+   <arg name='referenceId'>TuVB2Xv6mgdI5gaPItG5KuqGoEA</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='MWUHmc'>
+   <arg name='referenceId'>1MofEEFKXBcPrUYjTUJKh4O5VXs</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='QaLKss'>
+   <arg name='referenceId'>MuzLOZg3BodXuhaik93b1dmvTAA</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='S4HBAY'>
+   <arg name='referenceId'>2DLlDG16HUiLxTuqOXH8917rUg3</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='FSXJuJ'>
+   <arg name='referenceId'>hd3ctenNz7jEJAgiAtSZ4MsmFq</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='3zJml1'>
+   <arg name='referenceId'>CdJtu8XiVxdzSaqZGbfsnliPlj6</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='5d9Ehj'>
+   <arg name='referenceId'>X9nCnIvg5CVGZfZCgAKAKqU5IrI</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='G4mPFn'>
+   <arg name='referenceId'>7eMdt7m7YltYPjt3nNvd23Th4MZ</arg>
+  </item>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen' id='IZIkcS'>
+   <arg name='referenceId'>OLo3eO9dvfyD4n4XozIHdS1Sbp1</arg>
+  </item>
+ </instance-list>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='valueListCollectionVH'>
+  <instance-list ref='valueListVH'>
+  </instance-list>
+ </instance>
+ <instance ref='inputClassVH'>
+  <value>EnquiryList</value>
+ </instance>
+ <instance ref='termsetClassVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+ </instance>
+ <instance ref='termsetVariableNameVH'>
+  <value>varBureauEnquiryVariables</value>
+ </instance>
+</instantiation>

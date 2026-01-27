@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'FINAL_CUST_SEGMENT')
+#Tue Dec 30 13:05:32 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=FINAL_CUST_SEGMENT
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=Ere5xj9Gq0CgPcj1sPoxQjHTIWl
+innovatorLastModifiedUser=admin
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

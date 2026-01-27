@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'JavaSrlContentFilter')
+#Mon Dec 01 10:40:45 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=TextContent
+type=XML
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=JMOmDyXhUR1xC63CAdRhf6wZ8IA
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template
+innovatorItemVersionId=1

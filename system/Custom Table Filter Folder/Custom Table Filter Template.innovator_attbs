@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Custom Table Filter Template')
+#Mon Dec 01 10:40:49 IST 2025
+isSystemTemplate=true
+innovatorDisplayName=Custom Table Filter Template
+type=SRL Properties
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=So5ljWouJuWszYQG4ByrJLfhnJh
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

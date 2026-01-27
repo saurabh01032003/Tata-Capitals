@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'Builtin Entity Types Provider')
+#Mon Dec 01 10:40:46 IST 2025
+innovatorItemCreationId=Template Developer
+isSystemTemplate=true
+innovatorDisplayName=Builtin Entity Types Provider
+type=Generic
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=Repository
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=9hMSiofuaWVFgubaWBBI3xX6vlF
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+innovatorItemVersionId=1
+contentType=Provider

@@ -1,0 +1,17 @@
+#Extended attributes for Eclipse file-based repository (directory: 'Business Term Template')
+#Tue Dec 02 18:50:04 IST 2025
+innovatorName=Business Term Template
+innovatorDisplayName=Business Term Template
+innovatorLastModified=5/10/23, 12\:56 PM
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=/Technical Library/Common Technical Library/Templates/BTS/Business Term Template
+managementProperty.Source\ Reference.releaseDateVH=1628043408214
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=B8FTAiAVdzrT11PWeyGspvHqBz3
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

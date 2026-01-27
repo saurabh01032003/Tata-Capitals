@@ -1,0 +1,15 @@
+#Extended attributes for Innovator file-based repository (directory: 'Generic Parameter List Template')
+#Mon Dec 01 10:40:49 IST 2025
+innovatorDisplayName=Generic Parameter List Template
+type=SRL Code
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=DRNZKQyw5rcjBd4Yxo6FN649lWN
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

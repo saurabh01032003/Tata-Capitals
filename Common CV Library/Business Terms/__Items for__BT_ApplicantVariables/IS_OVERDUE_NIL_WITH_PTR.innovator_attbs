@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'IS_OVERDUE_NIL_WITH_PTR')
+#Tue Dec 23 11:07:11 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=IS_OVERDUE_NIL_WITH_PTR
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=XnHIFQEzByXYhuxdPoyQ3zdKrHn
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

@@ -1,0 +1,20 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_SPECIAL_CAPTIVE')
+#Mon Jan 19 13:57:23 IST 2026
+contentType=Instance
+guid=9g5HGpdxeIKk7Mqg3jfeE1EvcmB
+innovatorDisplayName=RS_SPECIAL_CAPTIVE
+innovatorItemCreationId=admin
+innovatorLastModifiedUser=admin
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Test\ Case=
+managementProperty.Test\ Role=None
+subType=None
+target=SRL
+type=SRL Ruleset

@@ -1,0 +1,751 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='Q8jH6kHdOYIZ1uG0WKXqvvejqv0' name='FN_ComputeApplicantVariables'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='__ENTITY_PROPERTIES__VH__'>
+  <instance ref='Test Role'>
+   <instance ref='value'>
+    <value>None</value>
+   </instance>
+  </instance>
+  <instance ref='Test Case'>
+   <instance ref='value'>
+    <value></value>
+   </instance>
+  </instance>
+ </instance>
+ <instance ref='InstanceName'>
+  <value></value>
+ </instance>
+ <instance ref='UniqueInstanceNameVH'>
+  <value>FN_FN_UpdateApplicantDetails1</value>
+ </instance>
+ <instance ref='FunctionNameVH'>
+  <value>FN_ComputeApplicantVariables</value>
+ </instance>
+ <instance ref='FunctionReturnType'>
+  <value>void</value>
+ </instance>
+ <instance ref='FunctionBodyVH'>
+  <value><![CDATA[ theBlazeApplicant.FI_NOTIFICATION = "";
+
+if(theBlazeApplicant.termSetInput.fieldInvestigation <> null and theBlazeApplicant.termSetInput.fieldInvestigation is (known and available) and theBlazeApplicant.termSetInput.fieldInvestigation.fiNotification <> null 
+        and theBlazeApplicant.termSetInput.fieldInvestigation.fiNotification is (known and available))then{
+
+        theBlazeApplicant.FI_NOTIFICATION = theBlazeApplicant.termSetInput.fieldInvestigation.fiNotification;
+    }
+//////////////////////////////////////////////
+theBlazeApplicant.FI_CUSTOMER_TRACK_CHECK = false;
+
+for each BT_ApplicantVariables in theApplicationVariables.applicants do{
+  for each LiabilitiesDetails in it.termSetInput.liabilityDetails such that (it <> null) do{
+     if(it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR = true and it.accountType <> null and it.accountType is (known and available) and it.accountType ="17" and it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = ("ETR" or "GTR"))then{
+               theBlazeApplicant.FI_CUSTOMER_TRACK_CHECK = true ;   
+           }
+     }
+}
+//////////////////////////////////////////////
+theBlazeApplicant.APPLICANT_STATE = "";
+
+for each AddressDetails in theBlazeApplicant.termSetInput.address such that(it<>null) do{
+  if(theBlazeApplicant.termSetInput.customerType is (known and available) and theBlazeApplicant.termSetInput.customerType = EnumCustomerType.I and 
+     it.addressType is (known and available) and it.addressType = EnumAddressType.RESIDENCE)then{
+    theBlazeApplicant.APPLICANT_STATE = it.state;
+  }
+  else if(theBlazeApplicant.termSetInput.customerType is (known and available) and theBlazeApplicant.termSetInput.customerType = EnumCustomerType.NI and 
+     it.addressType is (known and available) and it.addressType = EnumAddressType.OFFICE)then{
+    theBlazeApplicant.APPLICANT_STATE = it.state;
+  }
+}
+
+//////////////////////////////////////////////
+theBlazeApplicant.TOTAL_TRACK_OTHER_THAN_PTR = 0;
+
+for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it is (known and available) and it.trackRecord <> null and  it.trackRecord is (known and available))do{
+      if(it.trackRecord <> (ignoring case) "PTR"  )then {
+          theBlazeApplicant.TOTAL_TRACK_OTHER_THAN_PTR += 1;
+        }
+}
+
+//////////////////////////////////////////////
+theBlazeApplicant.IS_OVERDUE_NIL_WITHOUT_PTR = false;
+
+count is an integer initially 0;
+for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it is (known and available) and it.accountType <> null and it.accountType is (known and available)  and  it.trackRecord  <> null and  it.trackRecord  is (known and available) and it.overdueAmount as a string <> null and it.overdueAmount is (known and available))do{
+  if(it.accountType="17" and it.trackRecord = (ignoring case) ("ATR" or "GTR" or "ETR") and it.overdueAmount = 0)then{
+    theBlazeApplicant.IS_OVERDUE_NIL_WITHOUT_PTR = true;
+  }
+  if(it.accountType="17" and it.trackRecord =  (ignoring case) ("ATR" or "GTR" or "ETR") and it.overdueAmount <> 0)then{
+    count = count +1;
+  }
+}
+
+if(count > 0)then{
+  theBlazeApplicant.IS_OVERDUE_NIL_WITHOUT_PTR = false;
+}
+
+//////////////////////////////////////////////
+
+theBlazeApplicant.TOTAL_TRACK_PTR = 0;
+
+for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it is (known and available) and it.trackRecord is (known and available))do{
+      if( it.accountType is not null and it.accountType is (known and available)and it.accountType="17" and it.toBeConsideredForRTR=true and  it.trackRecord = (ignoring case) "PTR"  )then {
+          theBlazeApplicant.TOTAL_TRACK_PTR += 1;
+        }
+}
+
+
+//////////////////////////////////
+theBlazeApplicant.IS_VALID_TRACK = false;
+
+for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it is (known and available) and it.trackRecord is (known and available))do{
+      if(it.accountType is not null and it.accountType is (known and available) and it.accountType="17 " and it.toBeConsideredForRTR=true and it.trackRecord = (ignoring case) ("ETR" or "ATR" or "GTR")  )then {
+          theBlazeApplicant.IS_VALID_TRACK = true;
+        }
+}
+//////////////////////////////////
+theBlazeApplicant.IS_OVERDUE_NIL_WITH_PTR = true;
+
+if (at least 1 LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails satisfies (it <> null and it is (known and available) and it.accountType is (known and available) and accountType is not null and accountType="17" and it.overdueAmount as a string <> null and it.overdueAmount is (known and available) and it.trackRecord <> null and it.trackRecord is (known and available) and (it.trackRecord = (ignoring case) "PTR" and it.overdueAmount > 0 )))
+then {theBlazeApplicant.IS_OVERDUE_NIL_WITH_PTR = false; 
+}
+
+//////////////////////////////////
+theBlazeApplicant.IS_FI_WAIVER = true;
+
+monthDiff is a integer initially 0;
+isAddressVerified is a boolean initially false;
+  for each AddressDetails in theBlazeApplicant.termSetInput.address such that (it <> null) do {
+    if(theBlazeApplicant.termSetInput.customerType=EnumCustomerType.I and it.addressType is (known and available) and it.addressType = EnumAddressType.RESIDENCE and it.ownershipStatus is (known and available) and (it.ownershipStatus = EnumOwnershipStatus.OWNED or 
+        it.ownershipStatus = EnumOwnershipStatus.PARENT)) then{
+      isAddressVerified=true;
+    }
+    else  if(theBlazeApplicant.termSetInput.customerType=EnumCustomerType.NI and it.addressType is (known and available) 
+        and it.addressType = EnumAddressType.OFFICE and it.ownershipStatus is (known and available) and (it.ownershipStatus = EnumOwnershipStatus.OWNED or it.ownershipStatus = EnumOwnershipStatus.PARENT)) then{
+      isAddressVerified=true;
+    }
+    }
+    for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null) do {
+    if(it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR = true and it.financierName <> null and it.financierName is (known and available) and 
+        it.financierName =("TMFL" or "TMFSL" or "TCL")) then {
+          if(it.dateClosed<>null and it.dateClosed as a string <>"") then {
+           monthDiff=(calendar().currentDate().subtractInMonths(calendar().date(it.dateClosed,"ddMMyyyy")).months);   
+           }
+    if(it.dateClosed=null or it.dateClosed = "" or monthDiff <= 12) then{
+      if(it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord <> ("ETR" and "GTR"))then{
+          theBlazeApplicant.IS_FI_WAIVER = false;
+        }
+    if(theBlazeApplicant.termSetInput.fieldInvestigation.isAddressMatching is (known and available) and theBlazeApplicant.termSetInput.fieldInvestigation.isAddressMatching=false)then{
+        theBlazeApplicant.IS_FI_WAIVER = false; 
+        }
+    }
+    if(monthDiff > 12  ) then{
+      if(it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord <> ("ETR" and "GTR"))then{
+        theBlazeApplicant.IS_FI_WAIVER = false;
+        }
+      if(theBlazeApplicant.bureauVariables.SCORE is (known and available) and theBlazeApplicant.bureauVariables.SCORE <= 700)then{
+        theBlazeApplicant.IS_FI_WAIVER = false;
+        }
+      if(isAddressVerified=false)then{
+        theBlazeApplicant.IS_FI_WAIVER = false;
+        }
+      if(theBlazeApplicant.termSetInput.fieldInvestigation.isAddressMatching is (known and available) and theBlazeApplicant.termSetInput.fieldInvestigation.isAddressMatching=false)then{
+        theBlazeApplicant.IS_FI_WAIVER = false; 
+        }
+      }
+    }
+  }
+
+//////////////////////////////////
+theBlazeApplicant.FI_CHECK_FOR_CUSTOMER_RELATED = false;
+
+
+    if((at least 1 LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails satisfies(it <> null and
+            it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR = true 
+            and it.accountType <> null and it.accountType is (known and available) and it.accountType = "17" 
+            and it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR"))) 
+       and 
+       (at least 1 AssetDetails in theMessage.input.application.assetDetails satisfies(it <> null and
+            it.assetType <> null and it.assetType is (known and available) and it.onRoadLTV is (known and available) and
+            ((it.assetType = (ignoring case)("SCV" or "ICV" or "LCV") and it.onRoadLTV <= 65) 
+             or (it.assetType = (ignoring case)("MCV" or "HCV") and it.onRoadLTV <= 60))))) then{
+                theBlazeApplicant.FI_CHECK_FOR_CUSTOMER_RELATED = true;
+        }
+    else if(at least 1 LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails satisfies(it <> null and 
+            it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR = true 
+            and it.accountType <> null and it.accountType is (known and available) and it.accountType = "17" 
+            and it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("PTR"))) then{
+                theBlazeApplicant.FI_CHECK_FOR_CUSTOMER_RELATED = false;
+        }
+
+//theBlazeApplicant.MAX_AGE = 0;
+//mon is a real initially 0.0;
+//ageInYear is a integer initially 0;
+//
+//
+//if(theBlazeApplicant.termSetInput.dateOfBirth is (known and available) and theBlazeApplicant.termSetInput.dateOfBirth <> null)then{
+//  mon = (calendar().currentDate().subtractInMonths(calendar().date(theBlazeApplicant.termSetInput.dateOfBirth)).months); 
+//  ageInYear = math().floor(mon/12);
+//}
+//theBlazeApplicant.MAX_AGE = ageInYear;
+
+theBlazeApplicant.IS_RELATION_WITH_APPLICANT= false;
+
+aApplicant is some Applicant;
+aConstitution is a EnumConstitution initially theApplicationVariables.primaryApplicant.termSetInput.constitution;
+aCustomerType is a EnumCustomerType initially theApplicationVariables.primaryApplicant.termSetInput.customerType ;
+aApplicant =theBlazeApplicant.termSetInput;
+
+   if(aCustomerType is (known and available) and aCustomerType = EnumCustomerType.I)then{
+      if(aApplicant.applicantType is (known and available) and aApplicant.applicantType = EnumApplicantType.CO_APPLICANT) then{
+          if(aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+              (aApplicant.relationWithApplicant = (ignoring case)("SPOUSE") or
+              aApplicant.relationWithApplicant = (ignoring case)("DAUGHTER_IN_LAW") or
+              aApplicant.relationWithApplicant = (ignoring case)("GRAND_MOTHER") or
+              (aApplicant.relationWithApplicant = (ignoring case)("SISTER") and
+               aApplicant.maritalStatus is (known and available) and
+               aApplicant.maritalStatus = (ignoring case)("UNMARRIED")) or
+              aApplicant.relationWithApplicant = (ignoring case)("BROTHER") or
+              (aApplicant.relationWithApplicant = (ignoring case)("DAUGHTER") and
+               aApplicant.maritalStatus is (known and available) and
+               aApplicant.maritalStatus = (ignoring case)("UNMARRIED")) or
+              aApplicant.relationWithApplicant = (ignoring case)("SON") or
+              aApplicant.relationWithApplicant = (ignoring case)("MOTHER") or
+              aApplicant.relationWithApplicant = (ignoring case)("FATHER") or
+              aApplicant.relationWithApplicant = (ignoring case)("GRAND_FATHER"))) then {
+              theBlazeApplicant.IS_RELATION_WITH_APPLICANT = true;
+          }
+      }
+  }
+
+else if(aCustomerType is (known and available) and aCustomerType = EnumCustomerType.NI)then{
+      if(aApplicant.applicantType is (known and available) and aApplicant.applicantType = EnumApplicantType.CO_APPLICANT) then{
+                if(aConstitution is (known and available) and
+                    (aConstitution = EnumConstitution.PARTNERSHIP or
+                     aConstitution = EnumConstitution.LIMITED_LIABILITY_PARTNERSHIP) and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    (aApplicant.relationWithApplicant = (ignoring case)("MANAGING_PARTNER") or
+                     aApplicant.relationWithApplicant = (ignoring case)("PARTNER"))) then {
+                       theBlazeApplicant.IS_RELATION_WITH_APPLICANT = true;
+                   }
+
+                else if( aConstitution is (known and available) and
+                    aConstitution = EnumConstitution.PVT_LIMITED_CO and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    (aApplicant.relationWithApplicant = (ignoring case)("MANAGING_DIRECTOR") or
+                     aApplicant.relationWithApplicant = (ignoring case)("CHAIRMAN") or
+                     aApplicant.relationWithApplicant = (ignoring case)("DIRECTOR"))) then {
+                    theBlazeApplicant.IS_RELATION_WITH_APPLICANT = true;
+                }
+
+                else if( aConstitution is (known and available) and
+                    aConstitution = EnumConstitution.PUB_LIMITED_CO and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    (aApplicant.relationWithApplicant = (ignoring case)("MANAGING_DIRECTOR") or
+                     aApplicant.relationWithApplicant = (ignoring case)("CHAIRMAN") or
+                     aApplicant.relationWithApplicant = (ignoring case)("DIRECTOR"))) then {
+                    theBlazeApplicant.IS_RELATION_WITH_APPLICANT = true;
+                }
+
+                else if(aConstitution is (known and available) and
+                    aConstitution = EnumConstitution.HINDU_UNDIVIDED_FAMILY and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    aApplicant.relationWithApplicant = (ignoring case)("KARTA")) then {
+                    theBlazeApplicant.IS_RELATION_WITH_APPLICANT = true;
+                }
+
+                else if(aConstitution is (known and available) and
+                    aConstitution = (EnumConstitution.PUBLIC_TRUST or EnumConstitution.PRIVATE_TRUST) and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    (aApplicant.relationWithApplicant = (ignoring case)("MANAGING_TRUSTEE") or
+                     aApplicant.relationWithApplicant = (ignoring case)("CHAIRMAN"))) then {
+                    theBlazeApplicant.IS_RELATION_WITH_APPLICANT = true;
+                }
+
+                else if(  aConstitution is (known and available) and
+                    aConstitution = EnumConstitution.SOCIETY and
+                    aApplicant.relationWithApplicant <> null and aApplicant.relationWithApplicant is (known and available) and
+                    aApplicant.relationWithApplicant = (ignoring case)("CHAIRMAN")) then {
+                    theBlazeApplicant.IS_RELATION_WITH_APPLICANT = true;
+                }
+            }
+         }
+
+
+check is a boolean initially false;
+theBlazeApplicant.FI_CHECK_CUSTOMER_RELATED  = false;
+
+//handling for product Type NCV
+if(theApplicationVariables.product.productType <> null and theApplicationVariables.product.productType is (known and available) and theApplicationVariables.product.productType =  "NCV")then {
+if(theBlazeApplicant.termSetInput <> null and theBlazeApplicant.termSetInput is (known and available))then{
+  for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null) do{
+     if(it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR = true and it.accountType <> null and it.accountType is (known and available) and it.accountType ="17" and it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = ("ETR" or "GTR"))then{
+               //theBlazeApplicant.FI_CHECK_CUSTOMER_RELATED = true ;   
+      check  = true;
+           }
+     }
+for each AssetDetails in theMessage.input.application.assetDetails such that (it <> null) do{
+   if(it.assetType <> null and it.assetType is (known and available) and it.onRoadLTV is (known and available) and 
+      ((it.assetType = (ignoring case)("SCV" or "ICV" or "LCV") and it.onRoadLTV <=70)  or (it.assetType = (ignoring case)("MCV" or "HCV") and ((it.onRoadLTV <=75 and it.bodyType <> null and it.bodyType = (ignoring case)"chassis") or (it.onRoadLTV <=70 and it.bodyType <> null and it.bodyType = (ignoring case)"fully-built")))))then{
+  if(check = true)then{
+    theBlazeApplicant.FI_CHECK_CUSTOMER_RELATED = true;
+  }
+
+   }
+}
+}
+}
+
+//handling for product Type UCV
+
+if(theApplicationVariables.product.productType <> null and theApplicationVariables.product.productType is (known and available) and theApplicationVariables.product.productType =  "UCV")then {
+if(theBlazeApplicant.termSetInput <> null and theBlazeApplicant.termSetInput is (known and available))then{
+  for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null) do{
+     if(it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR = true and it.accountType <> null and it.accountType is (known and available) and it.accountType ="17" and it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR"))then{
+               //theBlazeApplicant.FI_CHECK_CUSTOMER_RELATED = true ;   
+      check  = true;
+           }
+     }
+for each AssetDetails in theMessage.input.application.assetDetails such that(it <> null) do{
+   if(it.assetType <> null and it.assetType is (known and available) and it.onRoadLTV is (known and available) and 
+      ((it.assetType = (ignoring case)("SCV" or "ICV" or "LCV") and it.onRoadLTV <=65)  or (it.assetType = (ignoring case)("MCV" or "HCV") and ((it.onRoadLTV <=60 and it.bodyType <> null and it.bodyType = (ignoring case)"chassis") or (it.onRoadLTV <=70 and it.bodyType <> null and it.bodyType = (ignoring case)"fully-built")))))then{
+  if(check = true)then{
+    theBlazeApplicant.FI_CHECK_CUSTOMER_RELATED = true;
+  }
+
+   }
+}
+}
+}
+
+if( at least 1 LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails satisfy(it <> null and it.trackRecord = (ignoring case)( "PTR"or "ATR")))then{
+        theBlazeApplicant.FI_CHECK_CUSTOMER_RELATED =  false;
+}
+
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "FI_CHECK_CUSTOMER_RELATED", theBlazeApplicant.FI_CHECK_CUSTOMER_RELATED as a string, "boolean");
+theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_LESSR_9 = 0; 
+
+    if((theBlazeApplicant.termSetInput.applicantType is (known and available) and theBlazeApplicant.termSetInput.applicantType = EnumApplicantType.PRIMARY) or
+      (theBlazeApplicant.termSetInput.applicantType is (known and available) and theBlazeApplicant.termSetInput.applicantType = EnumApplicantType.CO_APPLICANT and
+       theBlazeApplicant.IS_RELATION_WITH_APPLICANT is (known and available) and  theBlazeApplicant.IS_RELATION_WITH_APPLICANT = true)) then{
+            for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it.accountType is (known and available) and it.accountType = (ignoring case)"commercial") do{
+                    theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_LESSR_9 = 0;
+                        if(it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR" or "ATR") and it.noOfEmiPaid is (known and available) and it.noOfEmiPaid < 9) then {
+                            theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_LESSR_9 += it.loanAmount;
+                             }
+                     }
+           }
+
+
+
+theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_PAID_BW_9_12 = 0; 
+
+            for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it.accountType <> null and it.trackRecord <> null and it.accountType is (known and available) and it.accountType="17") do{
+                        if(it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR" or "ATR") and it.noOfEmiPaid is (known and available) and it.noOfEmiPaid >= 9 and it.noOfEmiPaid < 12) then {
+                            theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_PAID_BW_9_12 += it.loanAmount;
+                             }
+                     }
+theBlazeApplicant.TOTAL_TRACK = 0;
+
+for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it is (known and available) and it.trackRecord <> null and it.trackRecord is (known and available))do{
+      if( it.accountType is (known and available) and it.accountType is not null and it.accountType="17"and it.trackRecord <> (ignoring case)("PTR"or "ATR"or "ETR" or "GTR")  )then {
+          theBlazeApplicant.TOTAL_TRACK += 1;
+        }
+}
+
+theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_GRTR_12 = 0;
+
+
+            for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it.accountType is (known and available) and it.accountType is not null and it.accountType = ("17")) do{
+                        if(it.trackRecord <> null and it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR" or "ATR") and it.noOfEmiPaid is (known and available) and it.noOfEmiPaid>=12) then {
+                            theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_GRTR_12 += it.loanAmount;
+                             }
+                     }
+//---------
+
+
+theBlazeApplicant.IS_DPD_30P_L12M=false;  
+
+for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails do{
+//checking accountList is received in request or not
+if(it is not null and it is (known and available))then
+{      
+//---------------------------------------------------- Function FN_BureauAccountVariables_updatedPaymentHistory starts------------------------------------------------------------------------------//
+if(true )then{
+theBlazeApplicant.updatedPaymentHistory=an array of integer;
+//BureauAccountVariables.updatedPaymentHistoryWithSV=an array of integer;
+  paymentHist is a string initially "";
+  length is an integer initially 0;
+  if(it.paymentHistory1 is not null and it.paymentHistory2 is not null)then
+  {
+    paymentHist = it.paymentHistory1.concat(it.paymentHistory2);
+  }
+  else
+  {
+    if(it.paymentHistory1 is not null)then
+    {
+      paymentHist = it.paymentHistory1;
+    }
+    if(it.paymentHistory2 is not null)then
+    {
+      paymentHist = it.paymentHistory2;
+    }
+  }
+  strArray is some fixed array of string;
+  strArray=paymentHist.split("(?<=\\G.{3})");
+  monthCount  is an integer initially 0;
+  while(monthCount<=math().min(35,strArray.count-1))do
+  {
+    dpdStr is an string initially strArray[monthCount];
+    dpdStrInt is an integer initially 0;
+    dpdStrSV is an integer initially 0;
+    if(dpdStr="STD")then
+    {
+      dpdStrInt=0;
+      dpdStrSV=-99;
+    }
+    if(dpdStr=("XXX" or "0XX" or "00X"))then
+    {
+      dpdStrInt=0;
+      dpdStrSV=-9;
+    }
+    if(dpdStr="SUB")then
+    {
+      dpdStrInt=91;
+      dpdStrSV=-9999;
+    }
+    if(dpdStr="DBT")then
+    {
+      dpdStrInt=91;
+      dpdStrSV=-99999;
+    }
+    if(dpdStr="LSS")then
+    {
+      dpdStrInt=181;
+      dpdStrSV=-999999;
+    }
+    if(dpdStr="SMA")then
+    {
+      dpdStrInt=31;
+      dpdStrSV=-999;
+    }
+    if(dpdStr <>("XXX" and "SUB" and "DBT" and "LSS" and "SMA" and "STD"))then
+    {
+          if(dpdStr is not equal to "" and dpdStr is not equal to null)then
+            {
+              dpdStrInt=portable().toInteger(dpdStr);
+        dpdStrSV=portable().toInteger(dpdStr);
+            }
+    }
+    //appending dpdStrInt in updatedpaymenthistory
+    theBlazeApplicant.updatedPaymentHistory.append(dpdStrInt);
+    monthCount=monthCount+1;
+  }
+}
+//---------------------------------------------------- Function Ends-------------------------------------------------------------------------------------------------------------------------------//
+  dpdCount is an integer initially 0;
+monthCount is an integer;
+        monthDiff1 is an real;
+        count2 is a integer initially 0;
+        count2 = theBlazeApplicant.updatedPaymentHistory.count;
+        monthCount=0;
+BureauReportDate is a date initially calendar().date(theBlazeApplicant.termSetInput.bureauResponse.cibilResponse.header.dateProceed, "ddMMyyyy"); 
+
+    if(it.dateClosed <> null and it.dateClosed is (known and available) and it.dateClosed <>"")then{
+    monthDiff1=BureauReportDate.subtractInDays(calendar().date(it.dateClosed,"ddMMyyyy")).days/30.5;
+      for each integer in theBlazeApplicant.updatedPaymentHistory such that(monthCount < math().min(12 - monthDiff1, count-1))
+                do{
+                 if(it>=30)then
+                  {
+                    theBlazeApplicant.IS_DPD_30P_L12M = true;
+                  }
+                monthCount = monthCount  + 1;
+              }
+    }
+
+
+
+}
+}
+//---------------------------------------------------- Function Ends-------------------------------------------------------------------------------------------------------------------------------//
+
+//-----
+theBlazeApplicant.EXEMPTION_WITH_IN_GEO_LIMIT = false;
+condition4 is a boolean initially true;
+condition1 is a boolean initially false;
+condition2 is a boolean initially false;
+condition3 is a boolean initially false;
+if( (theMessage.input.application.applicationInfo.channelId <> null and theMessage.input.application.applicationInfo.channelId is (known and available) and theMessage.input.application.applicationInfo.channelId = (ignoring case)"Dealer Driven channel") and (theMessage.application.product.productType <> null and theMessage.application.product.productType is (known and available)  and theMessage.application.product.productType = (ignoring case )"NCV"))then{
+  condition1 = true;
+}
+for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (it <> null and it.trackRecord <> null and it.financierName <> null) do{
+      if(it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR") and it.financierName is (known and available) and 
+      it.financierName=(ignoring case)("TMFL" or "TMFSL" or "TCL") and it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR= true and 
+      it.dateClosed as a string <> null and  it.dateClosed as a string <>"" and 
+      it.dateClosed as a string <>"" and (calendar().currentDate().subtractInMonths(calendar().date(it.dateClosed,"ddMMyyyy")).months <= 12) and
+      (it.overdueAmount as a string = null or it.overdueAmount =0) and theBlazeApplicant.IS_DPD_30P_L12M = false) then{
+                  condition2 = true;
+        }
+        if(it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ETR" or "GTR") and it.toBeConsideredForRTR is (known and available) and it.toBeConsideredForRTR = true and it.noOfEmiPaid is (known and available) and it.noOfEmiPaid >= 12 and it.financierName is (known and available) and it.financierName = (ignoring case)("TMFL" or "TMFSL" or "TCL") and (it.dateClosed as a string = null or it.dateClosed as a string =""))then{
+           condition3 = true;
+         }
+          if(it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ATR" or "PTR")) then {
+              condition4 = false;
+           }
+    }
+
+if(condition4 = true and (condition2 = true or condition3 = true))then{
+  theBlazeApplicant.EXEMPTION_WITH_IN_GEO_LIMIT = true;
+}
+if(condition1 = true )then{
+  theBlazeApplicant.EXEMPTION_WITH_IN_GEO_LIMIT = true;
+}
+
+//////////////////////////////////////////////////////
+theBlazeApplicant.DEDUPE_OUTCOME = false;
+theBlazeApplicant.WRITEOFF_NOTIFICATION="";
+isSCV is a boolean initially true;
+isILCV is a boolean initially true;
+isMHCV is a boolean initially true;
+
+
+for each PosidexData in theBlazeApplicant.termSetInput.posidexData such that(it<>null) do{
+  if((at least 1 LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails satisfies(it.writeOffClearanceStatus is not null and it.writeOffClearanceStatus is (known and available) and it.writeOffClearanceStatus is (known and available) and it.writeOffClearanceStatus = (ignoring case)"Cleared")) and (it.dedupeAdditionalDetails is (known and available) and it.dedupeAdditionalDetails is not null))then{ 
+     if(it.dedupeAdditionalDetails.dedupeWrtOffMatchPercent is (known and available) and it.dedupeAdditionalDetails.dedupeWrtOffMatchPercent as a string is not null and it.dedupeAdditionalDetails.dedupeWrtOffMatchPercent = 100 and it.dedupeAdditionalDetails.validationEndDate is (known and available) and it.dedupeAdditionalDetails.validationEndDate as a string is not null and it.dedupeAdditionalDetails.validationEndDate is (known and available) and ((calendar().currentDate().subtractInMonths(calendar().date(it.dedupeAdditionalDetails.validationEndDate)).months)/12) >= 5) then{          
+
+     if(at most 0 LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails satisfies(it.trackRecord is (known and available) and it.trackRecord = (ignoring case)("ATR" or "PTR")))then{
+
+     if(((at least 1 LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails satisfies((it.trackRecord = (ignoring case)("ETR" or "GTR") and (it.dateClosed as a string = null or it.dateClosed as a string ="")) or (it.dateClosed as a string <> null and it.dateClosed as a string <>"" and
+      (((calendar().currentDate().subtractInMonths(calendar().date(it.dateClosed,"ddMMyyyy")).months) / 12) < 5)))) or theBlazeApplicant.bureauVariables.SCORE >= 700) or 
+       ((theBlazeApplicant.termSetInput.companyDetails.cmrRanking = ("1") as a integer) or (theBlazeApplicant.termSetInput.companyDetails.cmrRanking =  "2"as a integer) or  (theBlazeApplicant.termSetInput.companyDetails.cmrRanking = ("3") as a integer)))then{      
+
+           if((it.dedupeAdditionalDetails.techWoff is (known and available) and it.dedupeAdditionalDetails.techWoff is not null and it.dedupeAdditionalDetails.techWoff = "YES") or (it.dedupeAdditionalDetails.DOdcWaiverNew is (known and available) and it.dedupeAdditionalDetails.DOdcWaiverNew is not null and it.dedupeAdditionalDetails.DOdcWaiverNew = "NO"))then{
+
+           if(at least 1 AssetDetails in theMessage.input.application.assetDetails such that(it<>null) satisfies(it.assetType = "SCV"))then{
+            if(it.dedupeAdditionalDetails is (known and available) and it.dedupeAdditionalDetails is not null and it.dedupeAdditionalDetails.wrtOffAmount as a string <> null and it.dedupeAdditionalDetails.wrtOffAmount is (known and available) and it.dedupeAdditionalDetails.wrtOffAmount > 10000)then{
+             isSCV = false;
+             }
+           }  
+           if(at least 1 AssetDetails in theMessage.input.application.assetDetails such that(it<>null) satisfies(it.assetType = (ignoring case)("ICV" or "LCV")))then{
+           if(it.dedupeAdditionalDetails.wrtOffAmount as a string is not null and it.dedupeAdditionalDetails.wrtOffAmount is (known and available) and it.dedupeAdditionalDetails.wrtOffAmount > 12500)then{
+            isILCV = false;
+             }
+           }
+          if(at least 1 AssetDetails in theMessage.input.application.assetDetails such that(it<>null) satisfies(it.assetType = (ignoring case)("MCV" or "HCV")))then{
+           if(it.dedupeAdditionalDetails.wrtOffAmount as a string <> null and it.dedupeAdditionalDetails.wrtOffAmount is (known and available) and it.dedupeAdditionalDetails.wrtOffAmount > 25000)then{
+            isMHCV = false;
+            }
+           }
+        if(isSCV=true and isILCV = true and isMHCV = true)then{
+         theBlazeApplicant.DEDUPE_OUTCOME = true;
+        }
+      }
+       }
+    }    
+    }         
+    }
+    }
+if(theBlazeApplicant.DEDUPE_OUTCOME = true)then{
+theBlazeApplicant.WRITEOFF_NOTIFICATION = "WRITEOFF NORMS MET";
+}
+else{
+  theBlazeApplicant.WRITEOFF_NOTIFICATION = "WRITEOFF NORMS NOT MET";  
+}
+
+
+//////////////////////////////////////////////////////
+
+theBlazeApplicant.DEDUPE_PROVISION = false;
+theBlazeApplicant.PROVISION_NOTIFICATION="";
+isSCV1 is a boolean initially true;
+isILCV1 is a boolean initially true;
+isMHCV1 is a boolean initially true;
+
+//for each BT_ApplicantVariables in theApplicationVariables.applicants do{
+   for each PosidexData in theBlazeApplicant.termSetInput.posidexData such that(it<>null and it.dedupeAdditionalDetails is (known and available) and it.dedupeAdditionalDetails is not null) do{
+   if(it.dedupeAdditionalDetails.dedupe100ProvMatchPercent is (known and available) and it.dedupeAdditionalDetails.dedupe100ProvMatchPercent as a string is not null and it.dedupeAdditionalDetails.dedupe100ProvMatchPercent = 100 and it.dedupeAdditionalDetails.validationEndDate is (known and available) and it.dedupeAdditionalDetails.validationEndDate as a string <> null and
+
+     (((calendar().currentDate().subtractInMonths(calendar().date(it.dedupeAdditionalDetails.validationEndDate)).months)/12) >= 5) and
+
+     (((at least 1 LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails satisfies((it.trackRecord = (ignoring case)("ETR" or "GTR") and (it.dateClosed as a string = null or it.dateClosed as a string = "")) or (it.dateClosed as a string <> null and it.dateClosed as a string <>"" and 
+     (((calendar().currentDate().subtractInMonths(calendar().date(it.dateClosed,"ddMMyyyy")).months) / 12) < 5)))) or theBureauVariables.accountVariables.CIBIL_SCORE >= 700) or ((theBlazeApplicant.termSetInput.companyDetails.cmrRanking = ("1") as a integer) or (theBlazeApplicant.termSetInput.companyDetails.cmrRanking =  "2"as a integer) or  (theBlazeApplicant.termSetInput.companyDetails.cmrRanking = ("3") as a integer))) or
+
+   (it.dedupeAdditionalDetails.validationEndDate is (known and available) and it.dedupeAdditionalDetails.validationEndDate as a string is not null and ((calendar().currentDate().subtractInMonths(calendar().date(it.dedupeAdditionalDetails.validationEndDate)).months) <= 12) and it.dedupeAdditionalDetails.dedupeMaxProvDate1Y is (known and available) and it.dedupeAdditionalDetails.dedupeMaxProvDate1Y as a string is not null and
+   ((calendar().currentDate().subtractInMonths(calendar().date(it.dedupeAdditionalDetails.dedupeMaxProvDate1Y,"ddMMyyyy")).months) <= 12))) then {
+
+      if(at least 1 AssetDetails in theMessage.input.application.assetDetails such that(it<>null) satisfies(it.assetType is (known and available) and it.assetType is not null and it.assetType = "SCV"))then{
+       if(it.dedupeAdditionalDetails.provisionAmount as a string is not null and it.dedupeAdditionalDetails.provisionAmount is (known and available) and it.dedupeAdditionalDetails.provisionAmount > 10000)then{
+        isSCV1 = false;
+      }
+      }  
+      if(at least 1 AssetDetails in theMessage.input.application.assetDetails such that(it<>null) satisfies(it.assetType is (known and available) and it.assetType is not null and it.assetType = (ignoring case)("ICV" or "LCV")))then{
+     if(it.dedupeAdditionalDetails.provisionAmount as a string is not null and it.dedupeAdditionalDetails.provisionAmount is (known and available) and it.dedupeAdditionalDetails.provisionAmount > 12500)then{
+        isILCV1 = false;
+     }
+       }
+      if(at least 1 AssetDetails in theMessage.input.application.assetDetails such that(it<>null) satisfies(it.assetType is (known and available) and it.assetType is not null and it.assetType = (ignoring case)("MCV" or "HCV")))then{
+       if(it.dedupeAdditionalDetails.provisionAmount as a string is not null and it.dedupeAdditionalDetails.provisionAmount is (known and available) and it.dedupeAdditionalDetails.provisionAmount > 25000)then{
+      isMHCV1 = false;
+       }
+      }
+     if(isSCV1=true and isILCV1 = true and isMHCV1 = true)then{
+      theBlazeApplicant.DEDUPE_PROVISION = true;
+     }
+  }
+   }
+if(theBlazeApplicant.DEDUPE_PROVISION = true)then{
+   theBlazeApplicant.PROVISION_NOTIFICATION = "PROVISION NORMS MET";
+}
+else{
+  theBlazeApplicant.PROVISION_NOTIFICATION = "PROVISION NORMS NOT MET";  
+}
+
+
+// ----------------------------------------------------------------------- No Of Emi paid bts--------------------------------------------------------------------------------------------------------
+theBlazeApplicant.IS_NO_OF_EMIPAID_BTW_9_TO_12=false;
+theBlazeApplicant.IS_NO_OF_EMIPAID_SMA_THEN_9=false;
+theBlazeApplicant.IS_NO_OF_EMIPAID_BTW_9_TO_18=false;
+
+
+
+for each LiabilitiesDetails in theBlazeApplicant.termSetInput.liabilityDetails such that (
+   it.accountType is not  null and it.accountType is (known and available ) and
+it.financierName is not  null and it.financierName is (known and available ) and 
+it.noOfEmiPaid is (known and available) and 
+it.accountType="17" and it.financierName is equal to (ignoring case) ("TMFL" or "TMFSL"or "TCL")) do {
+if(it.noOfEmiPaid<9 and theBlazeApplicant.IS_NO_OF_EMIPAID_SMA_THEN_9=false ) then {
+   theBlazeApplicant.IS_NO_OF_EMIPAID_SMA_THEN_9=true;
+}
+if((9<=it.noOfEmiPaid and it.noOfEmiPaid<12) and theBlazeApplicant.IS_NO_OF_EMIPAID_BTW_9_TO_12=false) then {
+   theBlazeApplicant.IS_NO_OF_EMIPAID_BTW_9_TO_12=true;
+}
+  if((9<=it.noOfEmiPaid and it.noOfEmiPaid<18 )and theBlazeApplicant.IS_NO_OF_EMIPAID_BTW_9_TO_18=false) then {
+   theBlazeApplicant.IS_NO_OF_EMIPAID_BTW_9_TO_18=true;
+}
+
+}
+
+
+
+
+
+theBlazeApplicant.CAT1COUNT = 0;
+theBlazeApplicant.CAT2COUNT = 0;
+
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "CAT1COUNT",theBlazeApplicant.CAT1COUNT as a string, "integer");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "CAT2COUNT",theBlazeApplicant.CAT2COUNT as a string, "integer");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_NO_OF_EMIPAID_SMA_THEN_9",theBlazeApplicant.IS_NO_OF_EMIPAID_SMA_THEN_9 as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_NO_OF_EMIPAID_BTW_9_TO_12",theBlazeApplicant.IS_NO_OF_EMIPAID_BTW_9_TO_12 as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_NO_OF_EMIPAID_BTW_9_TO_18",theBlazeApplicant.IS_NO_OF_EMIPAID_BTW_9_TO_18 as a string, "boolean");
+// ----------------------------------------------------------------------- No Of Emi paid bts--------------------------------------------------------------------------------------------------------
+ 
+
+
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "WRITEOFF_NOTIFICATION",theBlazeApplicant.WRITEOFF_NOTIFICATION as a string, "string");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "PROVISION_NOTIFICATION",theBlazeApplicant.PROVISION_NOTIFICATION as a string, "string");
+
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_DPD_30P_L12M",theBlazeApplicant.IS_DPD_30P_L12M as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "DEDUPE_OUTCOME",theBlazeApplicant.DEDUPE_OUTCOME as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "DEDUPE_PROVISION",theBlazeApplicant.DEDUPE_PROVISION as a string, "boolean");
+
+
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "condition1",condition1 as a string, "string");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "condition2",condition2 as a string, "string");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "condition3",condition3 as a string, "string");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "condition4",condition4 as a string, "string");
+
+
+
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "EXEMPTION_WITH_IN_GEO_LIMIT",theBlazeApplicant.EXEMPTION_WITH_IN_GEO_LIMIT as a string, "string");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "FI_NOTIFICATION",theBlazeApplicant.FI_NOTIFICATION as a string, "string");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "FI_CUSTOMER_TRACK_CHECK",theBlazeApplicant.FI_CUSTOMER_TRACK_CHECK as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "APPLICANT_STATE",theBlazeApplicant.APPLICANT_STATE as a string, "string");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "TOTAL_TRACK_OTHER_THAN_PTR",theBlazeApplicant.TOTAL_TRACK_OTHER_THAN_PTR as a string, "integer");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_OVERDUE_NIL_WITHOUT_PTR",theBlazeApplicant.IS_OVERDUE_NIL_WITHOUT_PTR as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "TOTAL_TRACK_PTR",theBlazeApplicant.TOTAL_TRACK_PTR as a string, "integer");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_VALID_TRACK",theBlazeApplicant.IS_VALID_TRACK as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_OVERDUE_NIL_WITH_PTR",theBlazeApplicant.IS_OVERDUE_NIL_WITH_PTR as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_FI_WAIVER",theBlazeApplicant.IS_FI_WAIVER as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "FI_CHECK_FOR_CUSTOMER_RELATED",theBlazeApplicant.FI_CHECK_FOR_CUSTOMER_RELATED as a string, "boolean");
+//FN_AppendApplicantCalcVariables(theBlazeApplicant, "MAX_AGE",theBlazeApplicant.MAX_AGE as a string, "integer");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "IS_RELATION_WITH_APPLICANT",theBlazeApplicant.IS_RELATION_WITH_APPLICANT as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "FI_CHECK_CUSTOMER_RELATED",theBlazeApplicant.FI_CHECK_CUSTOMER_RELATED as a string, "boolean");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "LOAN_AMOUNT_WITH_EMI_LESSR_9",theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_LESSR_9 as a string, "real");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "LOAN_AMOUNT_WITH_EMI_PAID_BW_9_12",theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_PAID_BW_9_12 as a string, "real");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "TOTAL_TRACK",theBlazeApplicant.TOTAL_TRACK as a string, "integer");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "LOAN_AMOUNT_WITH_EMI_GRTR_12",theBlazeApplicant.LOAN_AMOUNT_WITH_EMI_GRTR_12 as a string, "real");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "SALES_RETIO",theBlazeApplicant.SALES_RETIO as a string, "real");
+FN_AppendApplicantCalcVariables(theBlazeApplicant, "CASH_PROFIT",theBlazeApplicant.CASH_PROFIT as a string, "real");
+
+FN_AppendApplicantCalcVariables(theBlazeApplicant,  "CL_CUR_YR_TOTALNETWORTH", theBlazeApplicant.CL_CUR_YR_TOTALNETWORTH as a string, "real");
+        		FN_AppendApplicantCalcVariables(theBlazeApplicant,  "CL_CUR_YR_CREDIT_DAYS", theBlazeApplicant.CL_CUR_YR_CREDIT_DAYS as a string, "integer");
+        		FN_AppendApplicantCalcVariables(theBlazeApplicant,  "CL_CUR_YR_CURRENTRATIO", theBlazeApplicant.CL_CUR_YR_CURRENTRATIO as a string, "real");
+        		FN_AppendApplicantCalcVariables(theBlazeApplicant,  "CL_CUR_YR_DEBTOR_DAYS", theBlazeApplicant.CL_CUR_YR_DEBTOR_DAYS as a string, "real");
+        	 
+        		FN_AppendApplicantCalcVariables(theBlazeApplicant,  "CL_CUR_YR_DE", theBlazeApplicant.CL_CUR_YR_DE as a string, "real");
+        		FN_AppendApplicantCalcVariables(theBlazeApplicant,  "CL_CUR_YR_DSCR_RATIO", theBlazeApplicant.CL_CUR_YR_DSCR_RATIO as a string, "real");
+if(theBlazeApplicant.termSetInput.applicantType is (known and available) and theBlazeApplicant.termSetInput.applicantType as a string <> null and 
+   theBlazeApplicant.termSetInput.applicantType = EnumApplicantType.PRIMARY)then{
+  theApplicationVariables.primaryApplicant=theBlazeApplicant;
+  theApplicationVariables.primaryApplicant.termSetInput = theBlazeApplicant.termSetInput;
+}]]></value>
+ </instance>
+ <instance ref='CommentsVH'>
+  <value></value>
+ </instance>
+ <instance ref='FunctionParametersVH'>
+  <instance-list ref='ParametersVH'>
+   <item template='DRNZKQyw5rcjBd4Yxo6FN649lWN.template1' id='8XGfth'>
+    <instance ref='ParameterNameVH'>
+     <value>theBlazeApplicant</value>
+    </instance>
+    <instance ref='ParameterTypeVH'>
+     <value>BT_ApplicantVariables</value>
+    </instance>
+   </item>
+  </instance-list>
+ </instance>
+</instantiation>

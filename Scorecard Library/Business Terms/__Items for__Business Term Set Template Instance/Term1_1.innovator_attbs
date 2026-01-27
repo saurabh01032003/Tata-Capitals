@@ -1,0 +1,19 @@
+#Extended attributes for Innovator file-based repository (directory: 'Term1_1')
+#Fri Dec 19 16:50:16 IST 2025
+contentType=Instance
+guid=AdCuje7rlqOazDsP2r5bDuJD181
+innovatorDisplayName=Term1
+innovatorItemCreationId=admin
+innovatorLastModifiedUser=admin
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+isSeparateStoredSubInstance=true
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Business Term
+target=SRL
+type=SRL Project Items

@@ -1,0 +1,18 @@
+#Extended attributes for Innovator file-based repository (directory: 'RS_School_Funding_Financial_Norms')
+#Wed Dec 17 18:04:00 IST 2025
+contentType=Instance
+guid=5mwmWQYWpGY6rc6Ptryygl2glCz
+innovatorDisplayName=RS_School_Funding_Financial_Norms
+innovatorTemplateRef=QzixEYa1EHH8Jr6Fk8nhguBcZtu
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Test\ Case=
+managementProperty.Test\ Role=None
+subType=None
+target=SRL
+type=SRL Ruleset

@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'Generic Decision Flow Template')
+#Mon Dec 01 10:40:50 IST 2025
+isGenericDecisionFlow=true
+innovatorDisplayName=Generic Decision Flow Template
+type=Ruleflow
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=5nrT9calkTxODnluALdD788RpOy
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Template

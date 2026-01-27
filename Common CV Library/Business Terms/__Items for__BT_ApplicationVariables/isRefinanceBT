@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='B8FTAiAVdzrT11PWeyGspvHqBz3' name='isRefinanceBT'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>isRefinanceBT</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>boolean</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template3' id='PBazRp'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value><![CDATA[theApplicationVariables.isRefinanceBT=false;
+aliabilityDetails is some fixed array of LiabilitiesDetails;
+for each BT_ApplicantVariables in theApplicationVariables.applicants do {
+ aliabilityDetails=it.termSetInput.liabilityDetails;
+   if(at least 1 LiabilitiesDetails in aliabilityDetails satisfy (it.financierName is (known and available) and it.financierName<> null and financierName<>("TMFL" and "TMFSL" and  "TCL") and it.toBeConsideredForBTOrBTTopUp is (known and available) and  it.toBeConsideredForBTOrBTTopUp=true  
+     and it.noOfEmiPaid is (known and available)  and it.trackRecord is not null and it.noOfEmiPaid>=12 and it.trackRecord is (known and available) 
+     and it.trackRecord is equal to ("ETR"or"GTR"or "ATR") )) then {
+     theApplicationVariables.isRefinanceBT=true;
+   } //theApplicationVariables.applicants[0].termSetInput
+  if(   theApplicationVariables.isRefinanceBT=false and at least 1 LiabilitiesDetails in aliabilityDetails satisfy (it.toBeConsideredForBTOrBTTopUp is (known and available) and  it.toBeConsideredForBTOrBTTopUp=true and it.noOfEmiPaid is (known and available) and(it.noOfEmiPaid >6 and it.noOfEmiPaid<12) and it.trackRecord is not null and it.trackRecord is (known and available) 
+     and it.trackRecord  is equal to ("ETR"or"GTR"or "ATR") and it.principalOutstanding <= theApplicationVariables.product.requestedLoanAmount and 
+     (it.dateClosed is null or (it.dateClosed is not null and
+                             (calendar().currentDate().subtractInMonths(it.dateOpenedOrDisbursed as a date)).months <= 24) ) )) then {
+          theApplicationVariables.isRefinanceBT=true;
+     }
+}
+FN_AppendApplicationCalcVariables("isRefinanceBT", "boolean", theApplicationVariables.isRefinanceBT  as a string);
+]]></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5' id='iLsIYZ'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>UGBSfQMkAuQNM967Q8wfeTHBl7Z.template5</value>
+  </instance>
+ </instance>
+ <instance-list ref='decisionServiceVH'>
+  <item template='B8FTAiAVdzrT11PWeyGspvHqBz3.template10' id='5sxFNu'>
+   <value>DS_UCV</value>
+  </item>
+ </instance-list>
+</instantiation>

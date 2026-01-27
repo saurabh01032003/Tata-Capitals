@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'SPLNALAGAR_LTV')
+#Wed Jan 21 18:00:14 IST 2026
+contentType=Instance
+guid=44y3eDwNI4aKjAeX2mM0a8ILqQk
+innovatorDisplayName=DTAB_SPLNALAGAR_LTV
+innovatorTemplateRef=WPSyhvrmI2UzqkhstFLV9LnSbLc
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.filterVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Source\ Reference.repositoryAccessVH=
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.versionVH=
+subType=Decision Table
+target=SRL
+type=SRL Ruleset

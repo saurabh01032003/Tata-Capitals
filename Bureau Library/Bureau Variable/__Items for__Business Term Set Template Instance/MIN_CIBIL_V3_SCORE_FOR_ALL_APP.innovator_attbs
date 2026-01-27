@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'MIN_CIBIL_V3_SCORE_FOR_ALL_APP')
+#Wed Dec 24 16:46:00 IST 2025
+innovatorTemplateRef=WykjOq8kR7BSY43ddgvBan5WMen
+innovatorDisplayName=MIN_CIBIL_V3_SCORE_FOR_ALL_APP
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=QUIrmGoofa27y2GuTDOVQj1SswS
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

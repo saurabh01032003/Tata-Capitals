@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<instantiation xmlns='http://www.blazesoft.com/instantiation' template='WykjOq8kR7BSY43ddgvBan5WMen' name='IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER'>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='1VBfZr8g32Q2FnSWcWO9txQWwEE' name='Instance' id='Instance'>
+ </instantiation>
+ <instantiation xmlns='http://www.blazesoft.com/instantiation' template='18uqQPJXnTmKrAiLEOVcQMUAFmD' name='Entry' id='Entry'>
+  <instance ref='Source Reference'>
+   <instance ref='value'>
+    <instance ref='locationVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryNameVH'>
+     <value></value>
+    </instance>
+    <instance ref='versionVH'>
+     <value></value>
+    </instance>
+    <instance ref='filterVH'>
+     <value></value>
+    </instance>
+    <instance ref='releaseDateVH'>
+     <value></value>
+    </instance>
+    <instance ref='repositoryAccessVH'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Predictive Model Type'>
+   <instance ref='value'>
+    <value>NotApplicable</value>
+   </instance>
+  </instance>
+ </instantiation>
+ <instance ref='nameVH'>
+  <value>IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER</value>
+ </instance>
+ <instance ref='typeVH'>
+  <value>string</value>
+ </instance>
+ <instance ref='descriptionVH'>
+  <value></value>
+ </instance>
+ <instance ref='termPropertyVH'>
+  <instance ref='propertyTypeArg'>
+   <instance ref='classname'>
+    <value>boolean</value>
+   </instance>
+   <instance-selection ref='fixedArray'>
+    <item template='WykjOq8kR7BSY43ddgvBan5WMen.template3' id='LLDmLd'>
+    </item>
+   </instance-selection>
+  </instance>
+ </instance>
+ <instance ref='isNeededEventRuleVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+  </instance>
+  <instance ref='calculationVH'>
+   <value></value>
+  </instance>
+ </instance>
+ <instance ref='constraintContainerVH'>
+  <instance-selection ref='constraintVH'>
+   <item template='EIpBh1CyvkPLO1nvoMj7XsFEO1S.template5' id='E6qdd9'>
+    <instance ref='fromVH'>
+     <value></value>
+    </instance>
+    <instance ref='toVH'>
+     <value></value>
+    </instance>
+    <instance ref='constraintNameVH'>
+     <value>Range</value>
+    </instance>
+    <instance ref='constraintEntriesVH'>
+    </instance>
+   </item>
+  </instance-selection>
+  <instance ref='termTypeConstraintTemplateAssocVH'>
+   <value>EIpBh1CyvkPLO1nvoMj7XsFEO1S.template5</value>
+  </instance>
+ </instance>
+ <instance ref='variableComputationVH'>
+  <instance ref='__ENTITY_PROPERTIES__VH__'>
+   <instance ref='Test Role'>
+    <instance ref='value'>
+     <value>None</value>
+    </instance>
+   </instance>
+   <instance ref='Test Case'>
+    <instance ref='value'>
+     <value></value>
+    </instance>
+   </instance>
+  </instance>
+  <instance ref='Value Holder1'>
+   <value><![CDATA[BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = false;
+
+if(AccountList is not null and AccountList is (known and available))then
+{
+  if(AccountList.writtenOffAndSettledStatus = ("02" or "04" or "06" or "08" or "13")) then
+  {
+    BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+  }
+  if(AccountList.suitFiledOrWilfulDefault = ("01" or "03")) then 
+      {
+           BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+      }
+}
+
+paymentHistory is an string initially "";
+start is an integer;
+end is an integer;
+paymentHistoryLength is an integer;
+monthCount is a integer initially 1;
+
+if(AccountList.paymentHistoryStartDate <> null and AccountList.paymentHistoryStartDate <> "" ) then
+{
+  if(AccountList.paymentHistory1 is not null) then
+  {
+    paymentHistory = AccountList.paymentHistory1;
+  }
+  else if (AccountList.paymentHistory2 is not null) then
+  {
+    paymentHistory = AccountList.paymentHistory1.concat(AccountList.paymentHistory2);
+  }
+
+  paymentHistoryLength = math().round(paymentHistory.length()/3);
+
+  start = 0;
+  end = start + 3;
+
+  while(start >= 0 and (monthCount <= paymentHistoryLength)) do
+  {
+    dpdStr is a string;
+    dpdStr = paymentHistory.substring(start, end);
+
+    if(dpdStr = "LSS")then
+    {
+      BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+    }
+
+    if(dpdStr = ("XXX" or "0XX" or "00X"))then
+    {
+      BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+    }
+
+    if(dpdStr = "SUB") then
+    {
+      BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+    }
+
+    if(dpdStr = "DBT")then
+    {
+      BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+    }
+
+    if(dpdStr = "SMA2")then
+    {
+      BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+    }
+
+    if(dpdStr = "SM2")then
+    {
+      BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+    }
+
+    if(dpdStr = "SMA")then
+    {
+      BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+    }
+
+    monthCount = monthCount + 1;
+    start = end;
+    end = start + 3;
+  }
+}
+
+if(BureauAccountVariables.DPD_60P_L12M > 0)then
+{
+  BureauAccountVariables.IS_CONCERNED_MATCH_WITHOUT_WILFUL_DEFAULTER = true;
+} ]]></value>
+  </instance>
+  <instance ref='VH1'>
+  </instance>
+ </instance>
+ <instance-list ref='Value Holder1'>
+  <item template='WykjOq8kR7BSY43ddgvBan5WMen.template12' id='3EQ5z2'>
+   <value>ALL</value>
+  </item>
+ </instance-list>
+</instantiation>

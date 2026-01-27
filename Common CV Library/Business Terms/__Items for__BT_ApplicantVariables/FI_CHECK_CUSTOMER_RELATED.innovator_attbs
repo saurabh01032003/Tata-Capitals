@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'FI_CHECK_CUSTOMER_RELATED')
+#Mon Dec 22 19:03:40 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=FI_CHECK_CUSTOMER_RELATED
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=ARDGhdrsqtgS7rInqPMobkjJ5mJ
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

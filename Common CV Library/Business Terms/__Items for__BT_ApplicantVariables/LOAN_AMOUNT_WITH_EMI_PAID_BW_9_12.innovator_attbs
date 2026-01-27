@@ -1,0 +1,17 @@
+#Extended attributes for Innovator file-based repository (directory: 'LOAN_AMOUNT_WITH_EMI_PAID_BW_9_12')
+#Tue Dec 23 11:09:02 IST 2025
+innovatorTemplateRef=B8FTAiAVdzrT11PWeyGspvHqBz3
+innovatorDisplayName=LOAN_AMOUNT_WITH_EMI_PAID_BW_9_12
+type=SRL Project Items
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+managementProperty.Predictive\ Model\ Type=NotApplicable
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=NwWOsgZFmEldLh2ZvEMKtadVscT
+subType=Business Term
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
+isSeparateStoredSubInstance=true

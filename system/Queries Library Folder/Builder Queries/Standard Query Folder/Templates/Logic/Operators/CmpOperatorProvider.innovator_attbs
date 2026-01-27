@@ -1,0 +1,14 @@
+#Extended attributes for Innovator file-based repository (directory: 'CmpOperatorProvider')
+#Mon Dec 01 10:40:48 IST 2025
+innovatorDisplayName=CmpOperatorProvider
+type=Type Operator
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=L3CLAFM6T4pO9IDP0RyHB69V8dA
+subType=None
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Provider

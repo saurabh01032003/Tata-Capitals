@@ -1,0 +1,16 @@
+#Extended attributes for Innovator file-based repository (directory: 'DTAB_ACE_PRO_BOOSTER_LTV')
+#Wed Jan 07 18:51:21 IST 2026
+innovatorTemplateRef=WPSyhvrmI2UzqkhstFLV9LnSbLc
+innovatorDisplayName=DTAB_ACE_PRO_BOOSTER_LTV
+type=SRL Ruleset
+managementProperty.Source\ Reference.versionVH=
+managementProperty.Source\ Reference.locationVH=
+managementProperty.Source\ Reference.releaseDateVH=
+target=SRL
+managementProperty.Predictive\ Model\ Type=NotApplicable
+managementProperty.Source\ Reference.repositoryNameVH=
+managementProperty.Source\ Reference.filterVH=
+guid=QmVBXdZLYNtzHfLEkLwaWGb4V9h
+subType=Decision Table
+managementProperty.Source\ Reference.repositoryAccessVH=
+contentType=Instance
