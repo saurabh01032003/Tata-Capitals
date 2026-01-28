@@ -2137,7 +2137,10 @@
       <value>All_Entities1</value>
      </instance>
      <instance-selection ref='binding'>
-      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='ExNmSs'>
+      <item template='DGD32iAGtCM2CAptGD29fUr766s' id='Ze8v5Q'>
+       <instance ref='value'>
+        <value>ACT21</value>
+       </instance>
       </item>
      </instance-selection>
      <instance ref='type'>
@@ -2156,7 +2159,7 @@
      <instance-selection ref='binding'>
       <item template='6wJBDnNMEpPfdP4wizmesDxkko8.Return' id='McQaMF'>
        <instance ref='value'>
-        <value>false</value>
+        <value>true</value>
        </instance>
       </item>
      </instance-selection>
@@ -2179,6 +2182,59 @@
    </instance>
    <instance ref='__ND_DecTableCellCreatedVH'>
     <value>23-Jan-2026, 12:21 pm</value>
+   </instance>
+  </item>
+  <item template='6wJBDnNMEpPfdP4wizmesDxkko8.Decision Table Case Template' id='4fanmO'>
+   <instance ref='__ENTITY_PROPERTIES__VH__'>
+   </instance>
+   <instance-list ref='condition cells'>
+    <item template='6wJBDnNMEpPfdP4wizmesDxkko8.Cell Template' id='EQdV8F'>
+     <instance ref='CELL GROUP NAME'>
+      <value>All_Entities1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='HpCA3aezfvW7qaUftqvMmEgUmPL.Condition not applicable' id='a7MYff'>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance-list ref='action cells'>
+    <item template='6wJBDnNMEpPfdP4wizmesDxkko8.Cell Template' id='9EcTki'>
+     <instance ref='CELL GROUP NAME'>
+      <value>Action1</value>
+     </instance>
+     <instance-selection ref='binding'>
+      <item template='6wJBDnNMEpPfdP4wizmesDxkko8.Return' id='1W9tP2'>
+       <instance ref='value'>
+        <value>false</value>
+       </instance>
+      </item>
+     </instance-selection>
+     <instance ref='type'>
+      <value></value>
+     </instance>
+     <instance ref='property'>
+      <value></value>
+     </instance>
+    </item>
+   </instance-list>
+   <instance ref='__ND_MetaphorRuleNameVH'>
+    <value>rule39</value>
+   </instance>
+   <instance ref='__ND_DecTableCellRowVH'>
+    <value>39</value>
+   </instance>
+   <instance ref='__ND_DecTableCellColumnVH'>
+    <value>1</value>
+   </instance>
+   <instance ref='__ND_DecTableCellCreatedVH'>
+    <value>28-Jan-2026, 3:49 pm</value>
    </instance>
   </item>
  </instance-list>
